@@ -1,0 +1,619 @@
+Path,Bytes,SHA256
+"AGENTS.md",2834,4ab6ef62137e5b212b0886a3ff059a4b16e0f29a1157d3a876499371d11760f6
+"Content/.codex/agents/clip-producer.toml",1786,b92b6c6949049919044f75f0f1686c16acd3089159c8aad39f1588adbd8655da
+"Content/AGENTS.md",159,f5db343fc327532d637f85c822d9e7086656027014d1b946bd3d5b481756470b
+"Content/Planning/Trash Panda Pilot.md",3388,d0c3406534d35022b53de853cdba5a693dad49bdf6e924b2837afe22417c5fc4
+"Content/Planning/Trash Panda Scorecard.csv",239,9eab682cb3e9cb04914ea117a64d28f034e2c5c77335579083480669ac022656
+"Streaming/AGENTS.md",161,d4127fedaaf138a609314fe5af2dbe7357701216dd3dc75baa7fe22a9da45f4a
+"Streaming/Raccoon Studio/Byte Co-Host/Get Private Vision Model.ps1",2163,9a3ca54e8dd799d41617768ae5783da8412161d3db9434046d26526c62d717c4
+"Streaming/Raccoon Studio/Byte Co-Host/Review Vision Sample.mjs",927,90ad1167d3732f25e4a2c5b5909e937c058407ac27b7d874a23a596345bf5156
+"Streaming/Raccoon Studio/Byte Co-Host/START HERE.md",3923,a4dd94dee7c38a4242d735adc292da79983c822728dddda200aa568945615ffa
+"Streaming/Raccoon Studio/Byte Co-Host/Start Byte.ps1",465,4aaa4e65eee948dbcf3605cf39c43c5759792edf866f0d4427fd64c9ac47ba8d
+"Streaming/Raccoon Studio/Byte Co-Host/Start Private Vision.ps1",1829,a655b3d0f60beafff04d624c169f8153418864b9cf1cf61440623f9fed005326
+"Streaming/Raccoon Studio/Byte Co-Host/control.html",2627,0179fa8350d54ea3b4134ac68a49ca59d33315e1f2d22828ed9ba8015b030f14
+"Streaming/Raccoon Studio/Byte Co-Host/frame.mjs",1524,1acff223f1692bc11a2579ec5ca5f54f944bf7b662dafa1625dc056b4c08288b
+"Streaming/Raccoon Studio/Byte Co-Host/llama-test.mjs",2090,de2c610b49a25a03d49718469c52e239e1aa4093c7cecc3a27a2ee1aedf5acc6
+"Streaming/Raccoon Studio/Byte Co-Host/model-test.mjs",1389,9ccaf63299455b44ea35ff797054a8e3de6d27acd3c465dbc7cf89c65d0a974f
+"Streaming/Raccoon Studio/Byte Co-Host/model.mjs",5150,76c52db6d9cddb6531d821ca83aef475b829071e02741ba5d9de9ddece8a5ddf
+"Streaming/Raccoon Studio/Byte Co-Host/native-audio.mjs",1242,eb99802913f4a50b5c6818ca03a2e773dc7ffe7c7067449db03bf317abacd91c
+"Streaming/Raccoon Studio/Byte Co-Host/obs-test.mjs",6023,0bd594cf684be1502cfc99fa98587f0e4c18c647d7bb83dd01ffccb5d4d0005b
+"Streaming/Raccoon Studio/Byte Co-Host/obs.mjs",11810,88b55b1b0e6ede8e8bd5c0c3eebf676004c387d39b40f61a2caf5665e3920235
+"Streaming/Raccoon Studio/Byte Co-Host/overlay.html",2115,a98a5c9d91a5ee9baba7b80c0986c263c95032c15a5b65c1658a8d4198befdc0
+"Streaming/Raccoon Studio/Byte Co-Host/server.mjs",12488,1350fc2933d916f7898cc12a77e79c5fd56fe75175ba2b686d36a5702d0d1137
+"Streaming/Raccoon Studio/Byte Co-Host/smoke.mjs",3056,ed9abf2c97e9cd23603ca3deb1622b1b709747dcf6f220e7a02679608d82f25f
+"Streaming/Raccoon Studio/Byte Co-Host/voice.mjs",2752,0bd4d707b707427ab8c38649efd4f551ef2578a01f5b94da12dfb1ba88dccc4c
+"Streaming/Raccoon Studio/Byte Co-Host/voice.ps1",2204,d4563c9501b710a75f7c95d938b06966a6d0b96b91adde1df21ac1fd42152094
+"Streaming/Raccoon Studio/Byte Gemini Live/START HERE.md",5903,7f58ba1d9b379a094c99f1fa33a17f390945011789c351b1dc7aac85ac87debb
+"Streaming/Raccoon Studio/Byte Gemini Live/Start Private Gemini.ps1",5061,21e185afd0857c23f1b9819d21b042721c27e82ab46a6f2865ca759a0fd20ed8
+"Streaming/Raccoon Studio/Byte Gemini Live/Stream Controller.ico",42099,df3b5e388d268b0c43d5908dfbd213f9f075eeaed12900cebfe19dd9dbda5b44
+"Streaming/Raccoon Studio/Byte Gemini Live/activity.mjs",1513,b165ad96488305f0c91e7ae9f489ac4758213b503589ed901a9f3876dd8925e0
+"Streaming/Raccoon Studio/Byte Gemini Live/auto-chat.mjs",2472,43c5ca741bc289fec7f93ceaf234c6d89e8141df4ac55ab1c704d00f9a4c9a4b
+"Streaming/Raccoon Studio/Byte Gemini Live/body.html",531,401d3596117fa6ea23190746dc95fe2e2a74c6fbc0c5f3fa02d720c3ca54ebc5
+"Streaming/Raccoon Studio/Byte Gemini Live/client.js",6372,1d97974c23e0bbd6a38b2ba9adeffcd5b8d3451d4463f41db31e421a55e6ffb0
+"Streaming/Raccoon Studio/Byte Gemini Live/control.html",14273,3c9f26764b5166841591f8a4611a0d250fc5633577a876821ba92e15b4b33bb9
+"Streaming/Raccoon Studio/Byte Gemini Live/controller.css",7732,0db096e18a33bb8fdb475cb5f56972d846959119d94cf2072116feafddebf01a
+"Streaming/Raccoon Studio/Byte Gemini Live/controller.js",29465,e60dc42a2092bc15a788b57cd2552c9aee893e19e9a94cf2bc6ea0185f9b70c2
+"Streaming/Raccoon Studio/Byte Gemini Live/live-comebacks.mjs",6346,42ee40638032249e1a734bf02c8f2e0304610c6b7d7dcbc185394d0ccaaadc79
+"Streaming/Raccoon Studio/Byte Gemini Live/live.mjs",11861,29dd3d6ed20568b7647b051aa5a2f0fbc4432922d4d4dc600fbae6a25e5eb396
+"Streaming/Raccoon Studio/Byte Gemini Live/look.mjs",917,5c3273395156c897ada02b08bd3d41b1e806ffff9940f64d09609c64db88fe64
+"Streaming/Raccoon Studio/Byte Gemini Live/offline.test.mjs",5947,9fc3bfcb5b08aae5dd2a672e14c6a809a7a4b1a66d39994babc066f8f6b22445
+"Streaming/Raccoon Studio/Byte Gemini Live/overlay.html",350,0a867f5b969b346b5abf3b509bf62889ead5b83fee89782eadf9c995941e65fa
+"Streaming/Raccoon Studio/Byte Gemini Live/pcm-worklet.js",665,72baf90babf2b217e13ed4d20baa7f0fcf425d0b0f96b57c18b8e1ffebdabdde
+"Streaming/Raccoon Studio/Byte Gemini Live/playback.html",356,03739a55d936313a204be800662e1fe2bc6b7a440524904b465df51ea8876359
+"Streaming/Raccoon Studio/Byte Gemini Live/reactions.mjs",2069,c088aed810c1924e493e0c107edcff06ad2d3a27f683e1467bd2d78c540dec69
+"Streaming/Raccoon Studio/Byte Gemini Live/reply-review.mjs",1138,731909c5dfb89d36a9f398a5c17c9c60c9a0d4c6d905febca9d3603daee9fa28
+"Streaming/Raccoon Studio/Byte Gemini Live/rig-view.mjs",16162,90878556b9f8be09d9be9057b311e18f4ffcbcb905e401b1218b71898f53ab06
+"Streaming/Raccoon Studio/Byte Gemini Live/rig.html",601,c059138847cd1b7ab22295c635e6854d5c00303beb973a52925f66e65d1c7a8e
+"Streaming/Raccoon Studio/Byte Gemini Live/server.mjs",48674,7f7a416ae2987c2c7220c8ab3e7f93e28af5c933962931b0ff43163f2365c257
+"Streaming/Raccoon Studio/Byte Gemini Live/settings.mjs",20355,1617be7eb748ef5d6714a2bcbe733e855454e4ffc0c8a278cb9b29269f175536
+"Streaming/Raccoon Studio/Byte Gemini Live/smoke.test.mjs",33047,971283d6894051f3a9cc49696d9f3d78cf6bc7cee9aca74d850924af1094f506
+"Streaming/Raccoon Studio/Byte Gemini Live/stream-chat.mjs",4974,fd17d5753f08af0d86c49484256ec16830a24c49e836bed11077d1ca1a45d709
+"Streaming/Raccoon Studio/Final OBS Setup/Build Scene Collections.mjs",6190,51e360a10d0cfbb38b4854989099810b3125625ed9a3cbaa840ad8550e3d138a
+"Streaming/Raccoon Studio/Final OBS Setup/Check Private OBS.mjs",15138,0b8846ea847a92d8c3e72e1caa431f4cad480f65efd4e5a9cdab3c982599b7dd
+"Streaming/Raccoon Studio/Final OBS Setup/Face Tracking Service.mjs",18491,795cadf8ace78c6f323498b433515ccae6ac7e3c643c6e7aff69e3b9be551e3d
+"Streaming/Raccoon Studio/Final OBS Setup/Media/Trashy Panda - Stream Intro.mp4",6334034,22c906d805bc0627fc24ce67a761190d73408c59d97a8d7dc86cc13b5552d8b2
+"Streaming/Raccoon Studio/Final OBS Setup/Open Integrated Wide Private OBS.ps1",938,ed8aede65e941c9264ec24ff4ad87d40ed936dc4f4a8c8a36b579d57e02251a8
+"Streaming/Raccoon Studio/Final OBS Setup/Open Raccoon Studio Face Tracking.cmd",109,c88c57bcda38652da4f16c5ddb5426a90065793b0f0df9d9afc5d63c54315aaf
+"Streaming/Raccoon Studio/Final OBS Setup/Open V06 Byte Preview.ps1",1248,005ebd51ef06a0501cc9a3bca989fec2065972c514f1019541ee14eb66c211a4
+"Streaming/Raccoon Studio/Final OBS Setup/Open V06 Earlier Set Private OBS.ps1",2970,eb637d04b1312be6ce6d828ee4e111ad0781915521ff29fc3a80aaa6ea7b7704
+"Streaming/Raccoon Studio/Final OBS Setup/Open V06 Seated Arms Private OBS.ps1",3949,b80f6d6be4a25cd809ee21bbc4352defe86ed66a900f84509347eef0fb921cd0
+"Streaming/Raccoon Studio/Final OBS Setup/Open V06 Target Match Private OBS.ps1",2849,321f99dd88ab78d969c8193ceae75cba10dc66aa379c5633c6feda72ef9718b3
+"Streaming/Raccoon Studio/Final OBS Setup/Open V06.1 tracking.cmd",62,cdf19113d37e1d1de153dd0c6614bedc10264bc3185d1def3def51c11f692de5
+"Streaming/Raccoon Studio/Final OBS Setup/Open Vertical Private OBS.ps1",495,a44a63f0a66189fc0ffbceefcc0c1ba938219ace7bfefb6011343f3b82c601f6
+"Streaming/Raccoon Studio/Final OBS Setup/Open Wide Private OBS.ps1",487,242d12e226d685b5bc4dd1dc0fe004014994eaee7568696f16d91c12a6ef322d
+"Streaming/Raccoon Studio/Final OBS Setup/Pose Comparison.mjs",6432,ebdf38802b3630248762c1704283a5667c2d09e3e78714353171c4541eb3f0b6
+"Streaming/Raccoon Studio/Final OBS Setup/Pose Fit Model.mjs",9218,1426c6dbf522d94a4c53e734276732c73f5928393bb888f3b6b6898e6167d9df
+"Streaming/Raccoon Studio/Final OBS Setup/Raccoon Studio Face Tracking.ps1",47353,0c6f2a8294d3525f970351619ba369cba92f7d7edbc5108ca45aa1956a313029
+"Streaming/Raccoon Studio/Final OBS Setup/Review/Byte - Wide Playback Test/Byte - Hover and Gesture - Alpha.webm",595243,fb9a79d1664bdd05e7a0aec7ffb07936d7937dd956f6c6b84a8d438f33d8b8ea
+"Streaming/Raccoon Studio/Final OBS Setup/Review/Byte - Wide Playback Test/Byte - Wide Peak Gesture.png",617275,3ed53dcb7d7c2094e392346955e8e6ddf36dcdd9246e4af3e760fc6bd361d88e
+"Streaming/Raccoon Studio/Final OBS Setup/Review/Byte - Wide Playback Test/Byte - Wide Playback Proof.mp4",164619,d64789650327ee691c7810847f4c17212f851dfa1d7704342c81bdb02b16aea4
+"Streaming/Raccoon Studio/Final OBS Setup/Review/Byte - Wide Playback Test/START HERE - Byte Playback.md",997,9aee5377c875a93b33b35486a0827b9b9967b9cf45c865371fffb843c877177f
+"Streaming/Raccoon Studio/Final OBS Setup/Review/Byte - Wide Playback Test/Technical Checks/Byte - Wide Playback QA.json",1422,caf93da44eadfef66ad43bcf87f62e8c0ec81812b0a99458603d7e6f928da655
+"Streaming/Raccoon Studio/Final OBS Setup/Review/Byte - Wide Playback Test/Technical Checks/Check Byte Loop Endpoints.py",1829,63abbbaecc3e3c54b37ec4fc86d2b73aabc0a29b726f82f1387e550b2694dbe7
+"Streaming/Raccoon Studio/Final OBS Setup/Review/Byte - Wide Playback Test/Technical Checks/Encode and Verify Byte Playback.py",7027,471cbca97dc435632d167779cc41e9f6c76fff1ed9389ed3e32f78ccaeedb0f8
+"Streaming/Raccoon Studio/Final OBS Setup/Review/Byte - Wide Playback Test/Technical Checks/Sample Authored Byte Motion.py",2187,713e5df1781b93c5c98cf4a34fca05514018b131633917179013fdccb885c226
+"Streaming/Raccoon Studio/Final OBS Setup/Review/Byte - Wide Playback Test/V06 Desk with Byte - OBS Preview.png",1344012,5cba26379966c04b0f6800b293bfd81e29509ec44d1a41fcc7c38ccdddd67fb1
+"Streaming/Raccoon Studio/Final OBS Setup/Review/Cloud Set Tests/Old Rig - Stand-In Only/Decoded Motion Checks.json",296,578bee08ff46471bf8c62f01adc9014890c31384e98bbd06df7f56d11d3d3393
+"Streaming/Raccoon Studio/Final OBS Setup/Review/Cloud Set Tests/Old Rig - Stand-In Only/Mic Clearance Measurements.json",2238,0f1d1f9d01ff3fb1dd1aeab98548cd68bc1cf54549f278461c44e4113a2657c5
+"Streaming/Raccoon Studio/Final OBS Setup/Review/Cloud Set Tests/Old Rig - Stand-In Only/Older Raccoon - Chair Motion Handoff.txt",2532,5a0888084df6b6c1aa78d9bceff7f262e7ae2e0460ba10edb9034fe8eed93425
+"Streaming/Raccoon Studio/Final OBS Setup/Review/Cloud Set Tests/Old Rig - Stand-In Only/Older Raccoon - Chair Motion Measures.json",121080,91de88e065f5b136e8f8d094d93bb98c6312677c39ec90ca8c5f45e5fa219aaa
+"Streaming/Raccoon Studio/Final OBS Setup/Review/Cloud Set Tests/Old Rig - Stand-In Only/Older Raccoon - Chair Motion Replay.blend",16022720,d39e7ed1a69fb811ce335a4b00b7d6540d49a0186c276bfc907ebef36d440134
+"Streaming/Raccoon Studio/Final OBS Setup/Review/Cloud Set Tests/Old Rig - Stand-In Only/Older Raccoon - Mic Clearance Handoff.txt",1999,ee1ea79ae7a6a97f111a01f0ace17de76d8103c077d735df2a5f523b2cc815a8
+"Streaming/Raccoon Studio/Final OBS Setup/Review/Cloud Set Tests/Old Rig - Stand-In Only/Older Raccoon - Mic Clearance Replay.blend",16026084,3f75df3ff8452f304a6ec8c45d5e797914c46839c52aa38d8e77182ad08ef0ce
+"Streaming/Raccoon Studio/Final OBS Setup/Review/Cloud Set Tests/Old Rig - Stand-In Only/QA Older Rig - Desk and Paw Contact.png",2173434,d06409bd5f0e2f6c2a356fca9970bd779826a016843e44bb90fc5ac12c99440f
+"Streaming/Raccoon Studio/Final OBS Setup/Review/Cloud Set Tests/Old Rig - Stand-In Only/Raccoon Stand-In - 12s Muted Chair Motion.mp4",1353768,214e186c14c2299a3d656f0e8e3e87762e4cc32f1d26f6e0a333867998692809
+"Streaming/Raccoon Studio/Final OBS Setup/Review/Cloud Set Tests/Old Rig - Stand-In Only/Raccoon Stand-In - Chair Movement Proof.png",147318,66f91290443149da765e7174256f7f0ee204d14e1a840cc2e39c1cbafe700870
+"Streaming/Raccoon Studio/Final OBS Setup/Review/Cloud Set Tests/Old Rig - Stand-In Only/Raccoon Stand-In - Decoded Motion Review.png",3567530,11f3ec25088f837b7279e146548cd7b525eadc0f2a7433719da3376b34ec2310
+"Streaming/Raccoon Studio/Final OBS Setup/Review/Cloud Set Tests/Old Rig - Stand-In Only/Raccoon Stand-In - Mic Clearance A-B.png",1505322,cac44e478fafe81dddc306b95871f4d824ce43234bd24b6d5577d631fe2ec15e
+"Streaming/Raccoon Studio/Final OBS Setup/Review/Cloud Set Tests/Old Rig - Stand-In Only/Raccoon Stand-In - Mouse Contact Proof.png",2173645,3540b67188a0a6cc7816f0c09228cc7b625226a3c12895f54650e11c38a5f04c
+"Streaming/Raccoon Studio/Final OBS Setup/Review/Cloud Set Tests/Old Rig - Stand-In Only/Raccoon Stand-In - Seat Fit Lab.blend",15782380,73ea60025a8f003d5a07c9b7067107432c3e182fbfd6d552d551b8d0134c62e8
+"Streaming/Raccoon Studio/Final OBS Setup/Review/V06 - Earlier Set Match/Build V06 Earlier Set Review.py",11638,05a1e439353502bbe85f377fd9161fdeb42237f879629dc245a3ef0640b140fe
+"Streaming/Raccoon Studio/Final OBS Setup/Review/V06 - Earlier Set Match/V06 - Earlier Set - Neutral.png",627294,291c86a764b8a3ac324272b8f13a0655ad198e28f1377f96d3cc04169a590561
+"Streaming/Raccoon Studio/Final OBS Setup/Review/V06 - Earlier Set Match/V06 - Earlier Set Host Retarget Measurements.json",6122,4ea33c280cc512dc3357e6d382d3a982a20f1ffa8882edfb79e5016a6666111a
+"Streaming/Raccoon Studio/Final OBS Setup/Review/V06 - Earlier Set Match/V06 - Earlier Set Match Review.blend",37681101,b6068b321ea9af2d2fc36797b556d37f4e9d65dc7a9771bd572bb44605e9bc4c
+"Streaming/Raccoon Studio/Final OBS Setup/START HERE.md",1370,b1a41e26c80be43f2aae0d37126de7c45b2d6709f8db8bf83f3e081d2c1caa52
+"Streaming/Raccoon Studio/Final OBS Setup/Scene Collections/Studio_Integrated_Wide.json",26324,91ea49f8fd9ea068091b311b2ffed82d14ae29c685b90869eacf3824fd6b5247
+"Streaming/Raccoon Studio/Final OBS Setup/Scene Collections/Studio_V06_Byte_Preview.json",37994,c7a4d4d6eeffdf3aeafc1548d134ad978048522eefa2378c917bec0671107e95
+"Streaming/Raccoon Studio/Final OBS Setup/Scene Collections/Studio_V06_Earlier_Set_Private.json",12336,68107c780bd502ee35c83de7c1e9516c41bc70c6a55e638d2045031592b11cc0
+"Streaming/Raccoon Studio/Final OBS Setup/Scene Collections/Studio_V06_Target_Match_Private.json",15246,9c7f3cf64a86deda2bac418db44f151d0aa33bf8f7e51e43f422f66b7a16e8db
+"Streaming/Raccoon Studio/Final OBS Setup/Scene Collections/Studio_Vertical.json",27605,c01dc326d5e3e1db84f05431e0e3fe2e8a470caa54b245a292d47505f5a9f61d
+"Streaming/Raccoon Studio/Final OBS Setup/Scene Collections/Studio_Wide.json",26734,9a9f61fe8b33e42a8d34881de0eed83778714ac3df4c41dafef1dd33436a0bd2
+"Streaming/Raccoon Studio/Final OBS Setup/Set Assembly/Cloud Handoff Inventory.json",15489,7bfb070ad8b32faad9d3334c07da28cbd2a51b66a53e787857b01576e39245b3
+"Streaming/Raccoon Studio/Final OBS Setup/Set Assembly/READ FIRST - Current Set Status.txt",814,9633f0b47bec37d8cd9c031081289bb4cc63c875b0c9b13f4ad13840887a9ec1
+"Streaming/Raccoon Studio/Final OBS Setup/Set Assembly/Wide Layer Order - Fit QA.md",1115,505de77998f70818d54aac8cac8d75b9f57692bc66eccc7e8c3fd5fb8b1812c7
+"Streaming/Raccoon Studio/Final OBS Setup/Set Assembly/Wide Set - Modular Assembly Review.blend",5223008,bb82e7768c85c8293f18c10a5ff0160f7734dc0877db2c019033412c308a7093
+"Streaming/Raccoon Studio/Final OBS Setup/Set Assembly/Wide Studio - Layered Fit Review.blend",3339104,b756bf7cf73dc5b117a8a15c5be307aca5d5cdf3306df66b7c7104b967bb2965
+"Streaming/Raccoon Studio/Final OBS Setup/Set Assembly/Windows Follow-Up - Chair Status.txt",446,bf5c0398562021e979dc9f16ed937ed922d7a79bd0f70c10a1677f7b76b246c9
+"Streaming/Raccoon Studio/Final OBS Setup/Set Assembly/build_review.py",4730,442eb92152ee105c273143b090e8fd9d268d7dc7f1e7db7fde1bd4b1dda578a2
+"Streaming/Raccoon Studio/Final OBS Setup/Sol Max - OBS Handoff.md",4707,e816b428b5398ef148dc1faac46658f1527fab07fc9062186385c35e9662c188
+"Streaming/Raccoon Studio/Final OBS Setup/V06 Arm and Paw Repair Plan.md",18000,1baf2b7b0bd6ac97680b12f6b91ab2f46eb0fb634621558bf66969684435a9d5
+"Streaming/Raccoon Studio/Final OBS Setup/V06.1 tracking.ps1",104,f3a4e8f9c6bdde2d4c5158d8ee7ad4e256cc7ec8e89cf91ca2999dd059f411f8
+"Streaming/Raccoon Studio/Local 3D Preview/dist/assets/index-BWBRmPpc.css",9591,cf3560fe5589673124b78572409886bd65fde46e9fed81df4b93b5f8d174b9c6
+"Streaming/Raccoon Studio/Local 3D Preview/dist/assets/index-DGtbA07p.js",788190,523fde1f40ed5b55942dbaf16680ecf63d72ce0bf3bc5f78384c02e496066025
+"Streaming/Raccoon Studio/Local 3D Preview/dist/index.html",7859,bbbdab2bf7a83298882275676347497be485b50e49a257d40fdb1d3b38a8a3f0
+"Streaming/Raccoon Studio/Local 3D Preview/dist/mediapipe/face_landmarker.task",3758596,64184e229b263107bc2b804c6625db1341ff2bb731874b0bcc2fe6544e0bc9ff
+"Streaming/Raccoon Studio/Local 3D Preview/dist/mediapipe/wasm/vision_wasm_internal.js",322044,e7fd9858e8e8f221d9b96eddc11f8e077f263e0b7bbd79d3cbe882b134274f8c
+"Streaming/Raccoon Studio/Local 3D Preview/dist/mediapipe/wasm/vision_wasm_internal.wasm",11153617,6a5c64584c2ab61c763b6e204afbdbc7ce1caf7f5216187322bca8df94f646bc
+"Streaming/Raccoon Studio/Local 3D Preview/dist/mediapipe/wasm/vision_wasm_module_internal.js",322082,1f1d6215324a1fe62f6742d49a3db911170987ca18ad8c1b75f1a1c82acf2b44
+"Streaming/Raccoon Studio/Local 3D Preview/dist/mediapipe/wasm/vision_wasm_module_internal.wasm",11153641,617b8e0248dbd27e9d7ece4218004eae4cefb499196d1bb4fa0e3fef21708756
+"Streaming/Raccoon Studio/Local 3D Preview/dist/mediapipe/wasm/vision_wasm_nosimd_internal.js",321847,438d1fe8ff7f4d946025bc211c291543c037d8a3785ed4eee60f1f521b236296
+"Streaming/Raccoon Studio/Local 3D Preview/dist/mediapipe/wasm/vision_wasm_nosimd_internal.wasm",10481398,8a3092d34c79d3f57e6ba8592105e8a90f6b07c27891ffecd14cca428bfd3e31
+"Streaming/Raccoon Studio/Local 3D Preview/dist/models/crt_cohost.glb",1670292,7e03b3f432a1a7446cdc403fd27fa0e68238a5b61422a37be52bba25ccde34f5
+"Streaming/Raccoon Studio/Local 3D Preview/dist/models/raccoon_avatar.glb",7425952,425cb7ec046ecf0288587f5f3b34c1427e9367ef4ef61e51ca8ba41d00ec94c5
+"Streaming/Raccoon Studio/Local 3D Preview/dist/models/studio_env.glb",522240,4f464b7f1d47ed6a12bd4a26a53aafd46527315b15b5ca14849f239694558ba1
+"Streaming/Raccoon Studio/Local 3D Preview/dist/models/studio_mic.glb",418408,835c4eb8d22db92be010a3026068519ade807622d6948456ff06d319f0f574a7
+"Streaming/Raccoon Studio/Local 3D Preview/dist/textures/fur_clump_sheet.png",773282,63550286dbb23226822570dfc4bd36fdee4f1a85a805499d1b265aea2ca60c42
+"Streaming/Raccoon Studio/Raccoon - Static OBS Overlay.png",2260788,123b04189f032d840da3b8ffda3deb2d920e5d36be5a6d6f08e9ae0c918d488a
+"Streaming/Raccoon Studio/Raccoon Private Runtime/Start Portrait Polish.ps1",96,f05c878b24528f1de6fcf3f0bc2db92a31a5cf59d2767e8dfce192b51b3a6fd8
+"Streaming/Raccoon Studio/Raccoon Private Runtime/Start Raccoon Preview.ps1",126,0fa7dd660f3f5d9a82642058e1b51b5c1ccd741c9717848acd18ca7facbe1fc4
+"Streaming/Raccoon Studio/Raccoon Private Runtime/camera-device.py",7319,d57c2f4d97abdd5550cc38547a68ca22f67b4e48794e5367691a3587fd9cc543
+"Streaming/Raccoon Studio/Raccoon Private Runtime/face-reactions.mjs",2767,bf1b6c6c934cad01f5a7d16db2d2da20721992ad469269e0b4917275b45aa818
+"Streaming/Raccoon Studio/Raccoon Private Runtime/obs_private.mjs",14542,94c00dae36ccc70f1684c42964d10e0af886f79c4f56fd80fa5b23dc9e2f19e8
+"Streaming/Raccoon Studio/Raccoon Private Runtime/preview-profile.mjs",649,85456b57b28b7a5cf63de32abb5fc0637c4fdb39e2d1ea5476468268e77e77d4
+"Streaming/Raccoon Studio/Raccoon Private Runtime/preview.css",1339,ceca1b88ab6e4be67287b8fb95f1cac4eaee19fe5e12346d9b93c42af57119b5
+"Streaming/Raccoon Studio/Raccoon Private Runtime/preview.html",1800,d300d6f3ac72a2e28635b9b6610860394864f8a65497f9865d49e768e8f60c04
+"Streaming/Raccoon Studio/Raccoon Private Runtime/serve.mjs",13823,0106422156002a1fb3c95f08401be87cd6a4c80b92a9c8f2d73ab2591815f6f8
+"Streaming/Raccoon Studio/Raccoon Private Runtime/tongue_motion.py",4442,9e854c3121c19a41eab59207d9de45e315de89567c82b20f626f4d6cb389cb73
+"Streaming/Raccoon Studio/Raccoon Private Runtime/tongue_signal.py",5285,3d9ad3841c864861e0812ab396b8b9916ca6988aa4b978a7316916e3b7667423
+"Streaming/Raccoon Studio/Raccoon Private Runtime/viewer.mjs",18471,ba2ffcca72ef4dd3592edaedca777b0e5fcb24a64ce82863b525386e7c28f6c4
+"Streaming/Raccoon Studio/Raccoon Studio - Private Preview.json",13887,7bc041cd0652e7caa7c546894e9e466e3281c577300b62df15dc08e1dfd8619d
+"Streaming/Raccoon Studio/Raccoon Studio Desktop/Open Raccoon Studio.cmd",219,30a8ba1d383700b83c547b988af8917256836e7dabc638a9533c0ddbb358d2dd
+"Streaming/Raccoon Studio/Raccoon Studio Desktop/byte-session.mjs",2229,c008bce5020204e985ce2a7e65ca5307736481582baf23a908d77dbf84bb300a
+"Streaming/Raccoon Studio/Raccoon Studio Desktop/face-session.mjs",7393,1505e15f892d496b98736d574c27473c0e94d1a60466bcb4a962611b1cd7e63f
+"Streaming/Raccoon Studio/Raccoon Studio Desktop/main.mjs",14068,c85b527a8d8f2385dcf35b0d6137c86a5665127efe4028caca36d3cbd95922ba
+"Streaming/Raccoon Studio/Raccoon Studio Desktop/package-lock.json",5784,17f855bfa38344285e89feb5bf656638ffa0c5eb24b2f6426f3ea6bc2b485366
+"Streaming/Raccoon Studio/Raccoon Studio Desktop/package.json",257,f254a927f3ac0c7de0366eceebd9bd29dd696175b0699ca3a448173901d33e70
+"Streaming/Raccoon Studio/Raccoon Studio Desktop/preload.cjs",1067,56dc1f75246184d07d401a94ed36b2f4f8833d953fc8b28775e6bec947ffcdb2
+"Streaming/Raccoon Studio/Raccoon Studio Desktop/renderer/app.js",32116,be0b1f8d8dd98d1aa3eeb35789b649d833b276643188feff16a02a76650995c5
+"Streaming/Raccoon Studio/Raccoon Studio Desktop/renderer/index.html",8436,21a5fc4159a5f027099b662e2e2a756e61622359d63bff3a77760bc3a755e326
+"Streaming/Raccoon Studio/Raccoon Studio Desktop/renderer/styles.css",7643,9d19d0fb3d58a2aa09799e1d22ed9daae9838abb418578331ee03abb15c4344f
+"Streaming/Raccoon Studio/Teal Studio and Byte.png",1854713,973b80a95f807d22fc8276b00efeb4a057eb7d052b35f2827ee65e6079cd469c
+"Streaming/Trashy Panda/Trashy Panda - Kick Banner.png",2881819,015011cee82945d8a27aefe706dc9359b0585561f3b7a82cd0be22abc2e7f9a4
+"Streaming/Trashy Panda/Trashy Panda - Kick Channel Banner.png",552833,6ba9d3cff34c86512e6b53577eb7d642bc80795521568e1ecff9603d8257bc9c
+"Streaming/Trashy Panda/Trashy Panda - Raccoon Profile.png",920713,a18157c7f81a82c0ee1fa1900dd1eadddf869e6c8e8be400274d6ca49dc22abf
+"Streaming/Trashy Panda/Trashy Panda - Twitch Profile Banner.png",558499,9a7ba2b023a4fcb5178c329e52b2dda985d783e5e1e9b0a466ec60e79be1059c
+"Streaming/Trashy Panda/Trashy Panda - YouTube Banner.png",1568541,b7e62546be710db79fe80397c1c06fba949da4d5f2a6c236c439250df0ab5900
+"Streaming/Trashy Panda/brand.json",863,2411cc5c2d5248412f36d1ff7de89f44e4cade27770fff0a58568939c5acab41
+"Streaming/Trashy Panda/build-commands.mjs",3315,1b3471f7fdd405d3d95d54eb414f613d28cc6cd8c8f1b3319a3abd5f942c1171
+"Streaming/Trashy Panda/build-scenes.mjs",7826,6df30997580b3a68884b32270f59eda596424a7b72fcc2b42371647fb6bb20ce
+"Streaming/Trashy Panda/client.mjs",2345,be905d90472ba7885f2aebe92d0bfabf0e0c8d092818f92a0f31a24357234a3b
+"Streaming/Trashy Panda/control.html",923,7612dafba6cc213d1f8a2051cad9d88d88832fad4e84e22a4599547f2d4ee77a
+"Streaming/Trashy Panda/inspect.mjs",1357,6945c5aa36ee77d32a3b623826c221c98519a4c0f3889479e1b9f294ef341950
+"Streaming/Trashy Panda/obs-client.mjs",2331,13f54d4a9dfbaa53d27b5f7afd6dc9cce1ff86d0885745f74cffc642b7176027
+"Streaming/Trashy Panda/overlay.html",730,6efbf0977c8cba9f428c79559ccd3a79276b348eafefb83c72afe31140ecfba2
+"Streaming/Trashy Panda/profile.mjs",1218,05890c1a6ed4a8e17d8857506f4257a660070834c24d66e5244b532a2ee35b39
+"Streaming/Trashy Panda/reactions.mjs",3705,21bbda6cd34f2e14890e22fb1cfc3ce1110951be9ce5d4bf218508f0c5d5dc11
+"Streaming/Trashy Panda/rehearse.mjs",3984,cb741a5903512f3fe6fcd96cf54d730d86d6a2a74368131575bbb15fe69aba67
+"Streaming/Trashy Panda/render-banners.ps1",2719,1e4cab5b17025feae7c49da5662394f7e226ed93b760495e12fa47debffb6426
+"Streaming/Trashy Panda/stage.mjs",9129,6029c84e94e2d984113c980505e09c24621c1c37318acf4fcf86e8b94fa99306
+"Streaming/Trashy Panda/voice.html",174,4053b58f4adcce0da320af77bad26765a2ba011abd9abfcfa74836d7bcc8c2fa
+"Streaming/Trashy Panda/voice.ps1",632,726770efe64e113a2cdedabb10416cde2bd9d16619c6539e26a4dd378aba9b9e
+"Studio Assets/.agents/skills/blender-review-grid/SKILL.md",3571,7e803d9b3e98045acda0a91f1ff3b4999e2a5f5be8b7e58e7f7df2b9873de944
+"Studio Assets/AGENTS.md",165,684398fc626eafefa1d4928822b3221e7fe8adc3503e12dd4c16c6aa8b065ede
+"Studio Assets/Co-Host/Animations/Byte - Hover and Gesture 01 - Staged Build/Build Byte Motion.py",6455,df4360f74e2c8273f72e77b62c2e08a55b6d2dc3d8c963de3f10ecfc14dd99a2
+"Studio Assets/Co-Host/Animations/Byte - Hover and Gesture 01 - Staged Build/Render Byte Motion Proof.py",2122,57b462837d623dda194146775d5b8c95e6fa7908b87924cb4351ac996376f922
+"Studio Assets/Co-Host/Animations/Byte - Hover and Gesture 01 - Staged Build/Run Byte Motion.ps1",1769,ca2c97dd6389e9b382ac4022965ce2b0a556293ae4f477ee444d1d39215dfa88
+"Studio Assets/Co-Host/Animations/Byte - Hover and Gesture 01 - Staged Build/START HERE - Staged Only.md",484,82269247aa3bca05d5852e6e29e8b0fb006ca8f40962dc16d19cd2560cebd563
+"Studio Assets/Co-Host/Animations/Byte - Hover and Gesture 01 - Staged Build/Try Visual Proof.ps1",1708,3d21edad7d9ac6274bf0dd3d3d0b1a0d4bf65efd47018395a3e84390097d7943
+"Studio Assets/Co-Host/Animations/Byte - Hover and Gesture 01/Byte - Hover and Gesture 01.blend",1678463,1c30c26de47a1f2f1182fbfe79a9565d8e6a95dbd8eb78c2a9240de0a6bb1146
+"Studio Assets/Co-Host/Animations/Byte - Hover and Gesture 01/Byte - Verified Keyframes.json",655,543a711f0565074a4845ac2f94c48f3c6b3bfcfb78dd30f010ea536bc5adbfc8
+"Studio Assets/Co-Host/Animations/Byte - Hover and Gesture 01/START HERE - Byte Motion.md",640,acb2cad3bd879ed0545f9d61effde0a6f18c45a9ad08d9718a20972422be72ea
+"Studio Assets/Co-Host/Animations/Byte - Hover and Gesture 01/Visual Check/Byte - 01 Neutral.png",83106,7010d317656fb970cc2cffae18234ab13346fb67e5fa2ed631f704dd60bae99f
+"Studio Assets/Co-Host/Animations/Byte - Hover and Gesture 01/Visual Check/Byte - 02 Raised Gesture.png",85496,ad2d86c4b7b3d87a7a1e0b07e0cb0e73a6b8ed806ea5bd7cd843138e3fc28523
+"Studio Assets/Co-Host/Animations/Byte - Hover and Gesture 01/Visual Check/Byte - 03 Return.png",83106,49d3035084f99e3959f5dddce75183bdd4130a80dd52a080e3aeb384e64ba930
+"Studio Assets/Co-Host/Animations/Byte - Hover and Gesture 01/Visual Check/Byte - Neutral, Gesture, Return.png",144687,44ee7d73c4c708049476dddc29457672d16690eedbe39d794bd1527aa6e88e9f
+"Studio Assets/Co-Host/Animations/Byte - Hover and Gesture 01/Visual Check/Byte - Sprite Camera Check.json",278,e2592d240f49bf5c4cf406f241b0f6ae8285befd0bd24814092a864be364f177
+"Studio Assets/Co-Host/Animations/Halo/Byte - Halo - Idle.png",493671,ea90b8969327b209d8eade4dd556e788bf7489c497c3dd4a7280797dfd1a9ee4
+"Studio Assets/Co-Host/Animations/Halo/Byte - Halo - Idle.svg",27262,3c2285c687578b38517ffcc1742d39c5b0a23f068b462bddeb764e2c5e65bacc
+"Studio Assets/Co-Host/Animations/Halo/Byte - Halo - Reactive Sample.png",456880,1cfd0c7dda6ffeea81add8ea68ba24677cbe77094f49ea62dc2155fbf9c0d69c
+"Studio Assets/Co-Host/Animations/Halo/Byte - Halo - Reactive Sample.svg",27266,59ffa8159de73e03a98c2900348239aabb90c9416119009afa79b0ed67f6510c
+"Studio Assets/Co-Host/START HERE.md",946,87d66b70db1180c878d9a91c7148b4fdf620659c52e825dab64ada2424d9d6f3
+"Studio Assets/Co-Host/Screen Faces/Byte - Idle.png",259905,70471aaa54984cdc0309b9e96b9dee32cd2a9c013c24fd3c86052ba0b87785c0
+"Studio Assets/Co-Host/Screen Faces/Byte - Listening.png",270714,ca42722dc26b00ac2e708f04df1a1ce0b5b8e204668122bff2c3dd57aa1c5774
+"Studio Assets/Co-Host/Screen Faces/Byte - Speaking.png",276077,b57dc80dec6f9733455c390f0d783c7eb383f6574a6137de24ee0207030329e2
+"Studio Assets/Co-Host/Screen Faces/Byte - Thinking.png",263225,6c18b061b57b33f538cd32afa5f284378485a8a2fff8acd7036f695e8ecab0df
+"Studio Assets/Co-Host/Screen Faces/Reference Match - Wide/Byte - Face - Blink.png",46541,048141dbf387700d080c1ec51641e998e025d78a94f154b644004126903e0367
+"Studio Assets/Co-Host/Screen Faces/Reference Match - Wide/Byte - Face - Blink.svg",22263,06ca82da9b7829220afbd9b484299dbedd08d720bd0e23018ef552bdaefdbcea
+"Studio Assets/Co-Host/Screen Faces/Reference Match - Wide/Byte - Face - Idle.png",58242,2c83ba77e6b8c219c67a0c205821fe67bcedc0ad4c625e6edcc224d794da583a
+"Studio Assets/Co-Host/Screen Faces/Reference Match - Wide/Byte - Face - Idle.svg",43932,2281d148e4f30c4219075d654a97e50a6e547c771660d7f5ae05ffe373aea8b3
+"Studio Assets/Co-Host/Screen Faces/Reference Match - Wide/Byte - Face - Listening.png",64328,48d3a161745f0bf45bf29b9f816dbe8e727a71100bcb1f11ea553274a394aeb4
+"Studio Assets/Co-Host/Screen Faces/Reference Match - Wide/Byte - Face - Listening.svg",63375,69a76e09026350cdc70ef4f88bd08a001a7a0778fb6051fc9fe9806a6fc513a2
+"Studio Assets/Co-Host/Screen Faces/Reference Match - Wide/Byte - Face - Speaking.png",64772,369167414579c193134f5f002696a70b1b86c42dda2cc4de48b030ce620bca91
+"Studio Assets/Co-Host/Screen Faces/Reference Match - Wide/Byte - Face - Speaking.svg",53307,d9e65949bfc541ab68b1d2e81d3ee6eac053f9253e90ae60826399eeba0702a1
+"Studio Assets/Co-Host/Shells/Byte - Expression Rig.blend",1672991,76d4712877dfb788d18da557b497707506e734687d38fc280c8de8bbedf35c89
+"Studio Assets/Co-Host/Shells/Byte - HY 3D Reference.png",674292,70f62a83b162bdf8b705853dd091673a278aba8e6a7ee6869e7d85cd78e02404
+"Studio Assets/Co-Host/Shells/Byte - Tencent Generation Brief.md",1212,1dd1d5e71e836cfdbeb1bf90ad980f9b6f1926b027436b64392ce57761c82d31
+"Studio Assets/Co-Host/Shells/Reference Match - Wide/Byte - Articulated 3D V2.blend",2939073,7c588b8eab50cb4ddfada1844171a570873168e6f0f06e27a7656493f3adefe2
+"Studio Assets/Co-Host/Shells/Reference Match - Wide/Byte - Articulated 3D.blend",2939073,9c878f79a146b4b2c64412b388635ee78ba0f9752553e1115ad57629b08065f8
+"Studio Assets/Co-Host/Shells/Reference Match - Wide/Byte - CRT and Arms - Clean Glass.png",675574,37fa0c1a93009c4367df12dfbb284b8a0e9fb62abc599e9cbc82fd8118951f93
+"Studio Assets/Co-Host/Shells/Reference Match - Wide/Byte - Reference Match - With Halo.png",1220846,0530c477371f23799a2168aac1f76cdace66ebf2ed64d78d29c4fc1d96a6a5d9
+"Studio Assets/Co-Host/Shells/Reference Match - Wide/Byte - Ringless CRT and Arms.png",702278,633eebe5e1ca844a3c9b194ca6f90095cabe0f12ec7e47557536df18066687ad
+"Studio Assets/Co-Host/Shells/Reference Match - Wide/Byte Layer Placement.json",394,5892ea5ad5bfaaadef888796524ec146e47248888b53041ad434a4bb0c10ff53
+"Studio Assets/Co-Host/Shells/Reference Match - Wide/START HERE - Byte.md",1457,de5791671c040f8512d29644ad0eab5e5ffad4f8c16b33388235fccf8461badf
+"Studio Assets/Co-Host/Shells/Render Byte Expressions.py",7717,ad17c168f20dca87017ca2f80324b5d630beddf0312c0efa17092b169af464f0
+"Studio Assets/Co-Host/Shells/Tencent HY 3D - Modular Byte/References/Byte Cabinet - Back.jpg",15839,098e3900a40e38842f70b30758d86ae2ebb6d865cb9e09f8b0567f93212fc6b2
+"Studio Assets/Co-Host/Shells/Tencent HY 3D - Modular Byte/References/Byte Cabinet - Back.png",163922,f0aa6c91c000b75163ea509a3f04cd66b3cc752f5eaa7988e28a6bfa5d420e52
+"Studio Assets/Co-Host/Shells/Tencent HY 3D - Modular Byte/References/Byte Cabinet - Front.jpg",20769,ab1ccd8b6e3cf3fce6e6bf993825a6811b73f8baa75e16c8b80997ad89fb9c05
+"Studio Assets/Co-Host/Shells/Tencent HY 3D - Modular Byte/References/Byte Cabinet - Front.png",173181,a143c7992aacf8b52f9c5c9cd38c288f4d496744b18dac5513733f4a342c7f79
+"Studio Assets/Co-Host/Shells/Tencent HY 3D - Modular Byte/References/Byte Cabinet - Left.jpg",16843,a90864728f1888ff7fc5b310493315065e8c04ec063fea65d666093fdbd86ec4
+"Studio Assets/Co-Host/Shells/Tencent HY 3D - Modular Byte/References/Byte Cabinet - Left.png",152293,5ab3cf2a58af52571165a83627c9abde90c8184900f9719f9bc7312961ab6ab2
+"Studio Assets/Co-Host/Shells/Tencent HY 3D - Modular Byte/References/Byte Cabinet - Three Quarter.jpg",22658,1a3bbdfe1f5df9820b151cae36c75d8c1ccc203dccdd94eee7734bf02814b80e
+"Studio Assets/Co-Host/Shells/Tencent HY 3D - Modular Byte/References/Byte Cabinet - Three Quarter.png",192268,b50c4ceab56628153603550ad62546f1d4f958510e80e03a5bd4534e744849d9
+"Studio Assets/Co-Host/Shells/Tencent HY 3D - Modular Byte/Rig/Build Modular Byte.py",12573,7c89f3d685a06454751e1e3ba5fe882e76a884700b4be0bea74b48f31a23d2e1
+"Studio Assets/Co-Host/Shells/Tencent HY 3D - Modular Byte/Rig/Byte - Heart Eyes, Cyan.png",190530,bdc99454e647ad6e3102efbb9bcc3e54165715ac849041cd580559fbbb48d9f3
+"Studio Assets/Co-Host/Shells/Tencent HY 3D - Modular Byte/Rig/Byte - Modular Overlay.glb",5322232,527cb9585459145fcda51ea314a1195e21e05854575575872d2b7edc3a7373cf
+"Studio Assets/Co-Host/Shells/Tencent HY 3D - Modular Byte/Rig/Byte - Modular Rig.blend",851049,0d7502bea9bd888f28bc349143cb484ba808c7d4bbd06f56f2ad6399ef06ecad
+"Studio Assets/Co-Host/Shells/Tencent HY 3D - Modular Byte/Rig/Byte - Smug, Amber.png",189954,1585eef44951c9d1c20cf2fef55ed8aa983b5af7519751042514a12e02b88057
+"Studio Assets/Co-Host/Shells/Tencent HY 3D - Modular Byte/Rig/Byte - Tencent Modular.blend",4483409,27637e323f702925221a6b04dd7c27cd7b9049bf1ef6118dde3d79bda74188da
+"Studio Assets/Co-Host/Shells/Tencent HY 3D - Modular Byte/Rig/Byte - Tencent Neutral.png",191200,1c8a22332984a860d60fbb89ef683af4b23c64f8bffe227af766b8a00cf9a7f3
+"Studio Assets/Co-Host/Shells/Tencent HY 3D - Modular Byte/Rig/Export Byte for OBS.py",1213,bce7cfefd6a9e10d660d09867acea404928f611d8790b733fc2f825bf396263a
+"Studio Assets/Co-Host/Shells/Tencent HY 3D - Modular Byte/Rig/Fit Tencent Cabinet.py",2510,cea099f613afe2a71ae3ae2546213b4975613d1c0b1ef1bc37aa152e04858fac
+"Studio Assets/Co-Host/Shells/Tencent HY 3D - Modular Byte/START HERE.md",1020,e650b101366f291becf6a6d50f5883409d30b9ce0bea71c10d1b9b4e794e6966
+"Studio Assets/Co-Host/Shells/Tencent HY 3D - Modular Byte/Source/Byte Cabinet - Tencent HY 3D v3.1.glb",28138908,a9a1474b74597972f6584cd2d33c9e49826dce027fc0bfa76980919b73320ada
+"Studio Assets/Raccoon Avatar/References/01_raccoon_crop.png",1244870,43eee279dde8fa268bf6b578f76acc0a7615efc5773c6eeccf7117bf4171d398
+"Studio Assets/Raccoon Avatar/References/Screenshot 2026-12-08 045042.png",781178,46d968c97529fdb66fea349d43303cb879f6587e9e6e09dd5383550d7a3e8376
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Photorealistic - Preserved/01 - Blender Masters/Raccoon - Tencent Textured Master.blend",89305514,019ee550bfc798e4c92b43e3143f8bd3ae6cade2ee08e161128c4443b6cf0911
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/01 - References/01_raccoon_crop.png",1244870,43eee279dde8fa268bf6b578f76acc0a7615efc5773c6eeccf7117bf4171d398
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/01 - References/Raccoon_Base_Multi_View/01_front.png",372783,c6c369684abbfaad38c8d379e53c2abee7e547bd2f0635607d1767c2aedc3c6e
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/01 - References/Raccoon_Base_Multi_View/02_left_45.png",412928,95a65e24086520e45fe818984f7fa7973284d192dd5768080b00660270b44bd3
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/01 - References/Raccoon_Base_Multi_View/03_right_45.png",411066,12d693e1c71f46d2691419a74c000080af8b943d438984a06457c51fbfb47956
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/01 - References/Raccoon_Base_Multi_View/04_left_profile.png",344949,2d6177b63b55839b9fe24a840c2e21d1803d2700c4fb7d08d6cbcf8a926d0dc5
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/01 - References/Raccoon_Base_Multi_View/05_right_profile.png",340668,5bc02dbfd4950797f08101f01b78827fa92fc9263a6e8d74f168054631d9d902
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/01 - References/Raccoon_Base_Multi_View/06_back.png",370964,06e12480d3c87f9ce70c9ca3d08b6c94e75aa57d46b6259a5edb44d60a08409f
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/01 - References/Raccoon_Base_Multi_View/07_top.png",346162,1406f07d368c5f78130863df6432fbbb27ed394855bad3b8bc5e740105caf533
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/01 - References/Raccoon_Base_Multi_View/08_bottom.png",345001,2b8f46d4a6dd0d8d013eb08309beb31c56a13ca6a21fbba6aa6b5b1e46f0403b
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/01 - References/Raccoon_Base_Multi_View_Approved/01_front.png",405496,633cf826ff6d95b736c38a8e5427733d46ce33dc600135b17fe21c23a08d7f45
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/01 - References/Raccoon_Base_Multi_View_Approved/02_left_45.png",420045,6e2c3d95b0882aa7179d0087663a8006c52cdd8b9d7360609e93b04990891aa0
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/01 - References/Raccoon_Base_Multi_View_Approved/03_right_45.png",418590,7a71de07b4c1ef8141a4aea6518e695af79b3af7db56159909d61cb3d12961e0
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/01 - References/Raccoon_Base_Multi_View_Approved/04_left_profile.png",385782,154afbbfc5ad599937c6e75f10d2ac70093d3c88cc5810d437346fc68762c1c9
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/01 - References/Raccoon_Base_Multi_View_Approved/05_right_profile.png",382125,d8c2c11a31ee341f5be82d57ab7293550c8d27dcc6c2236162225eb3e21e4933
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/01 - References/Raccoon_Base_Multi_View_Approved/06_back.png",407304,c5f2b480ccb37c776ee09c9dfb7847f185b92902c0a257909b427ec7c7a2779b
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/01 - References/Raccoon_Base_Multi_View_Approved/07_top.png",356386,a119c998b96405054b6bf5eb7c7963804a379c947cb35c56a6781bc52bc225cc
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/01 - References/Raccoon_Base_Multi_View_Approved/08_bottom.png",355244,11c9fe0c96c7ed34539c28552f1bad44fb5b23855ea102cabe7d066f7e24ee07
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/01 - References/Raccoon_Base_Multi_View_Face_Revision/01_front.png",405496,633cf826ff6d95b736c38a8e5427733d46ce33dc600135b17fe21c23a08d7f45
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/01 - References/Raccoon_Base_Multi_View_Face_Revision/02_left_45.png",420045,6e2c3d95b0882aa7179d0087663a8006c52cdd8b9d7360609e93b04990891aa0
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/01 - References/Raccoon_Base_Multi_View_Face_Revision/03_right_45.png",418590,7a71de07b4c1ef8141a4aea6518e695af79b3af7db56159909d61cb3d12961e0
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/01 - References/Raccoon_Base_Multi_View_Face_Revision/04_left_profile.png",385782,154afbbfc5ad599937c6e75f10d2ac70093d3c88cc5810d437346fc68762c1c9
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/01 - References/Raccoon_Base_Multi_View_Face_Revision/05_right_profile.png",382125,d8c2c11a31ee341f5be82d57ab7293550c8d27dcc6c2236162225eb3e21e4933
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/01 - References/Raccoon_Base_Multi_View_Face_Revision/06_back.png",370964,06e12480d3c87f9ce70c9ca3d08b6c94e75aa57d46b6259a5edb44d60a08409f
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/01 - References/Raccoon_Base_Multi_View_Face_Revision/07_top.png",356386,a119c998b96405054b6bf5eb7c7963804a379c947cb35c56a6781bc52bc225cc
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/01 - References/Raccoon_Base_Multi_View_Face_Revision/08_bottom.png",355244,11c9fe0c96c7ed34539c28552f1bad44fb5b23855ea102cabe7d066f7e24ee07
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/01 - References/Raccoon_Base_Multi_View_Slimmer/01_front.png",389704,0206299865c170b8e15f354a312826d9448542724fe678afea8e55a1ac6fe3b8
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/01 - References/Raccoon_Base_Multi_View_Slimmer/02_left_45.png",406910,a0cdb13507b1d21fd802fcb7274b6b9a4489bc90979a6597984c2af35f1f23a4
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/01 - References/Raccoon_Base_Multi_View_Slimmer/03_right_45.png",405679,77a94958392365474264eef979a52bb15559753c0a4ca07e94ee8b08901af664
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/01 - References/Raccoon_Base_Multi_View_Slimmer/04_left_profile.png",370663,bc3d4f44e2c793f89950cb0105f2da9a295c7828aee5491dd4a5417ce69a906d
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/01 - References/Raccoon_Base_Multi_View_Slimmer/05_right_profile.png",366922,129b5b9ebf25bf710e385d1ccafb633c741822c104afc168ce8261d6549c160f
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/01 - References/Raccoon_Base_Multi_View_Slimmer/06_back.png",386182,83bb35ae59324619d6f113b6c503f5356b1f7b262c2f18f37d0a9f1f5e849ee7
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/01 - References/Raccoon_Base_Multi_View_Slimmer/07_top.png",352845,dd1c3d65083a8fc176e4ec272695c5d58ebaa92d1cc8c9af7124c24b2a160425
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/01 - References/Raccoon_Base_Multi_View_Slimmer/08_bottom.png",355690,2ffbd8d0ebb3579b2d201a3ee31e568524c8b00d20c9139142cbb6660b22637d
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/01 - References/Raccoon_Multi_View/01_front.png",434245,a59e4bd2f1f9676e941a08f9a39e8bbf10865d97717a6c06e92a2d44771cfbc7
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/01 - References/Raccoon_Multi_View/02_right_profile.png",370411,895a0d815d792d5c91491087790691082d6cf3ccd777bea7220c1748ee9bc8ad
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/01 - References/Raccoon_Multi_View/03_back.png",411074,fe9527ae0560f5e3f1a2b1a50cffec285602ca018203d81c0440c2803f97aac3
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/01 - References/Raccoon_Multi_View/04_left_profile.png",368730,5f9bad87fc79673d19fb59426dc20406faae5e0217b6800d6fcbf6a0304399ea
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/01 - References/Raccoon_Multi_View/raccoon_turnaround.png",1733220,3491ef432c46d965ecf7d86c95f749c7938aed14bb24bcf30c7bee2d2f672330
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/01 - References/Selected Modular Gear/01-techwear-hoodie-plate-carrier.png",265721,4d47faf9639ca3abad4bb14bbfac79e71478e46c56034df00f6f860e646aa0fd
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/01 - References/Selected Modular Gear/03-cyberpunk-bomber.png",237964,3547a6fcb9213664446692b1cc96a69de5903a948f5545d4f3e6bfdffcb1559e
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/01 - References/Selected Modular Gear/06-stealth-turtleneck.png",164283,14a6fe06b38725b9f70df8ebe1976aaf084edb224191a1d1a594cfc3a3d3a9b4
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/01 - References/Selected Modular Gear/07-plaid-and-graphic-tee.png",229960,921a52dd07e4fd45dd5b2f0f3f0afbdb1036bfbdf20f02d214e5a8391ec9aa34
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/01 - References/Selected Modular Gear/09-samurai-cyber-armor.png",240465,fc537ed9d5d24b030359440e282d01c4aca5861b20af4919d75e4696d367d7f3
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/01 - References/Selected Modular Gear/10-formal-vest-and-green-tie.png",202766,7336a3b4c75cee5fa718b099858d8c2991732e677c31415f5cc61546f4e54be9
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/01 - References/Selected Modular Gear/Original wardrobe sheet.png",330487,2b303d1ca591bd5afc08a2fe208799dc9747666d7e08b9fa0ba10529ecb6c55b
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/01 - References/Wardrobe_Multi_View/Goggles/01_front.png",333351,dce31a0d82f8506fdbf0561784a72539b2052f7ac715c0743ba886d9b3496488
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/01 - References/Wardrobe_Multi_View/Goggles/02_right_profile.png",331829,69ceb97099842a065a0dc008386be63b5c2a6401b37aef3f41e2b40ab54dd148
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/01 - References/Wardrobe_Multi_View/Goggles/03_back.png",352117,b262a0257f77ed9937bdf8a54300794c362ab8f6dbfcb3ea572a3da4e8555fd5
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/01 - References/Wardrobe_Multi_View/Goggles/04_left_profile.png",332150,bc1f63c05cd075d5525134b71811814a595aa659ce110570032b7dc9cd61d65e
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/01 - References/Wardrobe_Multi_View/Headset/01_front.png",316810,5b767057ca643133015116ce63c0eab826fbe989d6fd7bddd5aa31d709396d18
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/01 - References/Wardrobe_Multi_View/Headset/02_right_profile.png",288652,2213812385607eee0a4d0009468c379fde8b3938cde6629d1df8f56deaf85039
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/01 - References/Wardrobe_Multi_View/Headset/03_back.png",305731,3e39493768a8994adde85ae7cdb0cdf86a194f22f27fea2d1cdb17ce6cbf1bb8
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/01 - References/Wardrobe_Multi_View/Headset/04_left_profile.png",281767,a694a79183cef1a6d41faba043cfe764da6476d67f6e201d493c0f6ed891024e
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/01 - References/Wardrobe_Multi_View/Hoodie/01_front.png",383109,726650f4e0972d1e0832addbf2f1423fb53678edc800b275b016eb7b40c102b6
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/01 - References/Wardrobe_Multi_View/Hoodie/02_right_profile.png",292205,cdd9f057f290aa1a47cf2a4809d6929248cbdc895f886d784555b1aec388c89a
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/01 - References/Wardrobe_Multi_View/Hoodie/03_back.png",365192,45921c46739162ea0f8b588873f50969450517af4b0eb926391d1726ab791a54
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/01 - References/Wardrobe_Multi_View/Hoodie/04_left_profile.png",294029,de0179ad1b4867f8a9ef35a255d7ef16c242397b9afc0f207dfbc93481ef9a73
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/01 - References/Wardrobe_Multi_View/Tactical_Vest/01_front.png",394734,288c0d1959fb4ae02ee2d71b3bd792c1e1ebf01aff2e4715b94dbfb200ec60ff
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/01 - References/Wardrobe_Multi_View/Tactical_Vest/02_right_profile.png",329709,c3b1f3790789f58bc2f84c22167405d6d3647cefa9d7cc5feb0eca0fe1bc144f
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/01 - References/Wardrobe_Multi_View/Tactical_Vest/03_back.png",386667,2bc838247afeb24a251efda8de6dc0dd4a05f6c6c5b3cb39136305069c180b57
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/01 - References/Wardrobe_Multi_View/Tactical_Vest/04_left_profile.png",330189,0a71959e126c668b7d261d1234e96a54e5cd0f3c14ca1514ee08c0442fd085d5
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/03 - Character and Rig/Private Preview v1/Raccoon - OBS.glb",15606660,7b76a8337616ab0a4cf7d9f92bb1df8265d023451974e5129d2f826913ca0fcf
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/03 - Character and Rig/Private Preview v1/assemble_dressed_avatar.py",11735,79d04e78a7fef75b6634b34b3ccb78a4788673571e0e9046915818993359f008
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/03 - Character and Rig/Private Preview v1/build_base_rig.py",22144,ac67d3ee06490bcfffa63e42288bf7b7b39341e59458f8aa59415fe79a81a375
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/03 - Character and Rig/Private Preview v2/Raccoon - OBS.glb",14514784,24c49eeceb05806d284b4a86a42ebbe6df253ac53b380408c567509a102e2447
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/03 - Character and Rig/Private Preview v2/assemble_dressed_avatar.py",14224,e786b89deb75d20e8d91fd07a860c82b0a8adeef1f0d410c06afaef66b499a2d
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/03 - Character and Rig/Private Preview v2/build_base_rig.py",28736,63ac4253f58937670563d1c70e3dd5e18f882ea4112cb94441cba2ea2be7fcdc
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/03 - Character and Rig/Private Preview v2/review_portrait.py",3884,f72ac3245c7a48d1f3015f67845162d6cf7edbf78c40cf120d0097ba34590c26
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/03 - Character and Rig/Private Preview v3/assemble_dressed_avatar.py",15229,3d4a57370c87b66e3af87771a1f6fe2fc56ed8cf54b13485ac164a860393fd9c
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/03 - Character and Rig/Private Preview v3/review_portrait.py",3886,ee3f88be3e7c169f88878d08f5e29c396f41a11675519ca357a6853acceead9e
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/03 - Character and Rig/Private Preview v3/verify_export.mjs",2552,50e2a983495c77b2fe50a9e9c90ec51b8669e5ae8b046f5ce3b5624684e48e13
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/03 - Character and Rig/Private Preview v4/Finished Face Maps v06/Raccoon Face BaseColor v06.png",1548925,b8ba5ff1d24422ab3168bb35bc8b14b32c0514264d3c5af19b76dfca0dfa8eb8
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/03 - Character and Rig/Private Preview v4/Finished Face Maps v06/Raccoon Face Roughness v06.png",304632,fcac32c780f952ab20b562f0d3ac701d7e75d807b6e853727455dcf0f2c7c0ea
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/03 - Character and Rig/Private Preview v4/Raccoon - Face v06 Motion Study.blend",53343492,f522c9003d102b12d9ebc62e0e767f7328ef854f60a6ec72287ca8903a193a7f
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/03 - Character and Rig/Private Preview v4/Raccoon - Finished Face v06.blend",53344271,3364140a6cf0303b892c1e6f5b7c3ff7b95d732482b7bb5792fa6174e3d9c573
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/03 - Character and Rig/Private Preview v4/Raccoon - OBS v06.glb",30573160,cad60648e18563c4f3699840860a92ebbd6ad1546ef2ca5960441c01c8187279
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/03 - Character and Rig/Private Preview v4/Raccoon - OBS.glb",32869128,d616bca46f23a54688826d944fbdfb3911981a594522e3c3b61b827e12ae5991
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/03 - Character and Rig/Private Preview v4/Start V4 Private Preview.ps1",237,f5755042707e9e6c3dbfce0bfc7bdf9174ee87a3f39a2d4a81114e9299132680
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/03 - Character and Rig/Private Preview v4/V4 Runtime Release.json",209,7f0797f378e003935b579b50916bb32c436f85a8eb8b55174b7d6431cc9c4503
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/03 - Character and Rig/Private Preview v4/assemble_v06_dressed_v4.ps1",1514,839b7caaeac0db45e9c3da73193d563ca0716a3a463e42025ddced9dac029d57
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/03 - Character and Rig/Private Preview v4/build_reference_v05.py",24600,f599876a27cc780940a50e418f5e1ba4a3e8850df50eb063b0d189b89fc07482
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/03 - Character and Rig/Private Preview v4/build_reference_v06.py",9855,0ac3d5a6ab94a1180cb2ee105816686c42fc1e38354813d3c6a0d1a9fca3153e
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/03 - Character and Rig/Private Preview v4/build_v4_dressed_from_clothing_patch.py",7866,1efce68b0f99749cd1d9fecdf3843a9a0324137b02a2339f28115e0e07073ff4
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/03 - Character and Rig/Private Preview v4/build_v4_face_likeness_01.py",18303,b83cff5a4683dad9ac6bcaa76498d5370fb8bebfeaa182f0a94765cad3c73a9d
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/03 - Character and Rig/Private Preview v4/build_v4_face_likeness_02.py",20704,366ca38798ee56e45d796c57c21a9220035e62965e3d0207e096575e5132b97a
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/03 - Character and Rig/Private Preview v4/build_v4_head.py",31859,967e0c989655a53d44db74eb00787456378e59bf9d7e4d1069276cbd3c45aa82
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/03 - Character and Rig/Private Preview v4/build_v4_stage5_v1.py",14282,46f8eac0fc63be9d9e8ba588f907d8754a6625516b12ef7b9b94085c2fe48594
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/03 - Character and Rig/Private Preview v4/build_v4_stage5_v2.py",14644,c47a1b5d57458415496a6195ac9460e4cce5709fa67cd297f57e3f5dac2a8b96
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/03 - Character and Rig/Private Preview v4/candidate-02-patch-diagnostic.json",37857,90e532a360e14c4c0992c969908f6c445bc028f00fde61505eab8ceac724d7f8
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/03 - Character and Rig/Private Preview v4/check_v4_dressed_fit_v3.py",7806,0c1ea74e6a54f9dfd0c2da21997d528c00e3e0b0a532650d72792a547b46c610
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/03 - Character and Rig/Private Preview v4/check_v4_runtime_compound_contacts.py",4395,19789404291369d951baefda32e509b2fc0826f005d9806c33e4b50bbf25eada
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/03 - Character and Rig/Private Preview v4/check_v4_stage5_v1.py",20876,dab87617a3d7ce3154d085b9e1adbcda58bbc54c4a667916961af24b4cffb11d
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/03 - Character and Rig/Private Preview v4/close_reference_v06_seam.py",4222,d9165ce8f31a5faa9f22294ff9710c9f0077f0b0b813244c6f16e46c54401177
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/03 - Character and Rig/Private Preview v4/constrain_cheek_sweep_02.py",10438,17bde5738e2d1109fd5a409138d73936c9ed2571ec5afe05b3776251fd9d0c99
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/03 - Character and Rig/Private Preview v4/correct_v4_face.py",20771,fc23283ddbe31c7e4af810c21ee269ee7650f30429262d50e53cb63af8c44dc3
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/03 - Character and Rig/Private Preview v4/darken_v4_stage5_rail_v4.py",4042,ccab20156aadae7f4d03f6afaa390f83e1c05ae42509dabaeb4f1b0649a40daf
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/03 - Character and Rig/Private Preview v4/diagnose_patch_normals.py",1249,33d20a12a2d7aee625cb7151435d55a48ce3c460559b09ad9d89e67050d3f780
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/03 - Character and Rig/Private Preview v4/diagnose_v4_cargo_uv_v2.py",832,9cc6d17d2d78e4ed66c404e8cc0d5fd08708bcb6fa9387d7d4e6261b3fcbae49
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/03 - Character and Rig/Private Preview v4/diagnose_v4_clothing_shoulders_v2.py",1765,fe1ad49cb5ecb34991727cd813509700491ecc6639f1ce33bce0cbee9f6c853e
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/03 - Character and Rig/Private Preview v4/diagnose_v4_clothing_v2.py",1249,c297a4e025d4cef0f79c2aaf6db575bf4d1c6e7e32727b757f1eec0b85d76230
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/03 - Character and Rig/Private Preview v4/diagnose_v4_neck_openings_v2.py",4565,a57b80b5a7249fc8d0d198775d5fbb9e3a4a57c7bebb1772543be3c3daae3b66
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/03 - Character and Rig/Private Preview v4/export_v4.py",11732,35d1c8b30999fd6983b23b9e07ba39834aa88bc5c5e56f9f108642651802f470
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/03 - Character and Rig/Private Preview v4/finish_v4_face.py",28022,e86f52af16a9740682086a37d93c278abfcdc6e38345a2d60ec0bceadf6c981f
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/03 - Character and Rig/Private Preview v4/finish_v4_face_v02.py",8918,0005a690ec0dfbe641edd1ba5c1cab2a3d27f289b053ff5dfd81161b9942b5de
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/03 - Character and Rig/Private Preview v4/finish_v4_face_v03.py",17182,51b5ea4df185b640c12f0df46d1b423f496e0c787c3aab9a430f53fe1f7fac72
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/03 - Character and Rig/Private Preview v4/fit_reference_v06_controls.py",11006,c6721fd45715f7ffb2e19675f7cd1fc15b189c08a55986d669e7180d4c875513
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/03 - Character and Rig/Private Preview v4/fit_v05_stage5_strap_v5.py",7215,4163367058d438fcec65d550761b1d4ef299f187a51d1f573b5ca132ac9c4557
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/03 - Character and Rig/Private Preview v4/fix_v4_stage5_boom_v3.py",6682,7cf6fd1f8d1dd138973ae2c5f7455895110274a79830988b33be55e69a299710
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/03 - Character and Rig/Private Preview v4/head-build-report.json",3200,223c09c350e035bf2fc114631a43c83ca47f7ab1958843d990646bd5d996f2ed
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/03 - Character and Rig/Private Preview v4/inspect_boom_contact_cameras.py",3716,bd4c7dd9c717fca0af66fa728741eb6caa584de205ae7b215e4419404d53c6a8
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/03 - Character and Rig/Private Preview v4/inspect_v1.py",3019,41f42be344dc4da3cdb13e3e779c7a797382b7cc5ff5349cc73328ae78962b9e
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/03 - Character and Rig/Private Preview v4/investigate_cheek_corridor_02.py",9401,e87cf41dd35cc933a17edf96accc319162ccea1ad32519b92e52a7303143497e
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/03 - Character and Rig/Private Preview v4/paint_reference_v06.py",8485,c38c339d4c9b8abb106d16de19c7ece20446d068b400f922977893f015ed0ff9
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/03 - Character and Rig/Private Preview v4/prove_local_boom_study.py",11194,1e8d3aadf1cade635bbd2af39d25f9d6558462cfe28155c28d0ce0e176a47a9d
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/03 - Character and Rig/Private Preview v4/render_boom_near_contact_comparison.py",3710,94759a05f234c43587b49382d3746d6ece9d57d3a607898d17ad45a437d591a2
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/03 - Character and Rig/Private Preview v4/render_v05_gear_candidate.py",5054,0afb38b3ba7c9fdf0c0a9075e5fb5b52e21d9bcfdcb9110e5bade5fc55919e7e
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/03 - Character and Rig/Private Preview v4/render_v4_clothing_v2.py",6103,415c1803707aa9ab829c550c7741b50753f17fa66fd5ca1ea72e41ce67c2b717
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/03 - Character and Rig/Private Preview v4/render_v4_compensated_contacts.py",3297,bbd9899bfd2d1aca0406d82e8a8a85427483e6b9c57170927752355e83cfcb33
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/03 - Character and Rig/Private Preview v4/render_v4_stage5_rail_v4.py",3264,fc8d1133542b0378da8382641a8791782aa367898c67b9aab18b2b7a1b63ac90
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/03 - Character and Rig/Private Preview v4/render_v4_stage5_v1.py",4103,114b924a662530033c58ae9ce35f38dafd50b6bf4f1762844c540d56d8d4d2dd
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/03 - Character and Rig/Private Preview v4/repair_v4_dressed_v2.py",15559,ac8039badd1fcd7be9c41867f20eb14959f8c4010112222ca4e05e4cdf53ec8b
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/03 - Character and Rig/Private Preview v4/restore_reference_v06_paint.py",4234,841f853e3ec8a89432af9e4041662e3a8416ec4da2c449604e965c0faef01dd5
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/03 - Character and Rig/Private Preview v4/seat_v04_teeth.py",12459,77db142d8628e15957b1cb79ffa63bba2d3b9798eb2d6ca465d47affc01de9ba
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/03 - Character and Rig/Private Preview v4/seat_v07_pod_hardware_v7b.py",7430,7c1937c2110c4a14ad2e2e9af0bcf898808ef6c176df6b6c636fdf2c48ad3b95
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/03 - Character and Rig/Private Preview v4/smooth_v4_lids.py",11438,94ab70c80558098cfaba311c001bbf259cc74d1a13829e37681f0ee17c03a233
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/03 - Character and Rig/Private Preview v4/stage5_headgear_recipe_v1.py",17158,dfda2c2a14797e73296167f72250776bcaff41af19bd836bfc37ea50906a5ce3
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/03 - Character and Rig/Private Preview v4/stage5_headgear_recipe_v2.py",18433,94b94c52b77ee476b34392644181b240785288ab8a3a43a0ec70114cc92dbe7c
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/03 - Character and Rig/Private Preview v4/study_cheek_sweep_01.py",10181,78b5b190906abaccbe70fd9b86418200dcd8e23e6d785e64a4ef3b289ab8cdf9
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/03 - Character and Rig/Private Preview v4/study_v4_local_boom_fit.py",15728,2179f7a6eacb947288a3c7767feb4f7f69901a77b55310de8d0d087175fc9e8a
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/03 - Character and Rig/Private Preview v4/test_v05_optic_finish_v6.py",5222,3424764637aefa313e0f1963dde70d658571be0f26632b215beee155bebf6693
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/03 - Character and Rig/Private Preview v4/test_v05_pod_finish_v7.py",6677,732e9adc8e7807d5ba0353c0b349dddf96529fcb6ec9d74c5e5b1acba16486e3
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/03 - Character and Rig/Private Preview v4/v1-source-inspection.json",13128,26f53b1f3f48abc91c302efe0cd3c7f44b5a0f86c12aa63700eb2e73cfcb8108
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/03 - Character and Rig/Private Preview v4/verify_finished_face.py",5548,a60a7e62ed150f1192ff330607aa0f822bc0f797eb9a1030b1d242fea97946af
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/03 - Character and Rig/Private Preview v4/verify_v4_clothing_v2.py",7160,bf0249aebfe63c3d6adf35a1af6bc88332fe4ffb95b6949fba63a696bd6ed25f
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/03 - Character and Rig/V06 Seated - Expression Rig/V06 Face Tracking.py",14405,b259adbe902191b2cefac0494e99283de6cdcf15010e9715c783fb5187dc18f6
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/03 - Character and Rig/V06 Seated - Expression Rig/V06 Seated - Expression Rig.blend",42148766,8ef4a77acfacabe62358d20058aaa8ab26a2df73ed4443b729adb5f3a142a281
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/03 - Character and Rig/V06.1 - Face Study/V06.1 - Studio.blend",53640237,c7afba5c25dd581c45b1bf51ba10d194fc60f9460ab6183212fcc54ff6de0ce8
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/03 - Character and Rig/inspect_asset.py",4449,0bf3acc577deff40576a2e5b229a68a7e310b36851097b83c26644f77e2fd36c
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/03 - Character and Rig/render_review.py",4194,6e8a8b9484651ab839343b4a0dcd29cd9d91a604a5c7fab490c22028a4fcb49e
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/04 - Wardrobe and Props/Goggles/Goggles - Fitted Candidate.blend",1517575,36452965abaa161e4ac106365a49fe3c883e866d87360904f54d291582b1c9d9
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/04 - Wardrobe and Props/Goggles/Goggles - Fitted Candidate.glb",906300,36c1d06c4c296bbbaa2145dc0ac6eda344e61daedccb4eaef59675c41826f1ff
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/04 - Wardrobe and Props/Goggles/Goggles Integration.md",932,268371ba7e61f1213f35747c6838c3e419ea8956ab1d858a387a959e43aff2dc
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/04 - Wardrobe and Props/Goggles/fit_goggles.py",5369,2203e4f9862bf1349f62a92a146cfcd4a03f26dc8580bf1ff68e0647159166e2
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/04 - Wardrobe and Props/Goggles/goggles-export-verification.json",351,cf38ba00298488c235f1b8fa48f791255e338a3a3698e2f043309ec0380eea30
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/04 - Wardrobe and Props/Goggles/goggles-fit-front.png",415308,1afff8c526640ae6e587efb59c4f853cbf1b88e1af8397829207feca60a651b5
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/04 - Wardrobe and Props/Goggles/goggles-fit-report.json",1074,5433f54ee88485159fdd5781ee7e8b0ccf0bf91b5942e0b643f2a782190acd15
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/04 - Wardrobe and Props/Goggles/goggles-fit-side.png",437220,88a9ae9c268de7624396cbd629db3ef1cec5e609ad98a836dc7d48f7b191a2d0
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/04 - Wardrobe and Props/Goggles/goggles-fit-three-quarter.png",408159,7986a55fc1d1ba50b76e21328da6c0d391b41bf30cb8d5c1fe3b5bc27ac6c02a
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/04 - Wardrobe and Props/Goggles/head_fit_measurements.json",1349,dc1ed7d0c6702ac742f2cf39daf54ae3b003a0fd4634f63de88696b874b8940f
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/04 - Wardrobe and Props/Goggles/inspect_raw_goggles.py",2521,7f67a7554328f5fb93fef4453d46397e329a129afb9d682f29a3a9bd2f780ffa
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/04 - Wardrobe and Props/Goggles/lens_measure.py",578,b6392764f154b72388102365e83d6439e5c5f36628303217b5699eb708b8c915
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/04 - Wardrobe and Props/Goggles/measure_head.py",792,cc22cd00ddadf77baeb546215eded72af13a754696a7c4d42b41d537bf54cc1b
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/04 - Wardrobe and Props/Goggles/raw-goggles-front.png",297750,ade1afb04c11f5b62b9981554d4b4e432024bd9ba6a86bfa0e5fba7cc62c734b
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/04 - Wardrobe and Props/Goggles/raw-goggles-quarter.png",296045,8130bea27735606fe8d5c6386eb68fdcbc0da36993c40f10b4d34280ade90a7c
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/04 - Wardrobe and Props/Goggles/raw-goggles-side.png",272891,7014d8580baf47962e26adef44363ecc1b68259f5314cf28a20ca2f0910da439
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/04 - Wardrobe and Props/Goggles/raw_goggles_inspection.json",322,f3b7adfe660c090ee1163ec057756975bf1547351c4adce7abe0da9170809c97
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/04 - Wardrobe and Props/Goggles/verify_goggles.py",1553,5453b6fb6f7c1a81d2561d300fa25bbf9b70bf00c3d9d6a8405d8e99c20152a8
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/04 - Wardrobe and Props/Headgear - Final Fit/Headgear - Paired Final Fit.blend",3905733,19e06669867226c94fb09e2ff90f4caa7558291991afdfd59d5e9dcdbb00cad3
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/04 - Wardrobe and Props/Headgear - Final Fit/Headgear - Paired Mouth Clearance.blend",3893619,e9d5af415ebdd315bf7922d3d327e7dc978a2b2235b154e8120f177cffbe052f
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/04 - Wardrobe and Props/Headgear - Final Fit/Headset_B-front.png",465234,a20f7e624d25b2f70d3abdcd4d6d8d9ecee0ff2f70de12c0dd6439fa5399fd27
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/04 - Wardrobe and Props/Headgear - Final Fit/Headset_B-head-turn.png",473335,91b1754baa5d1433cbe28803bb3baae26473be407d219aa0972ba22e43dbd029
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/04 - Wardrobe and Props/Headgear - Final Fit/Headset_B-mouth-clearance-front.png",464903,604b8657e62a995c77dabaf81cbb4d95b77c9f1c76c316d0facaed479e012ba0
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/04 - Wardrobe and Props/Headgear - Final Fit/Headset_B-quarter.png",461244,5a0de7624f1d7b2ba17dabdeb3530537d54cf8053f193f0f3252d22644ae6d4b
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/04 - Wardrobe and Props/Headgear - Final Fit/Headset_Teal-front.png",458904,6944ae1f48319a3701adb7719d67f1f45fa5e70a6771ecf6fd603d889924be4d
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/04 - Wardrobe and Props/Headgear - Final Fit/Headset_Teal-head-turn.png",464581,9dbbd0a614c7424c8710377f9e353dffc78badc0a24a27abaec739b19dde4678
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/04 - Wardrobe and Props/Headgear - Final Fit/Headset_Teal-mouth-clearance-front.png",459475,7a8072852e3b549d2693866a6c94bfd4442622bd5d20bb158d2cf5e4e4225da6
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/04 - Wardrobe and Props/Headgear - Final Fit/Headset_Teal-quarter.png",449828,892af2cdc0d994514bbe811c69c237cee0a00ddbe91f7c92460e946cd65c61bd
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/04 - Wardrobe and Props/Headgear - Final Fit/Mounting.md",1267,d1d82c99cb2b3b8e75b69b3c998b0609bd5a83cd443503e5a226ab457dd36723
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/04 - Wardrobe and Props/Headgear - Final Fit/build_headgear.py",7584,fdf154abf19a09a692926c8c8eec0a2474f77f8d2e230936e93c2b1b195b1e07
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/04 - Wardrobe and Props/Headgear - Final Fit/clear_mouth.py",2412,403162301d0a6e386aa8bc49d5ba48c3fc379926278064eb35ac281066ad4aa6
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/04 - Wardrobe and Props/Headgear - Final Fit/headgear-fit-report.json",4398,92dcbd22c19e7d59cc4142fee46c0336e505543e8ec9c40dc13236b98a13e40c
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/04 - Wardrobe and Props/Headgear - Final Fit/mouth-clearance-report.json",942,e61a9a4cc224ef814694a94a7458f504453fe40e4a82ff86dfb5742d2cd2c70f
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/04 - Wardrobe and Props/Headgear - Final Fit/render_mouth_clearance.py",1590,4d0222209bb587f62d4e75a9b9d76f3c9ae7c6a3d655d5d0eeae9df217e6c13b
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/04 - Wardrobe and Props/Headgear - Final Fit/verify_render_headgear.py",5731,2ccb07c6f855d8d80c6ed4ca9ab8ff9a8e9fddcfc93c599fdd7a4ca7b45d4511
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/04 - Wardrobe and Props/Headgear - Reference Polish Max/build_reference_headgear_max.py",15713,f2169d0bab9cd643e2767811c2908634574736d790348adcf0b6548aa1f64b86
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/04 - Wardrobe and Props/Headgear - Reference Polish Max/verify_reference_headgear_max.py",5035,78114c6ea83bcb9e7385c8efd1714811c69ef3f44e8ff08db1111b4d0196b850
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/04 - Wardrobe and Props/Headgear - Reference Polish/Headgear - Reference Polish.blend",28245362,c2bea3d8fb27b805c26716bc5b77c61802b30516c4d5cd0d65ce01eed194fcbc
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/04 - Wardrobe and Props/Headgear - Reference Polish/Headset_B-front.png",571358,3bea0253e79ee5bb1a1a6c74b24395eca7a40fbeca7906eb299a9534a309f8f5
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/04 - Wardrobe and Props/Headgear - Reference Polish/Headset_B-profile.png",532841,79c019566325ad688c265a5556ecc0261ffe39bfeede835daf77cf9132756c2c
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/04 - Wardrobe and Props/Headgear - Reference Polish/Headset_B-three-quarter.png",575723,15abb5bcc256cff14bc9cbaf3b8ff8ea13be117e2dd665395f64885291f94921
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/04 - Wardrobe and Props/Headgear - Reference Polish/Headset_Teal-front.png",571171,11af11c79cd51bcefbebb99c379e0800dc2662df8143af388cb75b85ce65b609
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/04 - Wardrobe and Props/Headgear - Reference Polish/Headset_Teal-profile.png",534668,716cdbf622e93dad69b062085574b46f733b1084b44947de1d24d0400f4cd51f
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/04 - Wardrobe and Props/Headgear - Reference Polish/Headset_Teal-three-quarter.png",575882,b25e5b69ea2951ef5957bef46a1b16b283a94338749517015603b2ec3760db1c
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/04 - Wardrobe and Props/Headgear - Reference Polish/build-report.json",309,faf70978af84c5ee0807b0ffbbab379193e22b5f9745f8ab317306fa085c5443
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/04 - Wardrobe and Props/Headgear - Reference Polish/build_reference_headgear.py",12195,38d2ccf493d0d92fc55af2b0887b7ec6017f0b8ad0831f535760fee54e8f9197
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/04 - Wardrobe and Props/Headgear - Reference Polish/fit-verification.json",20314,e7c2105ade1b284877620847dfca4bf44573f9d524581df8038b12d720a95aab
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/04 - Wardrobe and Props/Headgear - Reference Polish/verify_reference_headgear.py",5035,78114c6ea83bcb9e7385c8efd1714811c69ef3f44e8ff08db1111b4d0196b850
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/04 - Wardrobe and Props/Headset/fit_headset.py",5015,2b43123ea3b2d0f5dc8c8a9d659c911550271647ff8d58e1b872a2e1c867081e
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/04 - Wardrobe and Props/Headset/headset-b-fit-candidate.blend",1508933,f00454f6fe0e7b9847d1d3bf1d26f5efa5a72bfabd5e0b20257404f64c3778c8
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/04 - Wardrobe and Props/Headset/headset-b-fit-front.png",458237,a798a499ffb0dc08f0a0c6b8d707a82435402b5b2f8ddae2916655504276e8e6
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/04 - Wardrobe and Props/Headset/headset-b-fit-profile.png",448645,31a497d334aa3398c78453072e075ddd3b374b11a99cff63b33f3b2b2c4db1b2
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/04 - Wardrobe and Props/Headset/headset-b-fit-three-quarter.png",451728,03feb2ae6e966edc339c3941f9ad61dbd3dd5077bc1519f1c996a94a95b8c5ec
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/04 - Wardrobe and Props/Headset/headset-b-fit.json",384,451d758a36b63fc0ab1f1dfb623bed094d8366c1b8f81f36543d26d6e2906510
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/04 - Wardrobe and Props/Headset/headset-b-rigid.glb",932948,b94e46f8325660c706f892747c02f2119b4da936986ac2b181c6e72f178c693a
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/04 - Wardrobe and Props/Headset/headset-teal-fit-candidate.blend",1516290,a295ac95120379a6092818eefb832a3dd4847124f9f46b5e95d9deb017caa010
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/04 - Wardrobe and Props/Headset/headset-teal-fit-front.png",448558,8b07b55d01b2ab59efd62b07980b3758c4bfe18ff5f6fb1d166da156b87ecdf6
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/04 - Wardrobe and Props/Headset/headset-teal-fit-profile.png",419645,6538a88d9fbf85545cea7c74c8f3171bf4b8f53ec1877361dd0d715699765158
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/04 - Wardrobe and Props/Headset/headset-teal-fit-three-quarter.png",435508,0dd486807792967c2b9529530f0a3839ec1c51244bc9797d4cc4f91169a2429c
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/04 - Wardrobe and Props/Headset/headset-teal-fit.json",403,1455f722610295ebff98f6ba5c6a055acdb0060c0e30cf77f3582e659bdd40bc
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/04 - Wardrobe and Props/Headset/headset-teal-rigid.glb",933640,8ce4603f0229114322a6dac7ad1ee83a78e7d05d665b9536d925c4c3be8c9c9d
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/04 - Wardrobe and Props/Headset/mount-contract.json",1489,1be007b92e6df73cb26a476f97b04e2612c986b06ecefbb2626126089cd57640
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/04 - Wardrobe and Props/Headset/mount-verification.json",1226,8172e225272cad2cac8fb6067245709e22f219b878ea69e3fbe78e4d5fbfd5c8
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/04 - Wardrobe and Props/Headset/teal-raw-inspection.json",1402,730d93b7aa714e67e0fab5d3382930a0c8bf2b6a284e0480db0e679072104e5f
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/04 - Wardrobe and Props/Headset/verify_headsets.py",1616,97f8bd7ee49f79d33b95b88fd85763d5003f87c9f5c9d0fe6dd39034f8e71fc5
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/04 - Wardrobe and Props/Hoodie_and_Vest/Prototype Status.md",1552,6386df6d1757e4fc29ee04c4900d1f4a3fe2dc7bdae8a3fa56c9102a10d6a884
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/04 - Wardrobe and Props/Hoodie_and_Vest/body-fit-landmarks.json",5510,0667bd8660275e38546d11c74f4a95b9d53823bcd4d285a48718f6309cdd002b
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/04 - Wardrobe and Props/Hoodie_and_Vest/body-mask-report.json",236,261b9f89383b5ebe79f868769cda2efb358383a758e9a4efccccba7b3327b035
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/04 - Wardrobe and Props/Hoodie_and_Vest/build_prototype.py",2382,e4f0118f989ef8d770b7ff4f4c61e57936b6a959d26ad7c27401b133721e36da
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/04 - Wardrobe and Props/Hoodie_and_Vest/export_prototype.py",2142,d8b9225157d3c29354078a2f67b21322f57bbd14a59eac6bdc32350157879ba7
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/04 - Wardrobe and Props/Hoodie_and_Vest/fit_layers.py",7018,ab210a6ea5835e228495864b4353cb2bad95bd38ed300bf040146ddcba51f2f7
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/04 - Wardrobe and Props/Hoodie_and_Vest/hoodie-isolated-review-back.png",411883,b010ea720d076b133f3c6fd942484ecb092766c49330b73ee5c0e14ed80c1a8c
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/04 - Wardrobe and Props/Hoodie_and_Vest/hoodie-isolated-review-front.png",416587,ae9c3d5f2f52d40e94578974f94d0b922342b677876960b07490d774a5815c0f
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/04 - Wardrobe and Props/Hoodie_and_Vest/hoodie-isolated-review-side.png",383554,da1dc2d35b789987f98ce8a42dfcb1a3bb07dc48fd668911e979347b2b2f687d
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/04 - Wardrobe and Props/Hoodie_and_Vest/hoodie-isolated-review-three-quarter.png",416103,1c3af399089d61172e0604b8f7583c80cc25334c7139530e5011915b48c0dd98
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/04 - Wardrobe and Props/Hoodie_and_Vest/hoodie-isolated-review.blend",2621657,80c42182883eb3171c6466d7f0cf6ae12c3757a8e7877bc844107decb69b75e8
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/04 - Wardrobe and Props/Hoodie_and_Vest/hoodie-original-openings-review-back.png",402095,8539812319073ee6c7face5832c1b272468d51902211b3a849f93e09461306fa
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/04 - Wardrobe and Props/Hoodie_and_Vest/hoodie-original-openings-review-front.png",412231,bf4577aef2e28eb52e7ade7a43aad2c0870fcec19087a1f496520d64426f04e3
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/04 - Wardrobe and Props/Hoodie_and_Vest/hoodie-original-openings-review-side.png",379297,b27417a5fd344e4e240f2373898e0b61c1084620025117097f4785acb76557c7
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/04 - Wardrobe and Props/Hoodie_and_Vest/hoodie-original-openings-review-three-quarter.png",412321,a7388acbf32f36032f89a69d914e1ce9708ce682829fe1d50fb64ccdcce0e8d1
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/04 - Wardrobe and Props/Hoodie_and_Vest/hoodie-original-openings-review.blend",2634159,192701cba9f916b07aa0b20ae8572ea58aab392dda6596e2e89fb0be704fd72f
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/04 - Wardrobe and Props/Hoodie_and_Vest/hoodie-vest-fit-candidate-back.png",499685,f101e028de63166bac144918f207a1cd6cac3670500948adee72b6b73d8426f1
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/04 - Wardrobe and Props/Hoodie_and_Vest/hoodie-vest-fit-candidate-front.png",523970,85e757e0ab2c7e12bd77c2f9f0b5e9b2dbde576ec486f0435c7b85babd209b8b
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/04 - Wardrobe and Props/Hoodie_and_Vest/hoodie-vest-fit-candidate-side.png",481772,0ff3ab77c7eb3b32c0970a9cb674114b5fd8f5a0eb1e1eaf33c483703fcf50b4
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/04 - Wardrobe and Props/Hoodie_and_Vest/hoodie-vest-fit-candidate-three-quarter.png",522087,514563dc13b12792edcd7b15ad20ea24d62ecbfdd68daf8c08652c95619f2d67
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/04 - Wardrobe and Props/Hoodie_and_Vest/hoodie-vest-fit-candidate.blend",2619767,60db9d983770e23a874e8590e1e5fd9974ef48477c30a5a663df7a180a213991
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/04 - Wardrobe and Props/Hoodie_and_Vest/hoodie-vest-fit-refined-back.png",514309,8c05acd5e467c093f4a50bfdebb90596d8c986a556269b662a506af78549c27c
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/04 - Wardrobe and Props/Hoodie_and_Vest/hoodie-vest-fit-refined-front.png",527393,0f8788362eefb98262c4fdedaaaa6edec20bb42b1df592854008c907306079e8
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/04 - Wardrobe and Props/Hoodie_and_Vest/hoodie-vest-fit-refined-side.png",489791,5e31ecb89fbaf6d82bf8ac60a3ef4f31b4a4f1bd16546dd1f460bf4994f993fa
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/04 - Wardrobe and Props/Hoodie_and_Vest/hoodie-vest-fit-refined-three-quarter.png",524233,987524d387712f7b93ed194a96c51015adb394cf0de9c2f59860b789a6a06d56
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/04 - Wardrobe and Props/Hoodie_and_Vest/hoodie-vest-fit-refined.blend",2621658,682c5192f89de874cb64e7ca2b2e29388472b82e35935348c6db8402b5f12d96
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/04 - Wardrobe and Props/Hoodie_and_Vest/hoodie-vest-fit-report.json",3199,530db0c5cb243753700998b031fe665a656b4cfe7ea2826b951c7ae674caf0ea
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/04 - Wardrobe and Props/Hoodie_and_Vest/hoodie-vest-removable-prototype-back.png",500219,2328f6e36516df50a9a0514856c0e1d57522085403ed5775ff77e4a4d04b9670
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/04 - Wardrobe and Props/Hoodie_and_Vest/hoodie-vest-removable-prototype-front.png",523853,59d836b0879fdeea31ac50025bf7e1571bdc5d1111391c4e3fd10c4cc2b03a07
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/04 - Wardrobe and Props/Hoodie_and_Vest/hoodie-vest-removable-prototype-side.png",489301,6ecdb07e4501d62ad67797a2fdd0418f82d4aa1b785ff24860311ca3e50f2840
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/04 - Wardrobe and Props/Hoodie_and_Vest/hoodie-vest-removable-prototype-three-quarter.png",520532,942aabcac91d4edc98c021365c55a332cf047c06f6c2de453b08d9d422e22ae5
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/04 - Wardrobe and Props/Hoodie_and_Vest/hoodie-vest-removable-prototype.blend",2635886,8d6eb583ab7bb9c2987f6b5f3b6b0ac258ff832468ed76328bc3462ea6fdcfcb
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/04 - Wardrobe and Props/Hoodie_and_Vest/hoodie-vest-removable-prototype.glb",8400104,676fbdcbbed7e260f7e2ecf0bd5d9bf4673daecc2a92a130604f9382cfbf00dc
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/04 - Wardrobe and Props/Hoodie_and_Vest/inspect_body_fit.py",1273,7634be58077a6891b011d19355603d8330562ee6d095e500194af77cbfc837e7
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/04 - Wardrobe and Props/Hoodie_and_Vest/prototype-integration.json",27933,bf651881f3dbbaa8cd093f4df9f59e64313ab2648ddb64f7fb2328f464381100
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/04 - Wardrobe and Props/Hoodie_and_Vest/refine_fit.py",3235,514bc9828e8fdbd4cc1a6e7dc6ce4f129f727b19f68aefa3da19fabf246c99d7
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/04 - Wardrobe and Props/Hoodie_and_Vest/refinement-report.json",2437,566e41718ec460f3fda1834c37e864d2a233a8d66cc11bef898e4f0f84f63a91
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/04 - Wardrobe and Props/Hoodie_and_Vest/render_fit.py",1535,b9d5e797de3c41263617044f4ff902976348a876c4ebc23766d21c2adf53d34a
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/04 - Wardrobe and Props/Phase 2 - Asset Backlog.md",1741,827135ae14ecd57a498bf65114e09a878a4042c36ceebcc720225614f7fe0cc9
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/04 - Wardrobe and Props/Wardrobe - Final Fit/Integration Layout.md",2004,d7dbd7eef7fd7b25ef6099dd830db883215dd6a5fe3868287c81790da4b4a6c3
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/04 - Wardrobe and Props/Wardrobe - Final Fit/build_final_wardrobe.py",14615,b8e7fb77583814948cfae0804b7575cde69fad3afa6e2f9f886e61d542e8a067
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/04 - Wardrobe and Props/Wardrobe - Final Fit/charcoal-cargo-twill-base.png",458004,395d91b4096c3b1de183a3a9ee65b8b38aa613925675033f2cb301cdac3fe035
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/04 - Wardrobe and Props/Wardrobe - Final Fit/charcoal-crewneck-base.png",26409,963ff526aedef4ac1e63c828dc231573df36fa2fbdd0edf5b1cac10440857fdc
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/04 - Wardrobe and Props/Wardrobe - Final Fit/charcoal-hoodie-1c2227-base.png",23308,6c8b2fafe40c4b8200a658e96a60c29582e24f9123d91ac910b389e9137ff4b5
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/04 - Wardrobe and Props/Wardrobe - Final Fit/dark-glove-fabric-base.png",31314,9fb13a8f1da624e2096d7e81f0a4b29222404cf8cd7576c8927873badfc821b3
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/04 - Wardrobe and Props/Wardrobe - Final Fit/garment-body-coverage.json",720182,d11c4d3c6a298cb4a3dace7333d3aefe3daa482defc07c0da5286605f63b296d
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/04 - Wardrobe and Props/Wardrobe - Final Fit/garment-geometry-review.json",9518,e07832abd34a45a21337c46871c6cb1d3e5bda195deeb97bc8672036bb24e1c0
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/04 - Wardrobe and Props/Wardrobe - Final Fit/raccoon-wardrobe-final-fit.blend",2861715,40f4ad4a27082d81d771794478885eb05f100c3fd55c88b889c0e752beb3fede
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/04 - Wardrobe and Props/Wardrobe - Final Fit/review_final_wardrobe.py",4513,50e627b26c90edb524496b86135c805a6fd55115784524a0f706a53f93bec9eb
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/04 - Wardrobe and Props/Wardrobe - Final Fit/tactical-graphite-webbing-base.png",33844,a3727d2b50325783d9612a00dd3fe30bf36a154b4d24a8f220a4341c0e3cd0cb
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/04 - Wardrobe and Props/Wardrobe - Final Fit/wardrobe-crewneck-back.png",486724,4b4237e100afb4aa64b7f380789fe64bea06289b5f87022a016df07dfb47f13b
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/04 - Wardrobe and Props/Wardrobe - Final Fit/wardrobe-crewneck-front.png",484316,d9b74bf1aa6b5ba423097d99bfe90d1ee08d6974f60f6b04097189c5681f465c
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/04 - Wardrobe and Props/Wardrobe - Final Fit/wardrobe-crewneck-side.png",446780,8610d06e5cd69228de0d80674b22a3d5aa53fb4454a15d53d1d8f3d1c8b6a41f
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/04 - Wardrobe and Props/Wardrobe - Final Fit/wardrobe-crewneck-three-quarter.png",483048,4ebf46df238ea7ad4bb8abf9b351d0630a9d65874986e280121101d137087fae
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/04 - Wardrobe and Props/Wardrobe - Final Fit/wardrobe-hoodie-vest-back.png",503833,f0c92bd53d3bc29f8adf899e66f1aa78c8ef71a2aa6ff8730c92de0a76e217c8
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/04 - Wardrobe and Props/Wardrobe - Final Fit/wardrobe-hoodie-vest-front.png",512621,0a6a1a67421f5da4e369850f40eeb2bcef056edd19bb8a8d59af742079cba05b
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/04 - Wardrobe and Props/Wardrobe - Final Fit/wardrobe-hoodie-vest-side.png",480477,453861fee4f467034de69c45e256aabb7680b44688ee06c28a1ba1ce5130ce0d
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/04 - Wardrobe and Props/Wardrobe - Final Fit/wardrobe-hoodie-vest-three-quarter.png",509430,2cfd4e92449bdcfa3b190d99a97745f6e1d86c7bede6bc7da7553b53047e49c2
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/05 - Review Previews/V06 - Face Grid/Bridge measurements.png",468806,1a8e59453de6dc3146d0b761d1a1abd360f56b2e4b8d4909585bdde73b811f2b
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/05 - Review Previews/V06 - Face Grid/Cheek measurements.png",548726,ea1a5b4d831367e656fa5e01ea1eee0ff6c6716326ad8419e17f4329f72e131e
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/05 - Review Previews/V06 - Face Grid/Eye mask.png",602547,9b7e48b27d2ae42647cae1bc8974b21a110185200245793d34243cee36ce7da2
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/05 - Review Previews/V06 - Face Grid/Face grid.png",742691,4e4f1d6937f53fc2d37dd3af67fa864365c58a8a49468e37efea3be51b19544c
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/05 - Review Previews/V06 - Face Grid/Front.png",606605,02b3006f63accf2012114afb2dd25f8920d4afffcd642024caa0d492f40da3c3
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/05 - Review Previews/V06 - Face Grid/Fur points.csv",45120,eb972029a232d93b675af4507b509dc350fb09410d8c0bd9f62dda2a1721e084
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/05 - Review Previews/V06 - Face Grid/Grid cells.csv",1138504,be1968892d3d7f2dbac33f0cb5370f6e984efff952aa0b31b739933591320e62
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/05 - Review Previews/V06 - Face Grid/Landmarks.csv",2698,9383f7f9644c8ad667e0a654cf5f6d4437f8867fd51308ee26f6c69d5cc4ef49
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/05 - Review Previews/V06 - Face Grid/Left profile.png",542205,33621e698a5875ce175f876081136cf2efb3c45012cccca695fc714d0a6daf56
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/05 - Review Previews/V06 - Face Grid/Mouth and teeth.png",629354,b193151f18344f73ebdbcdc5975123980fbfb92e1c162807b394ffff98dd45ac
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/05 - Review Previews/V06 - Face Grid/Right profile.png",537007,da756d85287269042dc608f6727900bbd20f7adfcf2e7ed7866e3fbb85c71735
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/05 - Review Previews/V06 - Face Grid/Source/audit-lines.mjs",1928,e67e690fe414fef808809e222d07bd813794a043c2fef7573385ff14d5c2619b
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/05 - Review Previews/V06 - Face Grid/Source/audit.json",7403,5496605227d6f3a16ae4462b353be7a599edd14a1e8556343db53a67057f3e4c
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/05 - Review Previews/V06 - Face Grid/Source/build.mjs",9503,44edf2cda6df420e1baf643a144f1d660c6c4aa35d22ae13dd2659810a733294
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/05 - Review Previews/V06 - Face Grid/Source/check.mjs",137,f43ae80b26b48d529282f0da16889c8250987c7d4be1c4a03ae35984114b7113
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/05 - Review Previews/V06 - Face Grid/Source/checked.json",1791,905dc3823f9bd55bd9ea3e18a72c8bf6e48399a8aa80cdbe7d1b79247cb7ca5e
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/05 - Review Previews/V06 - Face Grid/Source/checkrefs.mjs",1469,a874e686b6a8789bd94d13df8458693063f79821faf79fc5d832df654b77f41e
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/05 - Review Previews/V06 - Face Grid/Source/contact.mjs",791,e5897e6f60613c61851a5ac501a7fb0444c867696ff532202eecb39b1f7c9f4e
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/05 - Review Previews/V06 - Face Grid/Source/depth-traces.mjs",4048,a113e474f3cb6e27c4f77e830f200a28ce234607f347e8edaa599b52563ddc5b
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/05 - Review Previews/V06 - Face Grid/Source/detail-brows.mjs",2176,dde36c1cc98f3218a677313d9a92e316600f39caff99fb4b77ca922bcddbb34e
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/05 - Review Previews/V06 - Face Grid/Source/detail-ears.mjs",4685,efce65b3c3f370f074f3bf3d0abf2773201447db0f8adf0ecc70fd5187952687
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/05 - Review Previews/V06 - Face Grid/Source/detail-far.mjs",3794,f43dd78640b6f3a61cda440936522e08794f558cbff7a6420d607e8427cadffa
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/05 - Review Previews/V06 - Face Grid/Source/detail-muzzle.mjs",5272,6a3bfc3f70845c6671adaa9cd0458165552c6d6dc90ae6aae7e8aa5aa6529dde
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/05 - Review Previews/V06 - Face Grid/Source/detail-near.mjs",5837,ec9883e96b8292c79b49a51da796b08ab95f265b73a5bdcfb6ee3b2dfafe54b1
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/05 - Review Previews/V06 - Face Grid/Source/detail-profiles.mjs",2223,3bd2c327d1aca281521198cb67e1446e0c302e4916d42e29eb46cca19227b385
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/05 - Review Previews/V06 - Face Grid/Source/detail.mjs",1377,b72be5a6fd961dc23d678d05142d6745c766c4dcf7bff93b826ff56dc56256cd
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/05 - Review Previews/V06 - Face Grid/Source/inspect.mjs",950,3171af798777e11b604f985801d5622f97934e88d2011e54658cb255d646ec09
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/05 - Review Previews/V06 - Face Grid/Source/landmarks.json",11151,3d3cdb7f9afc69d3ab6678cc1fcd8e41800800c372eac6c0117320bc8452a1fd
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/05 - Review Previews/V06 - Face Grid/Source/lengths.json",351,1bd54fde4e19e7de109450336099ddb7345424332d450f1f0071f44d357cebe1
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/05 - Review Previews/V06 - Face Grid/Source/lengths.mjs",10266,f9fb8945cb43b24df296a52c59d580d2739528ddefb6699acc2dbed2822b0459
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/05 - Review Previews/V06 - Face Grid/Source/local.mjs",1497,615c51f51991183e7bd2e618fce65315ddd90d76343840786c64449db1f8ca74
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/05 - Review Previews/V06 - Face Grid/Source/measure.mjs",6168,6271cddc15fc09ab2f1f76befb2358ebcd27b85679411822ce415ed8a57dcbba
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/05 - Review Previews/V06 - Face Grid/Source/project.py",2784,7fa1cdaadf2d5d00118aa5ff21553afb837ef8237af8548dc6c887b34e0b0831
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/05 - Review Previews/V06 - Face Grid/Source/projected.json",46067,dc303995322066a4441241ea00debaed01488df9c9295b14b66e8046843a8c50
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/05 - Review Previews/V06 - Face Grid/Source/render-check.json",424,4ee6406623e91881bf41a187508894aa239d1344c70792c9905ff3e091dcb3e1
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/05 - Review Previews/V06 - Face Grid/Source/render.py",913,357a08e54ffa6ae428526865bcbda72b5ac49fcc768884b90637454ef8b94cba
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/05 - Review Previews/V06 - Face Grid/Source/ridges -90.json",45807,1f856aba52fbf857e57a44981624b39eee2efd5c223510931ee26b3bacb5f4a6
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/05 - Review Previews/V06 - Face Grid/Source/ridges 0.json",45816,99a9b5d7bfc8045be431db1bdfff1f630481a3747369fe56943922c8aa38c6fd
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/05 - Review Previews/V06 - Face Grid/Source/ridges 90.json",45816,0f74475cf394486483b006ad8ca2329b58b2b0d4a4fb1bc3a697bc97cba451d6
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/05 - Review Previews/V06 - Face Grid/Source/side_axes.py",1106,b2664c7279adebbc044c6faf33d89a93220a3360570221a239e8b62ecf3ea5be
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/05 - Review Previews/V06 - Face Grid/Source/sides.json",330,a41944248eee220fe697520018b5ccffdea7519c2cfa9d3e7cbbc158dba3e503
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/05 - Review Previews/V06 - Face Grid/Source/sides.py",782,fc228790065c4476b503f5c2033cd2b35db707c019bc23679aaf61ad35ecfc89
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/05 - Review Previews/V06 - Face Grid/Source/template.html",15956,1d185217529afab9d3bd91a5c908f4729394fe6dc22d6e531eb92495cbeb1773
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/05 - Review Previews/V06 - Face Grid/Source/traces.mjs",17963,4a5efb44198daedfe14c69a4808ac980033c8558a31c7af24af9f35ccd8103f4
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/05 - Review Previews/V06 - Face Grid/Source/verify-tracker.mjs",7053,fdd3aca10fba16c411bb4bd6c9ab82d07869026b2b7420ffd96a2119ba2083b6
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/05 - Review Previews/V06 - Face Grid/Source/viewer.js",22916,2ad72c86df9c364388970b1550db98cd2d0f1733adc926fc56082fad84462846
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/05 - Review Previews/V06 - Face Grid/Trace lengths.csv",118177,b1af91321e8d6d3010e36f2a68cd4dcb44ab7bee9c25e6cb60bba99d40576ef9
+"Studio Assets/Raccoon Avatar/Tencent HY 3D/Stylized Modular - Active/Approved Avatar Direction.md",2826,e1413856df4f07217ebef81b66c226d57a18ea63cf87fbf5349c06062aadf16c
+"Studio Assets/START HERE.md",768,9e18118f503467579c7e299edf93a73587890d6b870e23336c7a80f984370991
+"Studio Assets/Stage/Desk Props/Boom and Cable/Wide Studio - Boom Source Matte.svg",1872,ccbe2dabeece9740651848d42253e95d9eaeb0dfd40a1e7533ac172241e0bb96
+"Studio Assets/Stage/Desk Props/Boom and Cable/Wide Studio - Movable Boom and Cable.png",1721438,078964d06be90d9d502a0deb6b38d2aa469f51ab23066ab74206a6f106a445db
+"Studio Assets/Stage/Desk Props/Foreground/Wide Studio - Figurine Source Matte.svg",1207,ab150fdd2576d8b47f3757bbd79752c9fe0e14fc71170cd234549f1304087ded
+"Studio Assets/Stage/Desk Props/Foreground/Wide Studio - Foreground Figurine.png",1719060,1e10e722673d44abc3571108a2fe2c2ddacb11d9eabda6716842d0fe63717d1a
+"Studio Assets/Stage/Desk Props/Foreground/Wide Studio - Foreground Layers.md",1514,0cc2e18589214a9f44760f95f2f7ffc74b7af0d721203c0a7aaf7ff7e4cf9cf8
+"Studio Assets/Stage/Desk Props/Foreground/Wide Studio - Foreground Placement.json",583,b87582bdf20e18c367c331b79d7410692d289748cb0765678f5259419cda7aeb
+"Studio Assets/Stage/Desk Props/Foreground/Wide Studio - Foreground Plant.png",1719646,5d01b7d28d30d63f9020680a5cac66a7051bc4bf8835ba88ced7d28354555e6d
+"Studio Assets/Stage/Desk Props/Foreground/Wide Studio - Plant Source Matte.svg",2917,eb3555ad5a3121e00851748910a0a4966867cdf8c2eb25f9dc4c1a92ccd6b34d
+"Studio Assets/Stage/Desk Props/Monitor Alignment/Monitor Alignment Grid.png",21212,497c66ae23371c44c577c9a673dec74d8cb7b5644b31b0fbf2cd04377439d03f
+"Studio Assets/Stage/Desk Props/Monitor Alignment/Wide Monitor Placement.json",632,c722f3cf9938a3e11d17e0d2175ac72536089ace214b50e63e5ca518e77b17de
+"Studio Assets/Stage/Desk Props/Movable Mouse/Old Wrist Projection.json",1088,5b2c187046dea619fc33b7956ecf5116a444fc326580a83a0421978248eb14d7
+"Studio Assets/Stage/Desk Props/Movable Mouse/Wide Studio - Desk Mouse Handoff.txt",1718,e9e3ed2f54e1ddd966f986b08582548ba34a7680069d675b105f84b5a3f3a589
+"Studio Assets/Stage/Desk Props/Movable Mouse/Wide Studio - Local Mat Repair.png",23712,51d05e91732be331242712a1783268ba2161e1cc6810687d56e7efeb8069665a
+"Studio Assets/Stage/Desk Props/Movable Mouse/Wide Studio - Movable Mouse.png",586746,d86e4a5e65c2f5e81f924c7815aa76591e7e35814499787ab26e1aa4f0e011f8
+"Studio Assets/Stage/Furniture/Chair Work in Progress/Chair-Free Backing - Unregistered Draft.png",1580782,95555c13866457a3496350a339078c95cbf9a33ac34c60962675b90d63dad79c
+"Studio Assets/Stage/Furniture/Chair Work in Progress/Registered V1/Build Chair Layers.mjs",9498,d70a65584cd5facd51779e430c5cb4589cb47c5ed961df2bc3450a65cbfc5d76
+"Studio Assets/Stage/Furniture/Chair Work in Progress/Registered V1/QA - Chair Default and Shifted.png",650916,5fc7627dedc462c4349c8ebd555a365d6f47df35da3c04d92bac75baa66682cb
+"Studio Assets/Stage/Furniture/Chair Work in Progress/Registered V1/QA - Source Chair Crop.png",488119,8505541e8f44eff57399711863e1ec17daf8147705ba87b76b7ba7e79f2171b5
+"Studio Assets/Stage/Furniture/Chair Work in Progress/Registered V1/START HERE.md",1354,cb0cf2f76f91fa19984cdb2b48238abe12ea2e3ff02ed40a9f5fcdeebab755f3
+"Studio Assets/Stage/Furniture/Chair Work in Progress/Registered V1/Wide Studio - Chair Backing Patch Matte.png",42586,57da5a1f20bd94c5cb57aaff85862d13217be1855ccc45317f27b387ec38e5b9
+"Studio Assets/Stage/Furniture/Chair Work in Progress/Registered V1/Wide Studio - Chair Shape.svg",1382,4b0ed25a35cd822dd5c80f5c6487849ee24bbcd5d897e1191399c9ca686fe97e
+"Studio Assets/Stage/Furniture/Chair Work in Progress/Registered V1/Wide Studio - Chair Test Results.json",503,5513c6940efd4f1f47b24c9e4da4fbdbb0a0e9f5ff7724d935c679cf03f3f42d
+"Studio Assets/Stage/Furniture/Chair Work in Progress/Registered V1/Wide Studio - Movable Chair - Visible Upholstery.png",389827,4c05d85f8b7dd79e01d8f71b33550ce3245c3b0e097fe87f9a955c15f1db70cc
+"Studio Assets/Stage/Furniture/Chair Work in Progress/Registered V1/Wide Studio - Registered Chair-Free Backing.png",1579040,f9469bf8280e81105c05b59546df0ac73439f4b1f833b8b6620c1d6043debfcf
+"Studio Assets/Stage/Furniture/Desk Foreground/Desk Front - Exact Plate Holdout.png",78792,b9460c69267ac4ab3826e0a1eca2e4f72827cca17ad1df795631b10ebb1ab3cd
+"Studio Assets/Stage/Furniture/Desk Foreground/Desk Front - Torso Gate Alpha.png",13012,f5ca49a195a4d1f0f3099422ca058355e82c1307030f1da5cc09c501f53b9d68
+"Studio Assets/Stage/Furniture/Desk Foreground/Desk Seam - Editable.svg",1062,a0845b712d3e380ff6cb858fc42a12ea86d487ab9fc122128d4443c69572b470
+"Studio Assets/Stage/Furniture/Desk Foreground/START HERE - Desk Foreground.md",2198,f292ef03193ef0e0f223576f4e2ff7f27e6a19c9627b823e26fdff0b5f16677d
+"Studio Assets/Stage/Rooms and Backgrounds/Reference Match - Wide/Raccoon Studio - Reference Match - Wide.png",1675250,67c2efc130e8c945d7bc473f17e0895d3770721e7e3717d9b00494647c9a73ba
+"Studio Assets/Stage/Rooms and Backgrounds/Reference Match - Wide/Review/Gameplay - Mock Reference Frame.png",3072885,323f404417af4c2490245e1cc1a339d8d4ad65915bb399adaad091ebfb9eb70c
+"Studio Assets/Stage/Rooms and Backgrounds/Reference Match - Wide/Room Plate - Old Mouse Removed.png",1511480,7d66fd2d4cf3af3aba5c940821abda57f35ae137aa2f67b1264fd83c1644009f
+"Studio Assets/Stage/Rooms and Backgrounds/Render Teal Studio.py",15797,bf398ad0e004e0d5421ad18004ae02255426d45a3e1f0e61c5dd36531939b407
+"Studio Assets/Stage/Rooms and Backgrounds/Teal Studio - Landscape.blend",778350,7ede40175ee9a149b4ceb660e4838778f8059f01cbede79402e9881675d716ac
+"Studio Assets/Stage/Rooms and Backgrounds/Teal Studio - Landscape.png",2208368,bd6fa1c7caa1a761c0a679bb030ecc78c63b5ec76d522c492c0f8d895d9a209f
+"Studio Assets/Stage/Rooms and Backgrounds/Teal Studio - Portrait.blend",773507,0963cede0c5b4cd2aa61057e75cc69ba499177a1eda7abdb5919cdffa6e80ef1
+"Studio Assets/Stage/Rooms and Backgrounds/Teal Studio - Portrait.png",2270073,f4125aff9f654c02473cd6b1b2b7086c6722608708f952063cf391c8c814604d
+"Studio Assets/Stage/START HERE.md",874,eab93efe29f85b27f09d1b35a3dab6ea41548a434896624580afeb322c768a96
+"Support/Legacy Tracking Preview/3d.css",449,0a9c9f26f4b8343ccaaaf556ddec8618d78286fd4c27956bfdf3b1c63c2be147
+"Support/Legacy Tracking Preview/3d.html",342,21bd25168a97a6feee00acf999986e24fc737f9f5d736d4f017244cbda40e20d
+"Support/Legacy Tracking Preview/3d.mjs",863927,25f38a3d67e648043fea83dfc9afc7f2db32c2b4b1d7b89b67ba4a2f813f8e6a
+"Support/Legacy Tracking Preview/articulation.mjs",2585,086dd9584fb1670598d043062aa2e80c05a4a6b188dc9352512f8931c0bb1bdf
+"Support/Legacy Tracking Preview/camera.mjs",14615,57ef300ab581b0d369994d50e9e3b4e18fafba7312aec05d7ddfdbab7b608977
+"Support/Legacy Tracking Preview/capture.py",22890,c9274e6d6fb9e7f17d0b08339cf91a28e3f8d5ddac23f5c40e630a296fbe29e0
+"Support/Legacy Tracking Preview/capture.test.py",3260,2dd97eaf7e60ddeb06d3d4b45f1c762fc21bda62cf534c83e9431f98e503375c
+"Support/Legacy Tracking Preview/chibi.css",515,659fa72dab8e494f1a51df81a899600277cc29662e8dc5cbee4470683c5d4e00
+"Support/Legacy Tracking Preview/chibi.html",402,bbd155a05cca6c99dd4eadec1e68122969d0baf4bdb797be015ecaad9d90d532
+"Support/Legacy Tracking Preview/chibi.mjs",29176,62bdeefd2ee2731517857f9c1e972b44b89c0613245eeb1d219e2d6d80d3de3b
+"Support/Legacy Tracking Preview/deform.mjs",17792,081bf3d93db91c332c2bbcb4870d3a30cf9ea591bf3000f6826e1cc12a6d0411
+"Support/Legacy Tracking Preview/frame-report.mjs",2004,4bc6a9f549502e0a85dcc398d5e900b1113baf9acc914e6c6a8d8a2251705c85
+"Support/Legacy Tracking Preview/hotkeys.py",1189,5f203f70ecad576f743f84c8e23b39ab3779fa48e03cada030f848d294d6aab1
+"Support/Legacy Tracking Preview/index.html",6476,ed1b60afb4a0c7e5404fea11e7ba2d22d7bb8f84ba6b508e5c0fcfbbf2424a14
+"Support/Legacy Tracking Preview/launch.mjs",2877,fe0f1bfd1f7cd0a8cfee172d761a8ec7433ce88894ad3a87d32c427084daf818
+"Support/Legacy Tracking Preview/mesh-mode.test.mjs",1818,8f380c705f22f0f00bffbff78196ef819402e67995eb2bc928fa28bd4f038f1c
+"Support/Legacy Tracking Preview/model-files.mjs",1702,eb43a66304b1146b93fd348f6ed02f5d0517f78e7e24aba1f1df5bad18a27817
+"Support/Legacy Tracking Preview/motion.test.mjs",27065,cd287f300307fcab42385408135c9ec7e7cf8658c074d33395c0881b14e7f855
+"Support/Legacy Tracking Preview/obs-scene.mjs",243,79338de6d8cb694bfd9eeb2061c9d4ac278fcd1aca500e96dfddcf49ff8edef0
+"Support/Legacy Tracking Preview/output-size.mjs",1403,1499042f68f61e928f4c557aa045f1e23b4920b4352c9a1fdbd2f10e2884a585
+"Support/Legacy Tracking Preview/package-lock.json",48212,1091c164e8007d0b3e8d14535619928187a0827fb47ed25c8927c1d25c5112ab
+"Support/Legacy Tracking Preview/package.json",243,62467381c82b24ec489ff3a4e265418f376807032c1f4c2a30e4c9359a7a4bb4
+"Support/Legacy Tracking Preview/preview.css",3937,d3400a9afd486dd76fe26b3f2a1be9ff4d63c2bc9f3eb4bfc53094997d968406
+"Support/Legacy Tracking Preview/preview.mjs",18529,2bcaab5902b1a265373e07fddcfe125287c355eef6fcab309ff81e14c85c9172
+"Support/Legacy Tracking Preview/profiles.mjs",16904,31cf07705d8dbc9244f93038fa4893e1c4a3099f003c0b5407178d2d91b93ed4
+"Support/Legacy Tracking Preview/registration.mjs",5255,01bb41c2b1734a703f3f81862b7c106c037aa1f9c5206823ae5de95303397bb6
+"Support/Legacy Tracking Preview/serve.mjs",17156,64ca324453615b71f50df0bea5773a8030de480704f052d09e4a42a0bd4fce18
+"Support/Legacy Tracking Preview/settings.mjs",4324,d4f368b223d235e8074cfbf213fa9a79f7253cfd74ec60326312a2c34150de3d
+"Support/Legacy Tracking Preview/speech.py",3270,1a896ed443e7005eef22a8287fcfc62d9fcaa248dc07fdf0b14a8de093907d3e
+"Support/Legacy Tracking Preview/studio-ui.mjs",12362,4216410264679717601af1701922d784df5a1797a211ec214b0b001961909866
+"Support/Legacy Tracking Preview/studio.mjs",5903,7949a098ac35510ce29781912349198db467c96c799215da0a7dd95fc17f3ebb
+"Support/Legacy Tracking Preview/tracking.mjs",12348,db6ecefed8310a62d7351aab1f3e2175e181501dba8745293b85a37bc919e57f
+"Support/Legacy Tracking Preview/turn-surface.mjs",2008,c4ad2758de4c9468ed9e99c99dbd534aa3a135fb51fc87842c380410d634d164
+"Support/Windows Tracking/face_detection_yunet_2023mar.onnx",232589,8f2383e4dd3cfbb4553ea8718107fc0423210dc964f9f4280604804ed2552fa4
+"Support/Windows Tracking/face_landmarker.task",3758596,64184e229b263107bc2b804c6625db1341ff2bb731874b0bcc2fe6544e0bc9ff
+"Support/Windows Tracking/track-head.py",5488,24542026dacadd52aeec2f7bd3798f9b76864de815b21cd8feae72ec29c5fa19
