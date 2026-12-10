@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1672" height="941" viewBox="0 0 1672 941">
+  <title>Studio boom and exposed cable alpha matte</title>
+  <desc>Native stage coordinates. Traced on a 3x crop starting at y=449. The left clamp sits outside the frame.</desc>
+  <g fill="white" transform="translate(0 449) scale(.3333333333)">
+    <!-- Upper arm, with both rails and its teal rim. -->
+    <path d="M-12 80 L236 228 C250 231 261 238 265 246 L331 291
+             L414 354 C425 362 433 366 441 369
+             L407 421 L310 345 L223 286 L-12 161 Z"/>
+    <!-- Lower arm; leave the visible background gap between the shafts. -->
+    <path d="M-12 220 L221 357 L291 398 L324 412 L328 444
+             L305 460 L267 442 L0 280 L-12 274 Z"/>
+    <!-- Metal triangular hinge and rounded end hub. -->
+    <path d="M246 246 L316 286 L404 350 Q414 359 437 365
+             Q455 372 456 396 Q458 419 442 434
+             L386 446 L340 462 Q316 468 300 460
+             Q288 453 286 444 L283 396 L285 329 L240 265 Z"/>
+    <!-- Outer hinge descend and mounting socket. -->
+    <path d="M420 404 L445 409 C463 450 489 497 515 547
+             L536 584 L550 581 Q560 584 566 597
+             L587 637 Q590 646 583 657
+             L566 675 Q554 686 537 677 L513 666
+             Q499 657 493 638 L488 611 Q490 599 502 596
+             L512 590 L483 537 L450 470 L426 434 Z"/>
+    <!-- The short inner hydraulic support. -->
+    <path d="M343 450 L377 443 L406 468 L443 483
+             L460 505 L473 562 L466 574 L438 518 L394 489 L355 470 Z"/>
+    <!-- Distinct lower cable; stop where it disappears behind the live leaves. -->
+    <path d="M553 674 L566 671 C563 701 559 734 547 765
+             C536 792 521 821 504 847 C476 894 449 934 424 982
+             L410 987 C434 934 455 900 486 851
+             C509 814 527 781 539 747 C548 719 551 696 553 674 Z"/>
+  </g>
+</svg>

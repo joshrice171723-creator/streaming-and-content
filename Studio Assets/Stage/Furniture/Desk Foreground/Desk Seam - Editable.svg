@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1672" height="941" viewBox="0 0 1672 941">
+  <title>Wide studio desk holdout for lower torso</title>
+  <desc>True top-left canvas. The desk back edge follows y=830.7-0.0755*x. This gate applies only to the host torso.</desc>
+  <defs>
+    <linearGradient id="feather" gradientUnits="userSpaceOnUse" x1="0" x2="0" y1="-1.4" y2="0.8">
+      <stop offset="0" stop-color="#fff" stop-opacity="0"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="end" gradientUnits="userSpaceOnUse" x1="625" x2="667" y1="0" y2="0">
+      <stop offset="0" stop-color="#fff" stop-opacity="1"/>
+      <stop offset="1" stop-color="#000" stop-opacity="1"/>
+    </linearGradient>
+    <mask id="lane" maskUnits="userSpaceOnUse" x="0" y="0" width="667" height="941">
+      <rect width="667" height="941" fill="url(#end)"/>
+    </mask>
+  </defs>
+  <g mask="url(#lane)">
+    <path d="M 0,-1.4 H 667 V 230 H 0 Z" transform="matrix(1,-.0755,0,1,0,830.7)" fill="url(#feather)"/>
+  </g>
+</svg>

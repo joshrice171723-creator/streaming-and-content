@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1672" height="941" viewBox="0 0 1672 941">
+  <title>Foreground mini-raccoon and plinth</title>
+  <desc>Traced on a 3x guide starting at stage y=713. Keep the plant in front of the left plinth edge.</desc>
+  <g fill="white" transform="translate(0 713) scale(.3333333333)">
+    <path d="M427 371 Q428 349 441 334 L455 315
+             Q451 294 449 276 Q447 259 457 248 Q472 243 486 251
+             Q497 257 504 266 Q518 258 548 258
+             L570 257 Q584 245 600 237 Q613 231 619 236
+             Q626 242 624 258 Q623 276 615 294
+             Q633 308 639 325 L646 338 L650 351 L654 352
+             L654 363 L650 366 L653 374 L645 378
+             Q638 396 617 406 L604 415 Q608 431 611 446
+             Q614 462 607 471 Q593 483 560 484
+             L507 483 Q481 480 470 471 Q462 457 465 440
+             L475 413 Q461 411 446 402 Q432 391 426 379
+             L423 376 Z"/>
+    <path d="M372 469 Q402 459 448 449 L466 445
+             L505 446 L583 443 L615 444 Q666 445 707 454
+             L749 460 L793 466 L812 475 Q815 477 815 482
+             L814 563 L813 582 L795 589 Q733 600 672 606
+             L545 619 L467 603 L377 586 Z"/>
+  </g>
+</svg>
