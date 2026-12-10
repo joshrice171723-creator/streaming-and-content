@@ -1,0 +1,11 @@
+{
+  "renders": {
+    "V06 27.png": "fd1c267f2ac93702f296084e108b3200e869c7afaa2266ff5258cdf876227dd8",
+    "V06 33.png": "d9b756013fc9e12501a8af9cbc4b88b4fb7baa1c6cf392245cd72eeb6c30e217",
+    "V06 0.png": "0b7df9f7e4c1e30c27b0b0d5c98412da9d9614cb0fff2b087eda6f74cb22f136"
+  },
+  "frame": 153,
+  "checkpoint": "582853f19636f7e7d0f4533865c8257e1312956cb0f2e6bda21700630b59ff19",
+  "pid": 17640,
+  "restored": true
+}

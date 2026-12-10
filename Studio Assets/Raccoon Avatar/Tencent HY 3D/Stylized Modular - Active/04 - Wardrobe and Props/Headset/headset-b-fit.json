@@ -1,0 +1,24 @@
+{
+  "source": "tencent-headset-b.fbx",
+  "head_anchor": [
+    0,
+    0.01,
+    0.9
+  ],
+  "fit_transform": {
+    "scale": [
+      0.64,
+      0.43,
+      0.43
+    ],
+    "translation": [
+      0.004928,
+      0.06,
+      0.725
+    ],
+    "microphone_drop": 0.105
+  },
+  "status": "candidate awaiting visual fit review",
+  "vertices": 24996,
+  "faces": 50000
+}

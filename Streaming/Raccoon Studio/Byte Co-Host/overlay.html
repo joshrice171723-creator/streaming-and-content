@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><title>Byte OBS source</title>
+<style>
+html,body { margin:0; height:100%; overflow:hidden; background:transparent; }
+img {width:100%;height:100%;object-fit:contain;display:block; visibility:hidden;}
+img.ready { visibility:visible; }
+</style>
+<img id="robot" class="ready" src="/sprite/Idle" alt=""><audio id="voice" preload="none"></audio>
+<script>
+const robot = document.querySelector('#robot');
+const voice = document.querySelector('#voice');
+const images = Object.fromEntries(['Idle','Listening','Thinking','Speaking'].map(phase => {
+    const image = new Image();
+    image.src = '/sprite/' + phase;
+    return [phase,image];
+}));
+let heard;
+let shown = 'Idle';
+let visible = true;
+let active = true;
+window.addEventListener('obsSourceVisibleChanged', event => {
+    visible = event.detail?.visible !== false;
+    if (!visible) voice.pause();
+});
+window.addEventListener('obsSourceActiveChanged', event => {
+    active = event.detail?.active !== false;
+    if (!active) voice.pause();
+});
+function reportPlay(result) {
+    void fetch('/play/' + result + '?client=' + (window.obsstudio ? 'obs' : 'browser')).catch(() => {});
+}
+async function update() {
+    try {
+        const state = await (await fetch('/state?client=' + (window.obsstudio ? 'obs' : 'browser'), {cache:'no-store'})).json();
+        const image = images[state.phase];
+        if (image && image.naturalWidth && shown !== state.phase) {
+            robot.src = image.src;
+            robot.classList.add('ready');
+            shown = state.phase;
+        }
+        if (!state.speaking || !active || !visible) voice.pause();
+        if (heard === undefined) heard = state.voiceId;
+        if (state.speaking && heard !== state.voiceId) {
+            heard = state.voiceId;
+            if (state.browserAudio !== false && active && visible) {
+                voice.src = '/voice/' + heard;
+                void voice.play().then(() => reportPlay('ok'), () => reportPlay('failed'));
+            }
+        }
+    } catch { voice.pause(); }
+    setTimeout(update,200);
+}
+update();
+</script></html>

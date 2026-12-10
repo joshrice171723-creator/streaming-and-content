@@ -1,0 +1,905 @@
+{
+  "body_reference": "C:\\Users\\joshr\\Desktop\\Streaming & Content\\Content\\Avatar\\Tencent HY 3D\\Stylized Modular - Active\\03 - Character and Rig\\Private Preview v2\\Raccoon - Base Rig.blend",
+  "identity_transforms": {
+    "Goggles": true,
+    "Headset_Teal": true,
+    "Headset_B": true
+  },
+  "body_intersections": {
+    "Goggles": 144,
+    "Headset_Teal": 0,
+    "Headset_B": 0
+  },
+  "gear_intersections": {
+    "Headset_Teal": 0,
+    "Headset_B": 0
+  },
+  "front_lip_corridor_vertices": {
+    "Headset_Teal": 0,
+    "Headset_B": 0
+  },
+  "goggle_contact_details": [
+    {
+      "material": "Satin charcoal polymer",
+      "center": [
+        -0.007258215919137001,
+        -0.15274177491664886,
+        0.9771307706832886
+      ]
+    },
+    {
+      "material": "Satin charcoal polymer",
+      "center": [
+        -0.01206732727587223,
+        -0.1554083228111267,
+        0.9770673513412476
+      ]
+    },
+    {
+      "material": "Satin charcoal polymer",
+      "center": [
+        -0.012130722403526306,
+        -0.15274177491664886,
+        0.9722582697868347
+      ]
+    },
+    {
+      "material": "Satin charcoal polymer",
+      "center": [
+        -0.07249999046325684,
+        -0.14200392365455627,
+        0.9688016176223755
+      ]
+    },
+    {
+      "material": "Satin charcoal polymer",
+      "center": [
+        -0.07249999046325684,
+        -0.13680550456047058,
+        0.9718055129051208
+      ]
+    },
+    {
+      "material": "Satin charcoal polymer",
+      "center": [
+        -0.07249999046325684,
+        -0.13380157947540283,
+        0.9770039319992065
+      ]
+    },
+    {
+      "material": "Satin charcoal polymer",
+      "center": [
+        -0.003801574930548668,
+        -0.14200392365455627,
+        1.003000020980835
+      ]
+    },
+    {
+      "material": "Satin charcoal polymer",
+      "center": [
+        -0.006805509328842163,
+        -0.13680550456047058,
+        1.003000020980835
+      ]
+    },
+    {
+      "material": "Satin charcoal polymer",
+      "center": [
+        -0.012003934010863304,
+        -0.13380157947540283,
+        1.003000020980835
+      ]
+    },
+    {
+      "material": "Satin charcoal polymer",
+      "center": [
+        -0.006805509328842163,
+        -0.15319448709487915,
+        1.003000020980835
+      ]
+    },
+    {
+      "material": "Satin charcoal polymer",
+      "center": [
+        -0.003801574930548668,
+        -0.14799605309963226,
+        1.003000020980835
+      ]
+    },
+    {
+      "material": "Satin charcoal polymer",
+      "center": [
+        -0.07249999791383743,
+        -0.14799606800079346,
+        0.9688016176223755
+      ]
+    },
+    {
+      "material": "Satin charcoal polymer",
+      "center": [
+        -0.07249999046325684,
+        -0.15319448709487915,
+        0.9718055129051208
+      ]
+    },
+    {
+      "material": "Satin charcoal polymer",
+      "center": [
+        -0.07249999046325684,
+        -0.13300000131130219,
+        1.003000020980835
+      ]
+    },
+    {
+      "material": "Satin charcoal polymer",
+      "center": [
+        0.012130729854106903,
+        -0.15274177491664886,
+        0.9722582697868347
+      ]
+    },
+    {
+      "material": "Satin charcoal polymer",
+      "center": [
+        0.012067332863807678,
+        -0.1554083228111267,
+        0.9770673513412476
+      ]
+    },
+    {
+      "material": "Satin charcoal polymer",
+      "center": [
+        0.007258223369717598,
+        -0.15274177491664886,
+        0.9771307706832886
+      ]
+    },
+    {
+      "material": "Satin charcoal polymer",
+      "center": [
+        0.0068055130541324615,
+        -0.15319448709487915,
+        1.003000020980835
+      ]
+    },
+    {
+      "material": "Satin charcoal polymer",
+      "center": [
+        0.003801576793193817,
+        -0.14799605309963226,
+        1.003000020980835
+      ]
+    },
+    {
+      "material": "Satin charcoal polymer",
+      "center": [
+        0.012003934010863304,
+        -0.13380157947540283,
+        1.003000020980835
+      ]
+    },
+    {
+      "material": "Satin charcoal polymer",
+      "center": [
+        0.006805509328842163,
+        -0.13680550456047058,
+        1.003000020980835
+      ]
+    },
+    {
+      "material": "Satin charcoal polymer",
+      "center": [
+        0.003801574930548668,
+        -0.14200392365455627,
+        1.003000020980835
+      ]
+    },
+    {
+      "material": "Satin charcoal polymer",
+      "center": [
+        0.07249999791383743,
+        -0.14200392365455627,
+        0.9688016176223755
+      ]
+    },
+    {
+      "material": "Satin charcoal polymer",
+      "center": [
+        0.07249999046325684,
+        -0.13680550456047058,
+        0.9718055129051208
+      ]
+    },
+    {
+      "material": "Satin charcoal polymer",
+      "center": [
+        0.07249999046325684,
+        -0.13380157947540283,
+        0.9770039319992065
+      ]
+    },
+    {
+      "material": "Satin charcoal polymer",
+      "center": [
+        0.07249999046325684,
+        -0.14799606800079346,
+        0.9688016176223755
+      ]
+    },
+    {
+      "material": "Satin charcoal polymer",
+      "center": [
+        0.07249999046325684,
+        -0.15319448709487915,
+        0.9718055129051208
+      ]
+    },
+    {
+      "material": "Satin charcoal polymer",
+      "center": [
+        0.07249999791383743,
+        -0.13300000131130219,
+        1.003000020980835
+      ]
+    },
+    {
+      "material": "Satin charcoal polymer",
+      "center": [
+        -0.053431473672389984,
+        -0.16999998688697815,
+        0.971585750579834
+      ]
+    },
+    {
+      "material": "Satin charcoal polymer",
+      "center": [
+        -0.051634281873703,
+        -0.14499999582767487,
+        0.9745842218399048
+      ]
+    },
+    {
+      "material": "Satin charcoal polymer",
+      "center": [
+        -0.05066528543829918,
+        -0.16999998688697815,
+        0.9701071977615356
+      ]
+    },
+    {
+      "material": "Satin charcoal polymer",
+      "center": [
+        -0.04917064309120178,
+        -0.14499999582767487,
+        0.9732673168182373
+      ]
+    },
+    {
+      "material": "Satin charcoal polymer",
+      "center": [
+        -0.04776749014854431,
+        -0.16999998688697815,
+        0.9689068794250488
+      ]
+    },
+    {
+      "material": "Satin charcoal polymer",
+      "center": [
+        -0.0454121008515358,
+        -0.16999998688697815,
+        0.9754897356033325
+      ]
+    },
+    {
+      "material": "Satin charcoal polymer",
+      "center": [
+        -0.046589795500040054,
+        -0.14499999582767487,
+        0.9721983075141907
+      ]
+    },
+    {
+      "material": "Satin charcoal polymer",
+      "center": [
+        -0.04476600140333176,
+        -0.16999998688697815,
+        0.96799635887146
+      ]
+    },
+    {
+      "material": "Satin charcoal polymer",
+      "center": [
+        -0.04306718707084656,
+        -0.16999998688697815,
+        0.974778413772583
+      ]
+    },
+    {
+      "material": "Satin charcoal polymer",
+      "center": [
+        -0.04168972000479698,
+        -0.16999998688697815,
+        0.9673844575881958
+      ]
+    },
+    {
+      "material": "Satin charcoal polymer",
+      "center": [
+        -0.04066384583711624,
+        -0.16999998688697815,
+        0.9743003845214844
+      ]
+    },
+    {
+      "material": "Satin charcoal polymer",
+      "center": [
+        -0.038568273186683655,
+        -0.16999998688697815,
+        0.9670770168304443
+      ]
+    },
+    {
+      "material": "Satin charcoal polymer",
+      "center": [
+        -0.038225214928388596,
+        -0.16999998688697815,
+        0.9740601778030396
+      ]
+    },
+    {
+      "material": "Satin charcoal polymer",
+      "center": [
+        -0.03543172776699066,
+        -0.16999998688697815,
+        0.9670770168304443
+      ]
+    },
+    {
+      "material": "Satin charcoal polymer",
+      "center": [
+        -0.03577478602528572,
+        -0.16999998688697815,
+        0.9740601778030396
+      ]
+    },
+    {
+      "material": "Satin charcoal polymer",
+      "center": [
+        -0.032310280948877335,
+        -0.16999998688697815,
+        0.9673844575881958
+      ]
+    },
+    {
+      "material": "Satin charcoal polymer",
+      "center": [
+        -0.033336155116558075,
+        -0.16999998688697815,
+        0.9743003845214844
+      ]
+    },
+    {
+      "material": "Satin charcoal polymer",
+      "center": [
+        -0.02923400327563286,
+        -0.16999998688697815,
+        0.96799635887146
+      ]
+    },
+    {
+      "material": "Satin charcoal polymer",
+      "center": [
+        -0.03093281202018261,
+        -0.16999998688697815,
+        0.974778413772583
+      ]
+    },
+    {
+      "material": "Satin charcoal polymer",
+      "center": [
+        -0.026232510805130005,
+        -0.16999998688697815,
+        0.9689068794250488
+      ]
+    },
+    {
+      "material": "Satin charcoal polymer",
+      "center": [
+        -0.02858790010213852,
+        -0.16999998688697815,
+        0.9754897356033325
+      ]
+    },
+    {
+      "material": "Satin charcoal polymer",
+      "center": [
+        -0.023334715515375137,
+        -0.16999998688697815,
+        0.9701071977615356
+      ]
+    },
+    {
+      "material": "Satin charcoal polymer",
+      "center": [
+        -0.026323998346924782,
+        -0.16999998688697815,
+        0.9764275550842285
+      ]
+    },
+    {
+      "material": "Satin charcoal polymer",
+      "center": [
+        -0.020568527281284332,
+        -0.16999998688697815,
+        0.971585750579834
+      ]
+    },
+    {
+      "material": "Satin charcoal polymer",
+      "center": [
+        -0.024162914603948593,
+        -0.16999998688697815,
+        0.977582573890686
+      ]
+    },
+    {
+      "material": "Satin charcoal polymer",
+      "center": [
+        -0.01796058379113674,
+        -0.16999998688697815,
+        0.9733283519744873
+      ]
+    },
+    {
+      "material": "Satin charcoal polymer",
+      "center": [
+        -0.022125454619526863,
+        -0.16999998688697815,
+        0.9789440035820007
+      ]
+    },
+    {
+      "material": "Satin charcoal polymer",
+      "center": [
+        -0.015535999089479446,
+        -0.16999998688697815,
+        0.9753181338310242
+      ]
+    },
+    {
+      "material": "Satin charcoal polymer",
+      "center": [
+        -0.020231246948242188,
+        -0.16999998688697815,
+        0.9804985523223877
+      ]
+    },
+    {
+      "material": "Satin charcoal polymer",
+      "center": [
+        -0.013318125158548355,
+        -0.16999998688697815,
+        0.9775359630584717
+      ]
+    },
+    {
+      "material": "Satin charcoal polymer",
+      "center": [
+        -0.018498532474040985,
+        -0.16999998688697815,
+        0.9822312593460083
+      ]
+    },
+    {
+      "material": "Satin charcoal polymer",
+      "center": [
+        -0.01132831908762455,
+        -0.16999998688697815,
+        0.979960560798645
+      ]
+    },
+    {
+      "material": "Satin charcoal polymer",
+      "center": [
+        -0.016943998634815216,
+        -0.16999998688697815,
+        0.9841254949569702
+      ]
+    },
+    {
+      "material": "Satin charcoal polymer",
+      "center": [
+        -0.009585745632648468,
+        -0.16999998688697815,
+        0.9825685024261475
+      ]
+    },
+    {
+      "material": "Satin charcoal polymer",
+      "center": [
+        -0.0155826136469841,
+        -0.16999998688697815,
+        0.9861629009246826
+      ]
+    },
+    {
+      "material": "Satin charcoal polymer",
+      "center": [
+        -0.00810718908905983,
+        -0.16999998688697815,
+        0.9853347539901733
+      ]
+    },
+    {
+      "material": "Satin charcoal polymer",
+      "center": [
+        -0.014427488669753075,
+        -0.16999998688697815,
+        0.9883240461349487
+      ]
+    },
+    {
+      "material": "Satin charcoal polymer",
+      "center": [
+        -0.011267338879406452,
+        -0.14499999582767487,
+        0.986829400062561
+      ]
+    },
+    {
+      "material": "Satin charcoal polymer",
+      "center": [
+        -0.006906885653734207,
+        -0.16999998688697815,
+        0.9882324934005737
+      ]
+    },
+    {
+      "material": "Satin charcoal polymer",
+      "center": [
+        -0.010198318399488926,
+        -0.14499999582767487,
+        0.9894101619720459
+      ]
+    },
+    {
+      "material": "Satin charcoal polymer",
+      "center": [
+        0.006906885653734207,
+        -0.16999998688697815,
+        0.9882324934005737
+      ]
+    },
+    {
+      "material": "Satin charcoal polymer",
+      "center": [
+        0.0101983193308115,
+        -0.14499999582767487,
+        0.9894102215766907
+      ]
+    },
+    {
+      "material": "Satin charcoal polymer",
+      "center": [
+        0.00810718908905983,
+        -0.16999998688697815,
+        0.9853347539901733
+      ]
+    },
+    {
+      "material": "Satin charcoal polymer",
+      "center": [
+        0.014427490532398224,
+        -0.16999998688697815,
+        0.9883240461349487
+      ]
+    },
+    {
+      "material": "Satin charcoal polymer",
+      "center": [
+        0.011267339810729027,
+        -0.14499999582767487,
+        0.986829400062561
+      ]
+    },
+    {
+      "material": "Satin charcoal polymer",
+      "center": [
+        0.009585745632648468,
+        -0.16999998688697815,
+        0.9825685024261475
+      ]
+    },
+    {
+      "material": "Satin charcoal polymer",
+      "center": [
+        0.0155826136469841,
+        -0.16999998688697815,
+        0.9861629009246826
+      ]
+    },
+    {
+      "material": "Satin charcoal polymer",
+      "center": [
+        0.0113283172249794,
+        -0.16999998688697815,
+        0.979960560798645
+      ]
+    },
+    {
+      "material": "Satin charcoal polymer",
+      "center": [
+        0.016943998634815216,
+        -0.16999998688697815,
+        0.9841254949569702
+      ]
+    },
+    {
+      "material": "Satin charcoal polymer",
+      "center": [
+        0.013318121433258057,
+        -0.16999998688697815,
+        0.9775360226631165
+      ]
+    },
+    {
+      "material": "Satin charcoal polymer",
+      "center": [
+        0.018498532474040985,
+        -0.16999998688697815,
+        0.9822312593460083
+      ]
+    },
+    {
+      "material": "Satin charcoal polymer",
+      "center": [
+        0.015535995364189148,
+        -0.16999998688697815,
+        0.975318193435669
+      ]
+    },
+    {
+      "material": "Satin charcoal polymer",
+      "center": [
+        0.020231246948242188,
+        -0.16999998688697815,
+        0.9804985523223877
+      ]
+    },
+    {
+      "material": "Satin charcoal polymer",
+      "center": [
+        0.017960581928491592,
+        -0.16999998688697815,
+        0.9733283519744873
+      ]
+    },
+    {
+      "material": "Satin charcoal polymer",
+      "center": [
+        0.022125452756881714,
+        -0.16999998688697815,
+        0.9789440035820007
+      ]
+    },
+    {
+      "material": "Satin charcoal polymer",
+      "center": [
+        0.020568527281284332,
+        -0.16999998688697815,
+        0.971585750579834
+      ]
+    },
+    {
+      "material": "Satin charcoal polymer",
+      "center": [
+        0.024162910878658295,
+        -0.16999998688697815,
+        0.977582573890686
+      ]
+    },
+    {
+      "material": "Satin charcoal polymer",
+      "center": [
+        0.023334715515375137,
+        -0.16999998688697815,
+        0.9701071977615356
+      ]
+    },
+    {
+      "material": "Satin charcoal polymer",
+      "center": [
+        0.026323996484279633,
+        -0.16999998688697815,
+        0.9764274954795837
+      ]
+    },
+    {
+      "material": "Satin charcoal polymer",
+      "center": [
+        0.026232510805130005,
+        -0.16999998688697815,
+        0.9689068794250488
+      ]
+    },
+    {
+      "material": "Satin charcoal polymer",
+      "center": [
+        0.02858789637684822,
+        -0.16999998688697815,
+        0.9754897356033325
+      ]
+    },
+    {
+      "material": "Satin charcoal polymer",
+      "center": [
+        0.02923399955034256,
+        -0.16999998688697815,
+        0.96799635887146
+      ]
+    },
+    {
+      "material": "Satin charcoal polymer",
+      "center": [
+        0.03093281015753746,
+        -0.16999998688697815,
+        0.974778413772583
+      ]
+    },
+    {
+      "material": "Satin charcoal polymer",
+      "center": [
+        0.032310277223587036,
+        -0.16999998688697815,
+        0.9673844575881958
+      ]
+    },
+    {
+      "material": "Satin charcoal polymer",
+      "center": [
+        0.033336155116558075,
+        -0.16999998688697815,
+        0.9743003845214844
+      ]
+    },
+    {
+      "material": "Satin charcoal polymer",
+      "center": [
+        0.03543172404170036,
+        -0.16999998688697815,
+        0.9670770168304443
+      ]
+    },
+    {
+      "material": "Satin charcoal polymer",
+      "center": [
+        0.03577478602528572,
+        -0.16999998688697815,
+        0.9740601778030396
+      ]
+    },
+    {
+      "material": "Satin charcoal polymer",
+      "center": [
+        0.03856827691197395,
+        -0.16999998688697815,
+        0.9670770168304443
+      ]
+    },
+    {
+      "material": "Satin charcoal polymer",
+      "center": [
+        0.038225214928388596,
+        -0.16999998688697815,
+        0.9740601778030396
+      ]
+    },
+    {
+      "material": "Satin charcoal polymer",
+      "center": [
+        0.04168972373008728,
+        -0.16999998688697815,
+        0.9673844575881958
+      ]
+    },
+    {
+      "material": "Satin charcoal polymer",
+      "center": [
+        0.04066384583711624,
+        -0.16999998688697815,
+        0.9743003845214844
+      ]
+    },
+    {
+      "material": "Satin charcoal polymer",
+      "center": [
+        0.04476600140333176,
+        -0.16999998688697815,
+        0.96799635887146
+      ]
+    },
+    {
+      "material": "Satin charcoal polymer",
+      "center": [
+        0.04306718707084656,
+        -0.16999998688697815,
+        0.974778413772583
+      ]
+    },
+    {
+      "material": "Satin charcoal polymer",
+      "center": [
+        0.04776749014854431,
+        -0.16999998688697815,
+        0.9689068794250488
+      ]
+    },
+    {
+      "material": "Satin charcoal polymer",
+      "center": [
+        0.0454121008515358,
+        -0.16999998688697815,
+        0.9754897356033325
+      ]
+    },
+    {
+      "material": "Satin charcoal polymer",
+      "center": [
+        0.05066528171300888,
+        -0.16999998688697815,
+        0.9701071977615356
+      ]
+    },
+    {
+      "material": "Satin charcoal polymer",
+      "center": [
+        0.047676004469394684,
+        -0.16999998688697815,
+        0.9764275550842285
+      ]
+    },
+    {
+      "material": "Satin charcoal polymer",
+      "center": [
+        0.04917064309120178,
+        -0.14499999582767487,
+        0.9732673168182373
+      ]
+    },
+    {
+      "material": "Satin charcoal polymer",
+      "center": [
+        0.05343146622180939,
+        -0.16999998688697815,
+        0.971585750579834
+      ]
+    },
+    {
+      "material": "Satin charcoal polymer",
+      "center": [
+        0.051634274423122406,
+        -0.14499999582767487,
+        0.9745842218399048
+      ]
+    }
+  ],
+  "nose_front_y_m": -0.2679999768733978,
+  "mic_capsules": {
+    "Headset_Teal": {
+      "front_y_m": -0.22699999809265137,
+      "behind_nose_m": 0.04099997878074646,
+      "central_lips_clear": true
+    },
+    "Headset_B": {
+      "front_y_m": -0.22699999809265137,
+      "behind_nose_m": 0.04099997878074646,
+      "central_lips_clear": true
+    }
+  },
+  "rigid_head_test": {
+    "Goggles": 8.106907624372273e-08,
+    "Headset_Teal": 7.434858597527016e-08,
+    "Headset_B": 7.434858597527016e-08
+  }
+}

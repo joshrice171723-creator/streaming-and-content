@@ -1,0 +1,28 @@
+{
+  "canvas": [
+    1672,
+    941
+  ],
+  "x": 452,
+  "y": 243,
+  "width": 354,
+  "height": 354,
+  "assetResolution": [
+    1254,
+    1254
+  ],
+  "layerOrder": [
+    "game inside monitor",
+    "Byte halo",
+    "Byte clean-glass CRT and arms",
+    "Byte face"
+  ],
+  "bezelLeftX": 734,
+  "haloMaximumGlobalX": 733,
+  "faceStates": [
+    "Idle",
+    "Listening",
+    "Speaking",
+    "Blink"
+  ]
+}

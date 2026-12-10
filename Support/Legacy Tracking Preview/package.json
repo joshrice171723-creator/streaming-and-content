@@ -1,0 +1,13 @@
+{
+  "name": "ember-kettle-live2d-preview",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node serve.mjs"
+  },
+  "dependencies": {
+    "pixi-live2d-display": "0.4.0",
+    "pixi.js": "6.5.10",
+    "three": "^0.187.0"
+  }
+}

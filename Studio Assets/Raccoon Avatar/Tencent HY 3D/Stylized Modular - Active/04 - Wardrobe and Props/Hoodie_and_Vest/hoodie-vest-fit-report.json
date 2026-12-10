@@ -1,0 +1,104 @@
+{
+  "status": "Initial bounding-box fit. Openings, alignment, and bends await visual review.",
+  "sources": {
+    "body": "C:\\Users\\joshr\\Desktop\\Streaming & Content\\Content\\Avatar\\Tencent HY 3D\\Stylized Modular - Active\\02 - Tencent Source\\raccoon-slim-retopo-quads.fbx",
+    "hoodie": "C:\\Users\\joshr\\Desktop\\Streaming & Content\\Studio Assets\\Raccoon Avatar\\Tencent HY 3D\\Stylized Modular - Active\\02 - Tencent Source\\raccoon-wardrobe-hoodie-multiview.fbx",
+    "vest": "C:\\Users\\joshr\\Desktop\\Streaming & Content\\Studio Assets\\Raccoon Avatar\\Tencent HY 3D\\Stylized Modular - Active\\02 - Tencent Source\\raccoon-wardrobe-vest-multiview.fbx"
+  },
+  "original_bounds": {
+    "body": [
+      [
+        -0.3369410037994385,
+        -0.2718009352684021,
+        -0.0006929918308742344
+      ],
+      [
+        0.3375430107116699,
+        0.2833870053291321,
+        1.1154229640960693
+      ]
+    ],
+    "hoodie": [
+      [
+        -0.4898017942905426,
+        -0.1698319911956787,
+        1.2214984579372867e-08
+      ],
+      [
+        0.4911421835422516,
+        0.25896817445755005,
+        0.740805447101593
+      ]
+    ],
+    "vest": [
+      [
+        -0.36854544281959534,
+        -0.2705759108066559,
+        1.7875763091979024e-08
+      ],
+      [
+        0.3697614371776581,
+        0.3144010305404663,
+        0.9849259257316589
+      ]
+    ]
+  },
+  "scales": {
+    "hoodie": [
+      0.6595687866210938,
+      0.6413244009017944,
+      0.661442220211029
+    ],
+    "vest": [
+      0.4429052770137787,
+      0.512840747833252,
+      0.3858157992362976
+    ]
+  },
+  "topology": {
+    "hoodie": [
+      {
+        "name": "HOODIE_01",
+        "vertices": 24990,
+        "faces": 50000,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "uv_layers": []
+      }
+    ],
+    "vest": [
+      {
+        "name": "TACTICAL_VEST_01",
+        "vertices": 24934,
+        "faces": 50000,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "uv_layers": []
+      }
+    ]
+  },
+  "body_to_hoodie": {
+    "samples": 24990,
+    "minimum_distance": 3.8060727547417628e-06,
+    "median_distance": 0.022029105573892593,
+    "vertices_within_2mm": 1080,
+    "negative_normal_distance_samples": 7442,
+    "interpretation": "Proximity flags need visual review. Inner cloth surfaces can have negative normal distances."
+  },
+  "hoodie_to_vest": {
+    "samples": 24934,
+    "minimum_distance": 2.6956381589116063e-06,
+    "median_distance": 0.02294003777205944,
+    "vertices_within_2mm": 1182,
+    "negative_normal_distance_samples": 852,
+    "interpretation": "Proximity flags need visual review. Inner cloth surfaces can have negative normal distances."
+  },
+  "pending_checks": [
+    "View all eight sleeve, neck, hem, and armhole openings.",
+    "Check front, side, rear, and three-quarter sleeve alignment.",
+    "Check hood against cheek tufts, neck, and vest straps.",
+    "Transfer weights from the final shared body rig.",
+    "Raise each upper arm and bend each elbow.",
+    "Check vest clearance while bending and twisting the torso."
+  ]
+}

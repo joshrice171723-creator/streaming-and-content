@@ -1,0 +1,7068 @@
+{
+  "fps": 18,
+  "duration_seconds": 12,
+  "frames": 216,
+  "camera_reference_px": [
+    1672,
+    941
+  ],
+  "render_percent": 69,
+  "seat_anchor_world_m": [
+    -0.9273,
+    -0.04,
+    -0.6856
+  ],
+  "neutral_hip_in_seat_local_m": [
+    0.0,
+    -0.06,
+    0.02
+  ],
+  "wrist_target_world_m": [
+    -0.96,
+    -0.342,
+    -0.5358
+  ],
+  "right_arm_stretch_disabled": true,
+  "mic_capsule_center_world_m": [
+    -0.9915,
+    -0.6861,
+    -0.0787
+  ],
+  "mic_capsule_center_px": [
+    241.1,
+    517.7
+  ],
+  "min_wrist_error_mm": 0.0001,
+  "max_wrist_error_mm": 0.0005,
+  "max_hip_seat_drift_mm": 0.0001,
+  "min_jaw_to_mic_center": {
+    "frame": 86,
+    "t_seconds": 4.722,
+    "swivel_degrees": 2.0,
+    "seat_anchor_px": [
+      278.4,
+      881.8
+    ],
+    "hips_px": [
+      279.6,
+      869.8
+    ],
+    "hip_seat_drift_mm": 0.0001,
+    "wrist_px": [
+      260.0,
+      792.0
+    ],
+    "wrist_ik_error_mm": 0.0003,
+    "jaw_px": [
+      248.6,
+      508.1
+    ],
+    "jaw_to_capsule_center_mm": 434.7,
+    "eye_l_px": [
+      280.7,
+      448.0
+    ],
+    "eye_r_px": [
+      207.1,
+      460.8
+    ]
+  },
+  "camera_desk_mic_wrist_target_fixed_all_frames": true,
+  "coordinate_note": "Joint proxies, not evaluated mesh collision or final chair calibration.",
+  "keyframes": [
+    {
+      "t": 0.0,
+      "swivel": 0,
+      "body_tilt": 0,
+      "lean": 0,
+      "head_yaw": 0,
+      "head_pitch": 0
+    },
+    {
+      "t": 1.0,
+      "swivel": 0,
+      "body_tilt": 0,
+      "lean": 0,
+      "head_yaw": 0,
+      "head_pitch": 0
+    },
+    {
+      "t": 2.55,
+      "swivel": 11,
+      "body_tilt": 1,
+      "lean": 2,
+      "head_yaw": 13,
+      "head_pitch": -2
+    },
+    {
+      "t": 3.3,
+      "swivel": 11,
+      "body_tilt": 1,
+      "lean": 2,
+      "head_yaw": 13,
+      "head_pitch": -2
+    },
+    {
+      "t": 4.7,
+      "swivel": 2,
+      "body_tilt": 9,
+      "lean": 10,
+      "head_yaw": -23,
+      "head_pitch": 4
+    },
+    {
+      "t": 5.7,
+      "swivel": 2,
+      "body_tilt": 9,
+      "lean": 10,
+      "head_yaw": -23,
+      "head_pitch": 4
+    },
+    {
+      "t": 7.55,
+      "swivel": -10,
+      "body_tilt": 2,
+      "lean": 3,
+      "head_yaw": -9,
+      "head_pitch": 1
+    },
+    {
+      "t": 8.25,
+      "swivel": -10,
+      "body_tilt": 2,
+      "lean": 3,
+      "head_yaw": -9,
+      "head_pitch": 1
+    },
+    {
+      "t": 10.3,
+      "swivel": 0,
+      "body_tilt": 0,
+      "lean": 0,
+      "head_yaw": 0,
+      "head_pitch": 0
+    },
+    {
+      "t": 11.95,
+      "swivel": 0,
+      "body_tilt": 0,
+      "lean": 0,
+      "head_yaw": 0,
+      "head_pitch": 0
+    }
+  ],
+  "frames_detail": [
+    {
+      "frame": 1,
+      "t_seconds": 0.0,
+      "swivel_degrees": 0.0,
+      "seat_anchor_px": [
+        279.6,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0001,
+      "jaw_px": [
+        302.3,
+        490.8
+      ],
+      "jaw_to_capsule_center_mm": 526.9,
+      "eye_l_px": [
+        347.2,
+        429.0
+      ],
+      "eye_r_px": [
+        280.8,
+        429.0
+      ]
+    },
+    {
+      "frame": 2,
+      "t_seconds": 0.056,
+      "swivel_degrees": 0.0,
+      "seat_anchor_px": [
+        279.6,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0001,
+      "jaw_px": [
+        302.3,
+        490.8
+      ],
+      "jaw_to_capsule_center_mm": 526.9,
+      "eye_l_px": [
+        347.2,
+        429.0
+      ],
+      "eye_r_px": [
+        280.8,
+        429.0
+      ]
+    },
+    {
+      "frame": 3,
+      "t_seconds": 0.111,
+      "swivel_degrees": 0.0,
+      "seat_anchor_px": [
+        279.6,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0001,
+      "jaw_px": [
+        302.3,
+        490.8
+      ],
+      "jaw_to_capsule_center_mm": 526.9,
+      "eye_l_px": [
+        347.2,
+        429.0
+      ],
+      "eye_r_px": [
+        280.8,
+        429.0
+      ]
+    },
+    {
+      "frame": 4,
+      "t_seconds": 0.167,
+      "swivel_degrees": 0.0,
+      "seat_anchor_px": [
+        279.6,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0001,
+      "jaw_px": [
+        302.3,
+        490.8
+      ],
+      "jaw_to_capsule_center_mm": 526.9,
+      "eye_l_px": [
+        347.2,
+        429.0
+      ],
+      "eye_r_px": [
+        280.8,
+        429.0
+      ]
+    },
+    {
+      "frame": 5,
+      "t_seconds": 0.222,
+      "swivel_degrees": 0.0,
+      "seat_anchor_px": [
+        279.6,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0001,
+      "jaw_px": [
+        302.3,
+        490.8
+      ],
+      "jaw_to_capsule_center_mm": 526.9,
+      "eye_l_px": [
+        347.2,
+        429.0
+      ],
+      "eye_r_px": [
+        280.8,
+        429.0
+      ]
+    },
+    {
+      "frame": 6,
+      "t_seconds": 0.278,
+      "swivel_degrees": 0.0,
+      "seat_anchor_px": [
+        279.6,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0001,
+      "jaw_px": [
+        302.3,
+        490.8
+      ],
+      "jaw_to_capsule_center_mm": 526.9,
+      "eye_l_px": [
+        347.2,
+        429.0
+      ],
+      "eye_r_px": [
+        280.8,
+        429.0
+      ]
+    },
+    {
+      "frame": 7,
+      "t_seconds": 0.333,
+      "swivel_degrees": 0.0,
+      "seat_anchor_px": [
+        279.6,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0001,
+      "jaw_px": [
+        302.3,
+        490.8
+      ],
+      "jaw_to_capsule_center_mm": 526.9,
+      "eye_l_px": [
+        347.2,
+        429.0
+      ],
+      "eye_r_px": [
+        280.8,
+        429.0
+      ]
+    },
+    {
+      "frame": 8,
+      "t_seconds": 0.389,
+      "swivel_degrees": 0.0,
+      "seat_anchor_px": [
+        279.6,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0001,
+      "jaw_px": [
+        302.3,
+        490.8
+      ],
+      "jaw_to_capsule_center_mm": 526.9,
+      "eye_l_px": [
+        347.2,
+        429.0
+      ],
+      "eye_r_px": [
+        280.8,
+        429.0
+      ]
+    },
+    {
+      "frame": 9,
+      "t_seconds": 0.444,
+      "swivel_degrees": 0.0,
+      "seat_anchor_px": [
+        279.6,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0001,
+      "jaw_px": [
+        302.3,
+        490.8
+      ],
+      "jaw_to_capsule_center_mm": 526.9,
+      "eye_l_px": [
+        347.2,
+        429.0
+      ],
+      "eye_r_px": [
+        280.8,
+        429.0
+      ]
+    },
+    {
+      "frame": 10,
+      "t_seconds": 0.5,
+      "swivel_degrees": 0.0,
+      "seat_anchor_px": [
+        279.6,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0001,
+      "jaw_px": [
+        302.3,
+        490.8
+      ],
+      "jaw_to_capsule_center_mm": 526.9,
+      "eye_l_px": [
+        347.2,
+        429.0
+      ],
+      "eye_r_px": [
+        280.8,
+        429.0
+      ]
+    },
+    {
+      "frame": 11,
+      "t_seconds": 0.556,
+      "swivel_degrees": 0.0,
+      "seat_anchor_px": [
+        279.6,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0001,
+      "jaw_px": [
+        302.3,
+        490.8
+      ],
+      "jaw_to_capsule_center_mm": 526.9,
+      "eye_l_px": [
+        347.2,
+        429.0
+      ],
+      "eye_r_px": [
+        280.8,
+        429.0
+      ]
+    },
+    {
+      "frame": 12,
+      "t_seconds": 0.611,
+      "swivel_degrees": 0.0,
+      "seat_anchor_px": [
+        279.6,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0001,
+      "jaw_px": [
+        302.3,
+        490.8
+      ],
+      "jaw_to_capsule_center_mm": 526.9,
+      "eye_l_px": [
+        347.2,
+        429.0
+      ],
+      "eye_r_px": [
+        280.8,
+        429.0
+      ]
+    },
+    {
+      "frame": 13,
+      "t_seconds": 0.667,
+      "swivel_degrees": 0.0,
+      "seat_anchor_px": [
+        279.6,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0001,
+      "jaw_px": [
+        302.3,
+        490.8
+      ],
+      "jaw_to_capsule_center_mm": 526.9,
+      "eye_l_px": [
+        347.2,
+        429.0
+      ],
+      "eye_r_px": [
+        280.8,
+        429.0
+      ]
+    },
+    {
+      "frame": 14,
+      "t_seconds": 0.722,
+      "swivel_degrees": 0.0,
+      "seat_anchor_px": [
+        279.6,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0001,
+      "jaw_px": [
+        302.3,
+        490.8
+      ],
+      "jaw_to_capsule_center_mm": 526.9,
+      "eye_l_px": [
+        347.2,
+        429.0
+      ],
+      "eye_r_px": [
+        280.8,
+        429.0
+      ]
+    },
+    {
+      "frame": 15,
+      "t_seconds": 0.778,
+      "swivel_degrees": 0.0,
+      "seat_anchor_px": [
+        279.6,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0001,
+      "jaw_px": [
+        302.3,
+        490.8
+      ],
+      "jaw_to_capsule_center_mm": 526.9,
+      "eye_l_px": [
+        347.2,
+        429.0
+      ],
+      "eye_r_px": [
+        280.8,
+        429.0
+      ]
+    },
+    {
+      "frame": 16,
+      "t_seconds": 0.833,
+      "swivel_degrees": 0.0,
+      "seat_anchor_px": [
+        279.6,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0001,
+      "jaw_px": [
+        302.3,
+        490.8
+      ],
+      "jaw_to_capsule_center_mm": 526.9,
+      "eye_l_px": [
+        347.2,
+        429.0
+      ],
+      "eye_r_px": [
+        280.8,
+        429.0
+      ]
+    },
+    {
+      "frame": 17,
+      "t_seconds": 0.889,
+      "swivel_degrees": 0.0,
+      "seat_anchor_px": [
+        279.6,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0001,
+      "jaw_px": [
+        302.3,
+        490.8
+      ],
+      "jaw_to_capsule_center_mm": 526.9,
+      "eye_l_px": [
+        347.2,
+        429.0
+      ],
+      "eye_r_px": [
+        280.8,
+        429.0
+      ]
+    },
+    {
+      "frame": 18,
+      "t_seconds": 0.944,
+      "swivel_degrees": 0.0,
+      "seat_anchor_px": [
+        279.6,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0001,
+      "jaw_px": [
+        302.3,
+        490.8
+      ],
+      "jaw_to_capsule_center_mm": 526.9,
+      "eye_l_px": [
+        347.2,
+        429.0
+      ],
+      "eye_r_px": [
+        280.8,
+        429.0
+      ]
+    },
+    {
+      "frame": 19,
+      "t_seconds": 1.0,
+      "swivel_degrees": 0.0,
+      "seat_anchor_px": [
+        279.6,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0001,
+      "jaw_px": [
+        302.3,
+        490.8
+      ],
+      "jaw_to_capsule_center_mm": 526.9,
+      "eye_l_px": [
+        347.2,
+        429.0
+      ],
+      "eye_r_px": [
+        280.8,
+        429.0
+      ]
+    },
+    {
+      "frame": 20,
+      "t_seconds": 1.056,
+      "swivel_degrees": 0.041,
+      "seat_anchor_px": [
+        279.6,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0002,
+      "jaw_px": [
+        302.4,
+        490.8
+      ],
+      "jaw_to_capsule_center_mm": 526.9,
+      "eye_l_px": [
+        347.3,
+        429.0
+      ],
+      "eye_r_px": [
+        280.9,
+        429.0
+      ]
+    },
+    {
+      "frame": 21,
+      "t_seconds": 1.111,
+      "swivel_degrees": 0.16,
+      "seat_anchor_px": [
+        279.5,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0001,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0002,
+      "jaw_px": [
+        302.5,
+        490.8
+      ],
+      "jaw_to_capsule_center_mm": 527.0,
+      "eye_l_px": [
+        347.4,
+        429.0
+      ],
+      "eye_r_px": [
+        281.2,
+        429.0
+      ]
+    },
+    {
+      "frame": 22,
+      "t_seconds": 1.167,
+      "swivel_degrees": 0.352,
+      "seat_anchor_px": [
+        279.4,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0003,
+      "jaw_px": [
+        302.7,
+        490.8
+      ],
+      "jaw_to_capsule_center_mm": 527.1,
+      "eye_l_px": [
+        347.6,
+        428.9
+      ],
+      "eye_r_px": [
+        281.7,
+        429.0
+      ]
+    },
+    {
+      "frame": 23,
+      "t_seconds": 1.222,
+      "swivel_degrees": 0.609,
+      "seat_anchor_px": [
+        279.2,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0001,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0002,
+      "jaw_px": [
+        303.1,
+        490.8
+      ],
+      "jaw_to_capsule_center_mm": 527.2,
+      "eye_l_px": [
+        347.9,
+        428.9
+      ],
+      "eye_r_px": [
+        282.3,
+        429.0
+      ]
+    },
+    {
+      "frame": 24,
+      "t_seconds": 1.278,
+      "swivel_degrees": 0.927,
+      "seat_anchor_px": [
+        279.0,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0001,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0004,
+      "jaw_px": [
+        303.4,
+        490.8
+      ],
+      "jaw_to_capsule_center_mm": 527.4,
+      "eye_l_px": [
+        348.3,
+        428.8
+      ],
+      "eye_r_px": [
+        283.1,
+        429.0
+      ]
+    },
+    {
+      "frame": 25,
+      "t_seconds": 1.333,
+      "swivel_degrees": 1.299,
+      "seat_anchor_px": [
+        278.8,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0001,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0002,
+      "jaw_px": [
+        303.9,
+        490.8
+      ],
+      "jaw_to_capsule_center_mm": 527.7,
+      "eye_l_px": [
+        348.7,
+        428.7
+      ],
+      "eye_r_px": [
+        284.0,
+        429.1
+      ]
+    },
+    {
+      "frame": 26,
+      "t_seconds": 1.389,
+      "swivel_degrees": 1.719,
+      "seat_anchor_px": [
+        278.5,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0003,
+      "jaw_px": [
+        304.4,
+        490.7
+      ],
+      "jaw_to_capsule_center_mm": 528.0,
+      "eye_l_px": [
+        349.1,
+        428.6
+      ],
+      "eye_r_px": [
+        285.1,
+        429.1
+      ]
+    },
+    {
+      "frame": 27,
+      "t_seconds": 1.444,
+      "swivel_degrees": 2.181,
+      "seat_anchor_px": [
+        278.2,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0001,
+      "jaw_px": [
+        304.9,
+        490.7
+      ],
+      "jaw_to_capsule_center_mm": 528.3,
+      "eye_l_px": [
+        349.6,
+        428.5
+      ],
+      "eye_r_px": [
+        286.3,
+        429.1
+      ]
+    },
+    {
+      "frame": 28,
+      "t_seconds": 1.5,
+      "swivel_degrees": 2.679,
+      "seat_anchor_px": [
+        277.9,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0002,
+      "jaw_px": [
+        305.5,
+        490.7
+      ],
+      "jaw_to_capsule_center_mm": 528.7,
+      "eye_l_px": [
+        350.0,
+        428.4
+      ],
+      "eye_r_px": [
+        287.5,
+        429.1
+      ]
+    },
+    {
+      "frame": 29,
+      "t_seconds": 1.556,
+      "swivel_degrees": 3.207,
+      "seat_anchor_px": [
+        277.6,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0002,
+      "jaw_px": [
+        306.1,
+        490.6
+      ],
+      "jaw_to_capsule_center_mm": 529.1,
+      "eye_l_px": [
+        350.5,
+        428.3
+      ],
+      "eye_r_px": [
+        288.9,
+        429.1
+      ]
+    },
+    {
+      "frame": 30,
+      "t_seconds": 1.611,
+      "swivel_degrees": 3.759,
+      "seat_anchor_px": [
+        277.3,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0002,
+      "jaw_px": [
+        306.8,
+        490.6
+      ],
+      "jaw_to_capsule_center_mm": 529.6,
+      "eye_l_px": [
+        351.0,
+        428.2
+      ],
+      "eye_r_px": [
+        290.3,
+        429.1
+      ]
+    },
+    {
+      "frame": 31,
+      "t_seconds": 1.667,
+      "swivel_degrees": 4.329,
+      "seat_anchor_px": [
+        276.9,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0001,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0002,
+      "jaw_px": [
+        307.4,
+        490.6
+      ],
+      "jaw_to_capsule_center_mm": 530.1,
+      "eye_l_px": [
+        351.5,
+        428.1
+      ],
+      "eye_r_px": [
+        291.7,
+        429.1
+      ]
+    },
+    {
+      "frame": 32,
+      "t_seconds": 1.722,
+      "swivel_degrees": 4.912,
+      "seat_anchor_px": [
+        276.5,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0001,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0004,
+      "jaw_px": [
+        308.1,
+        490.5
+      ],
+      "jaw_to_capsule_center_mm": 530.6,
+      "eye_l_px": [
+        352.0,
+        427.9
+      ],
+      "eye_r_px": [
+        293.2,
+        429.1
+      ]
+    },
+    {
+      "frame": 33,
+      "t_seconds": 1.778,
+      "swivel_degrees": 5.5,
+      "seat_anchor_px": [
+        276.2,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0003,
+      "jaw_px": [
+        308.8,
+        490.5
+      ],
+      "jaw_to_capsule_center_mm": 531.2,
+      "eye_l_px": [
+        352.4,
+        427.8
+      ],
+      "eye_r_px": [
+        294.7,
+        429.1
+      ]
+    },
+    {
+      "frame": 34,
+      "t_seconds": 1.833,
+      "swivel_degrees": 6.088,
+      "seat_anchor_px": [
+        275.8,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0001,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0003,
+      "jaw_px": [
+        309.4,
+        490.4
+      ],
+      "jaw_to_capsule_center_mm": 531.8,
+      "eye_l_px": [
+        352.8,
+        427.6
+      ],
+      "eye_r_px": [
+        296.3,
+        429.2
+      ]
+    },
+    {
+      "frame": 35,
+      "t_seconds": 1.889,
+      "swivel_degrees": 6.671,
+      "seat_anchor_px": [
+        275.4,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0003,
+      "jaw_px": [
+        310.1,
+        490.4
+      ],
+      "jaw_to_capsule_center_mm": 532.4,
+      "eye_l_px": [
+        353.2,
+        427.5
+      ],
+      "eye_r_px": [
+        297.7,
+        429.2
+      ]
+    },
+    {
+      "frame": 36,
+      "t_seconds": 1.944,
+      "swivel_degrees": 7.241,
+      "seat_anchor_px": [
+        275.1,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0002,
+      "jaw_px": [
+        310.7,
+        490.3
+      ],
+      "jaw_to_capsule_center_mm": 533.0,
+      "eye_l_px": [
+        353.5,
+        427.4
+      ],
+      "eye_r_px": [
+        299.2,
+        429.2
+      ]
+    },
+    {
+      "frame": 37,
+      "t_seconds": 2.0,
+      "swivel_degrees": 7.793,
+      "seat_anchor_px": [
+        274.7,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0001,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0003,
+      "jaw_px": [
+        311.3,
+        490.3
+      ],
+      "jaw_to_capsule_center_mm": 533.6,
+      "eye_l_px": [
+        353.8,
+        427.2
+      ],
+      "eye_r_px": [
+        300.6,
+        429.2
+      ]
+    },
+    {
+      "frame": 38,
+      "t_seconds": 2.056,
+      "swivel_degrees": 8.321,
+      "seat_anchor_px": [
+        274.4,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0003,
+      "jaw_px": [
+        311.9,
+        490.3
+      ],
+      "jaw_to_capsule_center_mm": 534.2,
+      "eye_l_px": [
+        354.1,
+        427.1
+      ],
+      "eye_r_px": [
+        302.0,
+        429.2
+      ]
+    },
+    {
+      "frame": 39,
+      "t_seconds": 2.111,
+      "swivel_degrees": 8.819,
+      "seat_anchor_px": [
+        274.1,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0002,
+      "jaw_px": [
+        312.4,
+        490.2
+      ],
+      "jaw_to_capsule_center_mm": 534.8,
+      "eye_l_px": [
+        354.3,
+        427.0
+      ],
+      "eye_r_px": [
+        303.2,
+        429.2
+      ]
+    },
+    {
+      "frame": 40,
+      "t_seconds": 2.167,
+      "swivel_degrees": 9.281,
+      "seat_anchor_px": [
+        273.8,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0002,
+      "jaw_px": [
+        312.9,
+        490.2
+      ],
+      "jaw_to_capsule_center_mm": 535.4,
+      "eye_l_px": [
+        354.5,
+        426.9
+      ],
+      "eye_r_px": [
+        304.4,
+        429.1
+      ]
+    },
+    {
+      "frame": 41,
+      "t_seconds": 2.222,
+      "swivel_degrees": 9.701,
+      "seat_anchor_px": [
+        273.5,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0001,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0001,
+      "jaw_px": [
+        313.3,
+        490.1
+      ],
+      "jaw_to_capsule_center_mm": 535.9,
+      "eye_l_px": [
+        354.7,
+        426.7
+      ],
+      "eye_r_px": [
+        305.5,
+        429.1
+      ]
+    },
+    {
+      "frame": 42,
+      "t_seconds": 2.278,
+      "swivel_degrees": 10.073,
+      "seat_anchor_px": [
+        273.3,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0001,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0002,
+      "jaw_px": [
+        313.7,
+        490.1
+      ],
+      "jaw_to_capsule_center_mm": 536.4,
+      "eye_l_px": [
+        354.8,
+        426.6
+      ],
+      "eye_r_px": [
+        306.4,
+        429.1
+      ]
+    },
+    {
+      "frame": 43,
+      "t_seconds": 2.333,
+      "swivel_degrees": 10.391,
+      "seat_anchor_px": [
+        273.1,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0001,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0002,
+      "jaw_px": [
+        314.0,
+        490.1
+      ],
+      "jaw_to_capsule_center_mm": 536.8,
+      "eye_l_px": [
+        354.9,
+        426.6
+      ],
+      "eye_r_px": [
+        307.2,
+        429.1
+      ]
+    },
+    {
+      "frame": 44,
+      "t_seconds": 2.389,
+      "swivel_degrees": 10.648,
+      "seat_anchor_px": [
+        273.0,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0004,
+      "jaw_px": [
+        314.3,
+        490.1
+      ],
+      "jaw_to_capsule_center_mm": 537.1,
+      "eye_l_px": [
+        355.0,
+        426.5
+      ],
+      "eye_r_px": [
+        307.9,
+        429.1
+      ]
+    },
+    {
+      "frame": 45,
+      "t_seconds": 2.444,
+      "swivel_degrees": 10.84,
+      "seat_anchor_px": [
+        272.8,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0001,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0003,
+      "jaw_px": [
+        314.5,
+        490.0
+      ],
+      "jaw_to_capsule_center_mm": 537.4,
+      "eye_l_px": [
+        355.0,
+        426.4
+      ],
+      "eye_r_px": [
+        308.3,
+        429.1
+      ]
+    },
+    {
+      "frame": 46,
+      "t_seconds": 2.5,
+      "swivel_degrees": 10.959,
+      "seat_anchor_px": [
+        272.8,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0001,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0001,
+      "jaw_px": [
+        314.6,
+        490.0
+      ],
+      "jaw_to_capsule_center_mm": 537.5,
+      "eye_l_px": [
+        355.0,
+        426.4
+      ],
+      "eye_r_px": [
+        308.6,
+        429.1
+      ]
+    },
+    {
+      "frame": 47,
+      "t_seconds": 2.556,
+      "swivel_degrees": 11.0,
+      "seat_anchor_px": [
+        272.7,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0001,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0002,
+      "jaw_px": [
+        314.7,
+        490.0
+      ],
+      "jaw_to_capsule_center_mm": 537.6,
+      "eye_l_px": [
+        355.0,
+        426.4
+      ],
+      "eye_r_px": [
+        308.7,
+        429.1
+      ]
+    },
+    {
+      "frame": 48,
+      "t_seconds": 2.611,
+      "swivel_degrees": 11.0,
+      "seat_anchor_px": [
+        272.7,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0001,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0002,
+      "jaw_px": [
+        314.7,
+        490.0
+      ],
+      "jaw_to_capsule_center_mm": 537.6,
+      "eye_l_px": [
+        355.0,
+        426.4
+      ],
+      "eye_r_px": [
+        308.7,
+        429.1
+      ]
+    },
+    {
+      "frame": 49,
+      "t_seconds": 2.667,
+      "swivel_degrees": 11.0,
+      "seat_anchor_px": [
+        272.7,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0001,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0002,
+      "jaw_px": [
+        314.7,
+        490.0
+      ],
+      "jaw_to_capsule_center_mm": 537.6,
+      "eye_l_px": [
+        355.0,
+        426.4
+      ],
+      "eye_r_px": [
+        308.7,
+        429.1
+      ]
+    },
+    {
+      "frame": 50,
+      "t_seconds": 2.722,
+      "swivel_degrees": 11.0,
+      "seat_anchor_px": [
+        272.7,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0001,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0002,
+      "jaw_px": [
+        314.7,
+        490.0
+      ],
+      "jaw_to_capsule_center_mm": 537.6,
+      "eye_l_px": [
+        355.0,
+        426.4
+      ],
+      "eye_r_px": [
+        308.7,
+        429.1
+      ]
+    },
+    {
+      "frame": 51,
+      "t_seconds": 2.778,
+      "swivel_degrees": 11.0,
+      "seat_anchor_px": [
+        272.7,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0001,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0002,
+      "jaw_px": [
+        314.7,
+        490.0
+      ],
+      "jaw_to_capsule_center_mm": 537.6,
+      "eye_l_px": [
+        355.0,
+        426.4
+      ],
+      "eye_r_px": [
+        308.7,
+        429.1
+      ]
+    },
+    {
+      "frame": 52,
+      "t_seconds": 2.833,
+      "swivel_degrees": 11.0,
+      "seat_anchor_px": [
+        272.7,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0001,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0002,
+      "jaw_px": [
+        314.7,
+        490.0
+      ],
+      "jaw_to_capsule_center_mm": 537.6,
+      "eye_l_px": [
+        355.0,
+        426.4
+      ],
+      "eye_r_px": [
+        308.7,
+        429.1
+      ]
+    },
+    {
+      "frame": 53,
+      "t_seconds": 2.889,
+      "swivel_degrees": 11.0,
+      "seat_anchor_px": [
+        272.7,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0001,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0002,
+      "jaw_px": [
+        314.7,
+        490.0
+      ],
+      "jaw_to_capsule_center_mm": 537.6,
+      "eye_l_px": [
+        355.0,
+        426.4
+      ],
+      "eye_r_px": [
+        308.7,
+        429.1
+      ]
+    },
+    {
+      "frame": 54,
+      "t_seconds": 2.944,
+      "swivel_degrees": 11.0,
+      "seat_anchor_px": [
+        272.7,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0001,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0002,
+      "jaw_px": [
+        314.7,
+        490.0
+      ],
+      "jaw_to_capsule_center_mm": 537.6,
+      "eye_l_px": [
+        355.0,
+        426.4
+      ],
+      "eye_r_px": [
+        308.7,
+        429.1
+      ]
+    },
+    {
+      "frame": 55,
+      "t_seconds": 3.0,
+      "swivel_degrees": 11.0,
+      "seat_anchor_px": [
+        272.7,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0001,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0002,
+      "jaw_px": [
+        314.7,
+        490.0
+      ],
+      "jaw_to_capsule_center_mm": 537.6,
+      "eye_l_px": [
+        355.0,
+        426.4
+      ],
+      "eye_r_px": [
+        308.7,
+        429.1
+      ]
+    },
+    {
+      "frame": 56,
+      "t_seconds": 3.056,
+      "swivel_degrees": 11.0,
+      "seat_anchor_px": [
+        272.7,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0001,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0002,
+      "jaw_px": [
+        314.7,
+        490.0
+      ],
+      "jaw_to_capsule_center_mm": 537.6,
+      "eye_l_px": [
+        355.0,
+        426.4
+      ],
+      "eye_r_px": [
+        308.7,
+        429.1
+      ]
+    },
+    {
+      "frame": 57,
+      "t_seconds": 3.111,
+      "swivel_degrees": 11.0,
+      "seat_anchor_px": [
+        272.7,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0001,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0002,
+      "jaw_px": [
+        314.7,
+        490.0
+      ],
+      "jaw_to_capsule_center_mm": 537.6,
+      "eye_l_px": [
+        355.0,
+        426.4
+      ],
+      "eye_r_px": [
+        308.7,
+        429.1
+      ]
+    },
+    {
+      "frame": 58,
+      "t_seconds": 3.167,
+      "swivel_degrees": 11.0,
+      "seat_anchor_px": [
+        272.7,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0001,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0002,
+      "jaw_px": [
+        314.7,
+        490.0
+      ],
+      "jaw_to_capsule_center_mm": 537.6,
+      "eye_l_px": [
+        355.0,
+        426.4
+      ],
+      "eye_r_px": [
+        308.7,
+        429.1
+      ]
+    },
+    {
+      "frame": 59,
+      "t_seconds": 3.222,
+      "swivel_degrees": 11.0,
+      "seat_anchor_px": [
+        272.7,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0001,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0002,
+      "jaw_px": [
+        314.7,
+        490.0
+      ],
+      "jaw_to_capsule_center_mm": 537.6,
+      "eye_l_px": [
+        355.0,
+        426.4
+      ],
+      "eye_r_px": [
+        308.7,
+        429.1
+      ]
+    },
+    {
+      "frame": 60,
+      "t_seconds": 3.278,
+      "swivel_degrees": 11.0,
+      "seat_anchor_px": [
+        272.7,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0001,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0002,
+      "jaw_px": [
+        314.7,
+        490.0
+      ],
+      "jaw_to_capsule_center_mm": 537.6,
+      "eye_l_px": [
+        355.0,
+        426.4
+      ],
+      "eye_r_px": [
+        308.7,
+        429.1
+      ]
+    },
+    {
+      "frame": 61,
+      "t_seconds": 3.333,
+      "swivel_degrees": 10.961,
+      "seat_anchor_px": [
+        272.8,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0002,
+      "jaw_px": [
+        314.4,
+        490.1
+      ],
+      "jaw_to_capsule_center_mm": 537.0,
+      "eye_l_px": [
+        354.9,
+        426.4
+      ],
+      "eye_r_px": [
+        308.4,
+        429.2
+      ]
+    },
+    {
+      "frame": 62,
+      "t_seconds": 3.389,
+      "swivel_degrees": 10.848,
+      "seat_anchor_px": [
+        272.8,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0001,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0001,
+      "jaw_px": [
+        313.8,
+        490.2
+      ],
+      "jaw_to_capsule_center_mm": 535.3,
+      "eye_l_px": [
+        354.3,
+        426.5
+      ],
+      "eye_r_px": [
+        307.2,
+        429.5
+      ]
+    },
+    {
+      "frame": 63,
+      "t_seconds": 3.444,
+      "swivel_degrees": 10.668,
+      "seat_anchor_px": [
+        272.9,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0001,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0002,
+      "jaw_px": [
+        312.7,
+        490.3
+      ],
+      "jaw_to_capsule_center_mm": 532.6,
+      "eye_l_px": [
+        353.4,
+        426.6
+      ],
+      "eye_r_px": [
+        305.4,
+        429.9
+      ]
+    },
+    {
+      "frame": 64,
+      "t_seconds": 3.5,
+      "swivel_degrees": 10.426,
+      "seat_anchor_px": [
+        273.1,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0002,
+      "jaw_px": [
+        311.3,
+        490.6
+      ],
+      "jaw_to_capsule_center_mm": 529.1,
+      "eye_l_px": [
+        352.1,
+        426.7
+      ],
+      "eye_r_px": [
+        303.0,
+        430.5
+      ]
+    },
+    {
+      "frame": 65,
+      "t_seconds": 3.556,
+      "swivel_degrees": 10.129,
+      "seat_anchor_px": [
+        273.3,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0001,
+      "jaw_px": [
+        309.4,
+        490.9
+      ],
+      "jaw_to_capsule_center_mm": 524.8,
+      "eye_l_px": [
+        350.5,
+        426.9
+      ],
+      "eye_r_px": [
+        299.9,
+        431.2
+      ]
+    },
+    {
+      "frame": 66,
+      "t_seconds": 3.611,
+      "swivel_degrees": 9.783,
+      "seat_anchor_px": [
+        273.5,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0002,
+      "jaw_px": [
+        307.3,
+        491.3
+      ],
+      "jaw_to_capsule_center_mm": 519.8,
+      "eye_l_px": [
+        348.5,
+        427.2
+      ],
+      "eye_r_px": [
+        296.3,
+        432.1
+      ]
+    },
+    {
+      "frame": 67,
+      "t_seconds": 3.667,
+      "swivel_degrees": 9.394,
+      "seat_anchor_px": [
+        273.7,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0001,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0001,
+      "jaw_px": [
+        304.8,
+        491.8
+      ],
+      "jaw_to_capsule_center_mm": 514.2,
+      "eye_l_px": [
+        346.1,
+        427.6
+      ],
+      "eye_r_px": [
+        292.2,
+        433.2
+      ]
+    },
+    {
+      "frame": 68,
+      "t_seconds": 3.722,
+      "swivel_degrees": 8.968,
+      "seat_anchor_px": [
+        274.0,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0003,
+      "jaw_px": [
+        302.0,
+        492.4
+      ],
+      "jaw_to_capsule_center_mm": 508.3,
+      "eye_l_px": [
+        343.4,
+        428.1
+      ],
+      "eye_r_px": [
+        287.6,
+        434.4
+      ]
+    },
+    {
+      "frame": 69,
+      "t_seconds": 3.778,
+      "swivel_degrees": 8.511,
+      "seat_anchor_px": [
+        274.3,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0002,
+      "jaw_px": [
+        298.9,
+        493.1
+      ],
+      "jaw_to_capsule_center_mm": 502.0,
+      "eye_l_px": [
+        340.4,
+        428.8
+      ],
+      "eye_r_px": [
+        282.7,
+        435.7
+      ]
+    },
+    {
+      "frame": 70,
+      "t_seconds": 3.833,
+      "swivel_degrees": 8.03,
+      "seat_anchor_px": [
+        274.6,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0001,
+      "jaw_px": [
+        295.6,
+        493.9
+      ],
+      "jaw_to_capsule_center_mm": 495.6,
+      "eye_l_px": [
+        336.9,
+        429.6
+      ],
+      "eye_r_px": [
+        277.3,
+        437.3
+      ]
+    },
+    {
+      "frame": 71,
+      "t_seconds": 3.889,
+      "swivel_degrees": 7.53,
+      "seat_anchor_px": [
+        274.9,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0001,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0002,
+      "jaw_px": [
+        292.0,
+        494.8
+      ],
+      "jaw_to_capsule_center_mm": 489.1,
+      "eye_l_px": [
+        333.2,
+        430.5
+      ],
+      "eye_r_px": [
+        271.7,
+        438.9
+      ]
+    },
+    {
+      "frame": 72,
+      "t_seconds": 3.944,
+      "swivel_degrees": 7.018,
+      "seat_anchor_px": [
+        275.2,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0002,
+      "jaw_px": [
+        288.3,
+        495.7
+      ],
+      "jaw_to_capsule_center_mm": 482.7,
+      "eye_l_px": [
+        329.2,
+        431.6
+      ],
+      "eye_r_px": [
+        265.9,
+        440.6
+      ]
+    },
+    {
+      "frame": 73,
+      "t_seconds": 4.0,
+      "swivel_degrees": 6.5,
+      "seat_anchor_px": [
+        275.5,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0001,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0002,
+      "jaw_px": [
+        284.5,
+        496.8
+      ],
+      "jaw_to_capsule_center_mm": 476.4,
+      "eye_l_px": [
+        324.9,
+        432.8
+      ],
+      "eye_r_px": [
+        259.9,
+        442.5
+      ]
+    },
+    {
+      "frame": 74,
+      "t_seconds": 4.056,
+      "swivel_degrees": 5.982,
+      "seat_anchor_px": [
+        275.9,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0001,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0002,
+      "jaw_px": [
+        280.6,
+        497.9
+      ],
+      "jaw_to_capsule_center_mm": 470.4,
+      "eye_l_px": [
+        320.4,
+        434.1
+      ],
+      "eye_r_px": [
+        253.9,
+        444.4
+      ]
+    },
+    {
+      "frame": 75,
+      "t_seconds": 4.111,
+      "swivel_degrees": 5.47,
+      "seat_anchor_px": [
+        276.2,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0003,
+      "jaw_px": [
+        276.6,
+        499.0
+      ],
+      "jaw_to_capsule_center_mm": 464.8,
+      "eye_l_px": [
+        315.8,
+        435.5
+      ],
+      "eye_r_px": [
+        248.0,
+        446.4
+      ]
+    },
+    {
+      "frame": 76,
+      "t_seconds": 4.167,
+      "swivel_degrees": 4.97,
+      "seat_anchor_px": [
+        276.5,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0002,
+      "jaw_px": [
+        272.7,
+        500.2
+      ],
+      "jaw_to_capsule_center_mm": 459.5,
+      "eye_l_px": [
+        311.2,
+        437.0
+      ],
+      "eye_r_px": [
+        242.1,
+        448.3
+      ]
+    },
+    {
+      "frame": 77,
+      "t_seconds": 4.222,
+      "swivel_degrees": 4.489,
+      "seat_anchor_px": [
+        276.8,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0001,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0001,
+      "jaw_px": [
+        268.9,
+        501.4
+      ],
+      "jaw_to_capsule_center_mm": 454.8,
+      "eye_l_px": [
+        306.6,
+        438.6
+      ],
+      "eye_r_px": [
+        236.4,
+        450.2
+      ]
+    },
+    {
+      "frame": 78,
+      "t_seconds": 4.278,
+      "swivel_degrees": 4.032,
+      "seat_anchor_px": [
+        277.1,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0001,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0002,
+      "jaw_px": [
+        265.3,
+        502.5
+      ],
+      "jaw_to_capsule_center_mm": 450.5,
+      "eye_l_px": [
+        302.1,
+        440.1
+      ],
+      "eye_r_px": [
+        231.0,
+        452.1
+      ]
+    },
+    {
+      "frame": 79,
+      "t_seconds": 4.333,
+      "swivel_degrees": 3.606,
+      "seat_anchor_px": [
+        277.3,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0001,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0003,
+      "jaw_px": [
+        261.8,
+        503.6
+      ],
+      "jaw_to_capsule_center_mm": 446.7,
+      "eye_l_px": [
+        297.8,
+        441.6
+      ],
+      "eye_r_px": [
+        226.0,
+        453.9
+      ]
+    },
+    {
+      "frame": 80,
+      "t_seconds": 4.389,
+      "swivel_degrees": 3.217,
+      "seat_anchor_px": [
+        277.6,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0001,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0002,
+      "jaw_px": [
+        258.7,
+        504.7
+      ],
+      "jaw_to_capsule_center_mm": 443.5,
+      "eye_l_px": [
+        293.8,
+        443.1
+      ],
+      "eye_r_px": [
+        221.4,
+        455.5
+      ]
+    },
+    {
+      "frame": 81,
+      "t_seconds": 4.444,
+      "swivel_degrees": 2.871,
+      "seat_anchor_px": [
+        277.8,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0001,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0003,
+      "jaw_px": [
+        255.8,
+        505.6
+      ],
+      "jaw_to_capsule_center_mm": 440.8,
+      "eye_l_px": [
+        290.1,
+        444.4
+      ],
+      "eye_r_px": [
+        217.3,
+        457.0
+      ]
+    },
+    {
+      "frame": 82,
+      "t_seconds": 4.5,
+      "swivel_degrees": 2.574,
+      "seat_anchor_px": [
+        278.0,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0003,
+      "jaw_px": [
+        253.4,
+        506.5
+      ],
+      "jaw_to_capsule_center_mm": 438.6,
+      "eye_l_px": [
+        287.0,
+        445.6
+      ],
+      "eye_r_px": [
+        213.8,
+        458.3
+      ]
+    },
+    {
+      "frame": 83,
+      "t_seconds": 4.556,
+      "swivel_degrees": 2.332,
+      "seat_anchor_px": [
+        278.1,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0001,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0002,
+      "jaw_px": [
+        251.4,
+        507.1
+      ],
+      "jaw_to_capsule_center_mm": 436.9,
+      "eye_l_px": [
+        284.4,
+        446.6
+      ],
+      "eye_r_px": [
+        211.0,
+        459.4
+      ]
+    },
+    {
+      "frame": 84,
+      "t_seconds": 4.611,
+      "swivel_degrees": 2.152,
+      "seat_anchor_px": [
+        278.3,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0001,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0002,
+      "jaw_px": [
+        249.9,
+        507.7
+      ],
+      "jaw_to_capsule_center_mm": 435.7,
+      "eye_l_px": [
+        282.4,
+        447.3
+      ],
+      "eye_r_px": [
+        208.9,
+        460.1
+      ]
+    },
+    {
+      "frame": 85,
+      "t_seconds": 4.667,
+      "swivel_degrees": 2.039,
+      "seat_anchor_px": [
+        278.3,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0002,
+      "jaw_px": [
+        249.0,
+        508.0
+      ],
+      "jaw_to_capsule_center_mm": 435.0,
+      "eye_l_px": [
+        281.2,
+        447.8
+      ],
+      "eye_r_px": [
+        207.5,
+        460.6
+      ]
+    },
+    {
+      "frame": 86,
+      "t_seconds": 4.722,
+      "swivel_degrees": 2.0,
+      "seat_anchor_px": [
+        278.4,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0001,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0003,
+      "jaw_px": [
+        248.6,
+        508.1
+      ],
+      "jaw_to_capsule_center_mm": 434.7,
+      "eye_l_px": [
+        280.7,
+        448.0
+      ],
+      "eye_r_px": [
+        207.1,
+        460.8
+      ]
+    },
+    {
+      "frame": 87,
+      "t_seconds": 4.778,
+      "swivel_degrees": 2.0,
+      "seat_anchor_px": [
+        278.4,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0001,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0003,
+      "jaw_px": [
+        248.6,
+        508.1
+      ],
+      "jaw_to_capsule_center_mm": 434.7,
+      "eye_l_px": [
+        280.7,
+        448.0
+      ],
+      "eye_r_px": [
+        207.1,
+        460.8
+      ]
+    },
+    {
+      "frame": 88,
+      "t_seconds": 4.833,
+      "swivel_degrees": 2.0,
+      "seat_anchor_px": [
+        278.4,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0001,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0003,
+      "jaw_px": [
+        248.6,
+        508.1
+      ],
+      "jaw_to_capsule_center_mm": 434.7,
+      "eye_l_px": [
+        280.7,
+        448.0
+      ],
+      "eye_r_px": [
+        207.1,
+        460.8
+      ]
+    },
+    {
+      "frame": 89,
+      "t_seconds": 4.889,
+      "swivel_degrees": 2.0,
+      "seat_anchor_px": [
+        278.4,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0001,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0003,
+      "jaw_px": [
+        248.6,
+        508.1
+      ],
+      "jaw_to_capsule_center_mm": 434.7,
+      "eye_l_px": [
+        280.7,
+        448.0
+      ],
+      "eye_r_px": [
+        207.1,
+        460.8
+      ]
+    },
+    {
+      "frame": 90,
+      "t_seconds": 4.944,
+      "swivel_degrees": 2.0,
+      "seat_anchor_px": [
+        278.4,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0001,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0003,
+      "jaw_px": [
+        248.6,
+        508.1
+      ],
+      "jaw_to_capsule_center_mm": 434.7,
+      "eye_l_px": [
+        280.7,
+        448.0
+      ],
+      "eye_r_px": [
+        207.1,
+        460.8
+      ]
+    },
+    {
+      "frame": 91,
+      "t_seconds": 5.0,
+      "swivel_degrees": 2.0,
+      "seat_anchor_px": [
+        278.4,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0001,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0003,
+      "jaw_px": [
+        248.6,
+        508.1
+      ],
+      "jaw_to_capsule_center_mm": 434.7,
+      "eye_l_px": [
+        280.7,
+        448.0
+      ],
+      "eye_r_px": [
+        207.1,
+        460.8
+      ]
+    },
+    {
+      "frame": 92,
+      "t_seconds": 5.056,
+      "swivel_degrees": 2.0,
+      "seat_anchor_px": [
+        278.4,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0001,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0003,
+      "jaw_px": [
+        248.6,
+        508.1
+      ],
+      "jaw_to_capsule_center_mm": 434.7,
+      "eye_l_px": [
+        280.7,
+        448.0
+      ],
+      "eye_r_px": [
+        207.1,
+        460.8
+      ]
+    },
+    {
+      "frame": 93,
+      "t_seconds": 5.111,
+      "swivel_degrees": 2.0,
+      "seat_anchor_px": [
+        278.4,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0001,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0003,
+      "jaw_px": [
+        248.6,
+        508.1
+      ],
+      "jaw_to_capsule_center_mm": 434.7,
+      "eye_l_px": [
+        280.7,
+        448.0
+      ],
+      "eye_r_px": [
+        207.1,
+        460.8
+      ]
+    },
+    {
+      "frame": 94,
+      "t_seconds": 5.167,
+      "swivel_degrees": 2.0,
+      "seat_anchor_px": [
+        278.4,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0001,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0003,
+      "jaw_px": [
+        248.6,
+        508.1
+      ],
+      "jaw_to_capsule_center_mm": 434.7,
+      "eye_l_px": [
+        280.7,
+        448.0
+      ],
+      "eye_r_px": [
+        207.1,
+        460.8
+      ]
+    },
+    {
+      "frame": 95,
+      "t_seconds": 5.222,
+      "swivel_degrees": 2.0,
+      "seat_anchor_px": [
+        278.4,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0001,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0003,
+      "jaw_px": [
+        248.6,
+        508.1
+      ],
+      "jaw_to_capsule_center_mm": 434.7,
+      "eye_l_px": [
+        280.7,
+        448.0
+      ],
+      "eye_r_px": [
+        207.1,
+        460.8
+      ]
+    },
+    {
+      "frame": 96,
+      "t_seconds": 5.278,
+      "swivel_degrees": 2.0,
+      "seat_anchor_px": [
+        278.4,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0001,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0003,
+      "jaw_px": [
+        248.6,
+        508.1
+      ],
+      "jaw_to_capsule_center_mm": 434.7,
+      "eye_l_px": [
+        280.7,
+        448.0
+      ],
+      "eye_r_px": [
+        207.1,
+        460.8
+      ]
+    },
+    {
+      "frame": 97,
+      "t_seconds": 5.333,
+      "swivel_degrees": 2.0,
+      "seat_anchor_px": [
+        278.4,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0001,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0003,
+      "jaw_px": [
+        248.6,
+        508.1
+      ],
+      "jaw_to_capsule_center_mm": 434.7,
+      "eye_l_px": [
+        280.7,
+        448.0
+      ],
+      "eye_r_px": [
+        207.1,
+        460.8
+      ]
+    },
+    {
+      "frame": 98,
+      "t_seconds": 5.389,
+      "swivel_degrees": 2.0,
+      "seat_anchor_px": [
+        278.4,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0001,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0003,
+      "jaw_px": [
+        248.6,
+        508.1
+      ],
+      "jaw_to_capsule_center_mm": 434.7,
+      "eye_l_px": [
+        280.7,
+        448.0
+      ],
+      "eye_r_px": [
+        207.1,
+        460.8
+      ]
+    },
+    {
+      "frame": 99,
+      "t_seconds": 5.444,
+      "swivel_degrees": 2.0,
+      "seat_anchor_px": [
+        278.4,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0001,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0003,
+      "jaw_px": [
+        248.6,
+        508.1
+      ],
+      "jaw_to_capsule_center_mm": 434.7,
+      "eye_l_px": [
+        280.7,
+        448.0
+      ],
+      "eye_r_px": [
+        207.1,
+        460.8
+      ]
+    },
+    {
+      "frame": 100,
+      "t_seconds": 5.5,
+      "swivel_degrees": 2.0,
+      "seat_anchor_px": [
+        278.4,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0001,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0003,
+      "jaw_px": [
+        248.6,
+        508.1
+      ],
+      "jaw_to_capsule_center_mm": 434.7,
+      "eye_l_px": [
+        280.7,
+        448.0
+      ],
+      "eye_r_px": [
+        207.1,
+        460.8
+      ]
+    },
+    {
+      "frame": 101,
+      "t_seconds": 5.556,
+      "swivel_degrees": 2.0,
+      "seat_anchor_px": [
+        278.4,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0001,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0003,
+      "jaw_px": [
+        248.6,
+        508.1
+      ],
+      "jaw_to_capsule_center_mm": 434.7,
+      "eye_l_px": [
+        280.7,
+        448.0
+      ],
+      "eye_r_px": [
+        207.1,
+        460.8
+      ]
+    },
+    {
+      "frame": 102,
+      "t_seconds": 5.611,
+      "swivel_degrees": 2.0,
+      "seat_anchor_px": [
+        278.4,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0001,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0003,
+      "jaw_px": [
+        248.6,
+        508.1
+      ],
+      "jaw_to_capsule_center_mm": 434.7,
+      "eye_l_px": [
+        280.7,
+        448.0
+      ],
+      "eye_r_px": [
+        207.1,
+        460.8
+      ]
+    },
+    {
+      "frame": 103,
+      "t_seconds": 5.667,
+      "swivel_degrees": 2.0,
+      "seat_anchor_px": [
+        278.4,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0001,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0003,
+      "jaw_px": [
+        248.6,
+        508.1
+      ],
+      "jaw_to_capsule_center_mm": 434.7,
+      "eye_l_px": [
+        280.7,
+        448.0
+      ],
+      "eye_r_px": [
+        207.1,
+        460.8
+      ]
+    },
+    {
+      "frame": 104,
+      "t_seconds": 5.722,
+      "swivel_degrees": 2.0,
+      "seat_anchor_px": [
+        278.4,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0001,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0003,
+      "jaw_px": [
+        248.6,
+        508.1
+      ],
+      "jaw_to_capsule_center_mm": 434.7,
+      "eye_l_px": [
+        280.7,
+        448.0
+      ],
+      "eye_r_px": [
+        207.1,
+        460.8
+      ]
+    },
+    {
+      "frame": 105,
+      "t_seconds": 5.778,
+      "swivel_degrees": 1.968,
+      "seat_anchor_px": [
+        278.4,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0001,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0003,
+      "jaw_px": [
+        248.7,
+        508.0
+      ],
+      "jaw_to_capsule_center_mm": 434.9,
+      "eye_l_px": [
+        280.8,
+        447.9
+      ],
+      "eye_r_px": [
+        207.2,
+        460.7
+      ]
+    },
+    {
+      "frame": 106,
+      "t_seconds": 5.833,
+      "swivel_degrees": 1.873,
+      "seat_anchor_px": [
+        278.4,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0001,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0002,
+      "jaw_px": [
+        248.9,
+        507.9
+      ],
+      "jaw_to_capsule_center_mm": 435.4,
+      "eye_l_px": [
+        281.0,
+        447.7
+      ],
+      "eye_r_px": [
+        207.3,
+        460.5
+      ]
+    },
+    {
+      "frame": 107,
+      "t_seconds": 5.889,
+      "swivel_degrees": 1.721,
+      "seat_anchor_px": [
+        278.5,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0001,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0002,
+      "jaw_px": [
+        249.1,
+        507.7
+      ],
+      "jaw_to_capsule_center_mm": 436.2,
+      "eye_l_px": [
+        281.3,
+        447.4
+      ],
+      "eye_r_px": [
+        207.6,
+        460.1
+      ]
+    },
+    {
+      "frame": 108,
+      "t_seconds": 5.944,
+      "swivel_degrees": 1.514,
+      "seat_anchor_px": [
+        278.7,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0001,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0001,
+      "jaw_px": [
+        249.5,
+        507.3
+      ],
+      "jaw_to_capsule_center_mm": 437.3,
+      "eye_l_px": [
+        281.7,
+        447.0
+      ],
+      "eye_r_px": [
+        208.0,
+        459.6
+      ]
+    },
+    {
+      "frame": 109,
+      "t_seconds": 6.0,
+      "swivel_degrees": 1.257,
+      "seat_anchor_px": [
+        278.8,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0001,
+      "jaw_px": [
+        249.9,
+        507.0
+      ],
+      "jaw_to_capsule_center_mm": 438.6,
+      "eye_l_px": [
+        282.3,
+        446.5
+      ],
+      "eye_r_px": [
+        208.6,
+        458.9
+      ]
+    },
+    {
+      "frame": 110,
+      "t_seconds": 6.056,
+      "swivel_degrees": 0.954,
+      "seat_anchor_px": [
+        279.0,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0001,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0002,
+      "jaw_px": [
+        250.4,
+        506.5
+      ],
+      "jaw_to_capsule_center_mm": 440.2,
+      "eye_l_px": [
+        282.9,
+        445.9
+      ],
+      "eye_r_px": [
+        209.2,
+        458.2
+      ]
+    },
+    {
+      "frame": 111,
+      "t_seconds": 6.111,
+      "swivel_degrees": 0.609,
+      "seat_anchor_px": [
+        279.2,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0001,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0003,
+      "jaw_px": [
+        251.1,
+        506.0
+      ],
+      "jaw_to_capsule_center_mm": 442.0,
+      "eye_l_px": [
+        283.6,
+        445.3
+      ],
+      "eye_r_px": [
+        209.9,
+        457.3
+      ]
+    },
+    {
+      "frame": 112,
+      "t_seconds": 6.167,
+      "swivel_degrees": 0.226,
+      "seat_anchor_px": [
+        279.5,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0001,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0001,
+      "jaw_px": [
+        251.8,
+        505.4
+      ],
+      "jaw_to_capsule_center_mm": 444.0,
+      "eye_l_px": [
+        284.5,
+        444.6
+      ],
+      "eye_r_px": [
+        210.7,
+        456.4
+      ]
+    },
+    {
+      "frame": 113,
+      "t_seconds": 6.222,
+      "swivel_degrees": -0.191,
+      "seat_anchor_px": [
+        279.7,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0001,
+      "jaw_px": [
+        252.5,
+        504.8
+      ],
+      "jaw_to_capsule_center_mm": 446.1,
+      "eye_l_px": [
+        285.5,
+        443.8
+      ],
+      "eye_r_px": [
+        211.7,
+        455.4
+      ]
+    },
+    {
+      "frame": 114,
+      "t_seconds": 6.278,
+      "swivel_degrees": -0.638,
+      "seat_anchor_px": [
+        280.0,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0001,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0001,
+      "jaw_px": [
+        253.4,
+        504.2
+      ],
+      "jaw_to_capsule_center_mm": 448.4,
+      "eye_l_px": [
+        286.5,
+        443.0
+      ],
+      "eye_r_px": [
+        212.7,
+        454.3
+      ]
+    },
+    {
+      "frame": 115,
+      "t_seconds": 6.333,
+      "swivel_degrees": -1.111,
+      "seat_anchor_px": [
+        280.3,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0001,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0001,
+      "jaw_px": [
+        254.3,
+        503.5
+      ],
+      "jaw_to_capsule_center_mm": 450.9,
+      "eye_l_px": [
+        287.7,
+        442.2
+      ],
+      "eye_r_px": [
+        213.8,
+        453.2
+      ]
+    },
+    {
+      "frame": 116,
+      "t_seconds": 6.389,
+      "swivel_degrees": -1.606,
+      "seat_anchor_px": [
+        280.6,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0003,
+      "jaw_px": [
+        255.3,
+        502.9
+      ],
+      "jaw_to_capsule_center_mm": 453.4,
+      "eye_l_px": [
+        288.9,
+        441.4
+      ],
+      "eye_r_px": [
+        215.0,
+        452.1
+      ]
+    },
+    {
+      "frame": 117,
+      "t_seconds": 6.444,
+      "swivel_degrees": -2.12,
+      "seat_anchor_px": [
+        280.9,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0001,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0003,
+      "jaw_px": [
+        256.4,
+        502.2
+      ],
+      "jaw_to_capsule_center_mm": 456.0,
+      "eye_l_px": [
+        290.2,
+        440.6
+      ],
+      "eye_r_px": [
+        216.3,
+        450.9
+      ]
+    },
+    {
+      "frame": 118,
+      "t_seconds": 6.5,
+      "swivel_degrees": -2.647,
+      "seat_anchor_px": [
+        281.3,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0001,
+      "jaw_px": [
+        257.5,
+        501.5
+      ],
+      "jaw_to_capsule_center_mm": 458.6,
+      "eye_l_px": [
+        291.6,
+        439.8
+      ],
+      "eye_r_px": [
+        217.7,
+        449.7
+      ]
+    },
+    {
+      "frame": 119,
+      "t_seconds": 6.556,
+      "swivel_degrees": -3.184,
+      "seat_anchor_px": [
+        281.6,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0002,
+      "jaw_px": [
+        258.7,
+        500.8
+      ],
+      "jaw_to_capsule_center_mm": 461.3,
+      "eye_l_px": [
+        293.0,
+        439.0
+      ],
+      "eye_r_px": [
+        219.1,
+        448.5
+      ]
+    },
+    {
+      "frame": 120,
+      "t_seconds": 6.611,
+      "swivel_degrees": -3.727,
+      "seat_anchor_px": [
+        282.0,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0001,
+      "jaw_px": [
+        260.0,
+        500.2
+      ],
+      "jaw_to_capsule_center_mm": 464.0,
+      "eye_l_px": [
+        294.6,
+        438.2
+      ],
+      "eye_r_px": [
+        220.6,
+        447.4
+      ]
+    },
+    {
+      "frame": 121,
+      "t_seconds": 6.667,
+      "swivel_degrees": -4.273,
+      "seat_anchor_px": [
+        282.3,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0001,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0002,
+      "jaw_px": [
+        261.2,
+        499.5
+      ],
+      "jaw_to_capsule_center_mm": 466.6,
+      "eye_l_px": [
+        296.1,
+        437.5
+      ],
+      "eye_r_px": [
+        222.1,
+        446.2
+      ]
+    },
+    {
+      "frame": 122,
+      "t_seconds": 6.722,
+      "swivel_degrees": -4.816,
+      "seat_anchor_px": [
+        282.6,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0002,
+      "jaw_px": [
+        262.5,
+        498.9
+      ],
+      "jaw_to_capsule_center_mm": 469.3,
+      "eye_l_px": [
+        297.7,
+        436.8
+      ],
+      "eye_r_px": [
+        223.7,
+        445.1
+      ]
+    },
+    {
+      "frame": 123,
+      "t_seconds": 6.778,
+      "swivel_degrees": -5.353,
+      "seat_anchor_px": [
+        283.0,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0001,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0002,
+      "jaw_px": [
+        263.8,
+        498.3
+      ],
+      "jaw_to_capsule_center_mm": 471.8,
+      "eye_l_px": [
+        299.3,
+        436.1
+      ],
+      "eye_r_px": [
+        225.2,
+        444.0
+      ]
+    },
+    {
+      "frame": 124,
+      "t_seconds": 6.833,
+      "swivel_degrees": -5.88,
+      "seat_anchor_px": [
+        283.3,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0001,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0002,
+      "jaw_px": [
+        265.1,
+        497.7
+      ],
+      "jaw_to_capsule_center_mm": 474.3,
+      "eye_l_px": [
+        300.9,
+        435.5
+      ],
+      "eye_r_px": [
+        226.8,
+        442.9
+      ]
+    },
+    {
+      "frame": 125,
+      "t_seconds": 6.889,
+      "swivel_degrees": -6.394,
+      "seat_anchor_px": [
+        283.6,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0001,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0003,
+      "jaw_px": [
+        266.4,
+        497.2
+      ],
+      "jaw_to_capsule_center_mm": 476.8,
+      "eye_l_px": [
+        302.6,
+        434.9
+      ],
+      "eye_r_px": [
+        228.4,
+        442.0
+      ]
+    },
+    {
+      "frame": 126,
+      "t_seconds": 6.944,
+      "swivel_degrees": -6.889,
+      "seat_anchor_px": [
+        283.9,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0001,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0002,
+      "jaw_px": [
+        267.7,
+        496.7
+      ],
+      "jaw_to_capsule_center_mm": 479.1,
+      "eye_l_px": [
+        304.1,
+        434.4
+      ],
+      "eye_r_px": [
+        230.0,
+        441.0
+      ]
+    },
+    {
+      "frame": 127,
+      "t_seconds": 7.0,
+      "swivel_degrees": -7.362,
+      "seat_anchor_px": [
+        284.2,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0001,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0001,
+      "jaw_px": [
+        268.9,
+        496.2
+      ],
+      "jaw_to_capsule_center_mm": 481.3,
+      "eye_l_px": [
+        305.7,
+        434.0
+      ],
+      "eye_r_px": [
+        231.5,
+        440.1
+      ]
+    },
+    {
+      "frame": 128,
+      "t_seconds": 7.056,
+      "swivel_degrees": -7.809,
+      "seat_anchor_px": [
+        284.5,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0001,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0002,
+      "jaw_px": [
+        270.1,
+        495.8
+      ],
+      "jaw_to_capsule_center_mm": 483.3,
+      "eye_l_px": [
+        307.2,
+        433.5
+      ],
+      "eye_r_px": [
+        233.0,
+        439.3
+      ]
+    },
+    {
+      "frame": 129,
+      "t_seconds": 7.111,
+      "swivel_degrees": -8.226,
+      "seat_anchor_px": [
+        284.8,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0001,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0002,
+      "jaw_px": [
+        271.2,
+        495.4
+      ],
+      "jaw_to_capsule_center_mm": 485.2,
+      "eye_l_px": [
+        308.6,
+        433.2
+      ],
+      "eye_r_px": [
+        234.4,
+        438.6
+      ]
+    },
+    {
+      "frame": 130,
+      "t_seconds": 7.167,
+      "swivel_degrees": -8.609,
+      "seat_anchor_px": [
+        285.0,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0003,
+      "jaw_px": [
+        272.3,
+        495.1
+      ],
+      "jaw_to_capsule_center_mm": 486.9,
+      "eye_l_px": [
+        309.9,
+        432.8
+      ],
+      "eye_r_px": [
+        235.7,
+        437.9
+      ]
+    },
+    {
+      "frame": 131,
+      "t_seconds": 7.222,
+      "swivel_degrees": -8.954,
+      "seat_anchor_px": [
+        285.2,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0001,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0002,
+      "jaw_px": [
+        273.3,
+        494.8
+      ],
+      "jaw_to_capsule_center_mm": 488.4,
+      "eye_l_px": [
+        311.1,
+        432.6
+      ],
+      "eye_r_px": [
+        236.9,
+        437.3
+      ]
+    },
+    {
+      "frame": 132,
+      "t_seconds": 7.278,
+      "swivel_degrees": -9.257,
+      "seat_anchor_px": [
+        285.4,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0003,
+      "jaw_px": [
+        274.1,
+        494.6
+      ],
+      "jaw_to_capsule_center_mm": 489.8,
+      "eye_l_px": [
+        312.1,
+        432.3
+      ],
+      "eye_r_px": [
+        237.9,
+        436.8
+      ]
+    },
+    {
+      "frame": 133,
+      "t_seconds": 7.333,
+      "swivel_degrees": -9.514,
+      "seat_anchor_px": [
+        285.6,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0003,
+      "jaw_px": [
+        274.8,
+        494.3
+      ],
+      "jaw_to_capsule_center_mm": 490.9,
+      "eye_l_px": [
+        313.0,
+        432.1
+      ],
+      "eye_r_px": [
+        238.8,
+        436.4
+      ]
+    },
+    {
+      "frame": 134,
+      "t_seconds": 7.389,
+      "swivel_degrees": -9.721,
+      "seat_anchor_px": [
+        285.7,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0002,
+      "jaw_px": [
+        275.4,
+        494.2
+      ],
+      "jaw_to_capsule_center_mm": 491.8,
+      "eye_l_px": [
+        313.8,
+        432.0
+      ],
+      "eye_r_px": [
+        239.5,
+        436.0
+      ]
+    },
+    {
+      "frame": 135,
+      "t_seconds": 7.444,
+      "swivel_degrees": -9.873,
+      "seat_anchor_px": [
+        285.8,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0002,
+      "jaw_px": [
+        275.9,
+        494.1
+      ],
+      "jaw_to_capsule_center_mm": 492.5,
+      "eye_l_px": [
+        314.3,
+        431.9
+      ],
+      "eye_r_px": [
+        240.1,
+        435.8
+      ]
+    },
+    {
+      "frame": 136,
+      "t_seconds": 7.5,
+      "swivel_degrees": -9.968,
+      "seat_anchor_px": [
+        285.8,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0001,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0001,
+      "jaw_px": [
+        276.1,
+        494.0
+      ],
+      "jaw_to_capsule_center_mm": 492.9,
+      "eye_l_px": [
+        314.7,
+        431.8
+      ],
+      "eye_r_px": [
+        240.4,
+        435.6
+      ]
+    },
+    {
+      "frame": 137,
+      "t_seconds": 7.556,
+      "swivel_degrees": -10.0,
+      "seat_anchor_px": [
+        285.9,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0005,
+      "jaw_px": [
+        276.2,
+        494.0
+      ],
+      "jaw_to_capsule_center_mm": 493.0,
+      "eye_l_px": [
+        314.8,
+        431.8
+      ],
+      "eye_r_px": [
+        240.5,
+        435.6
+      ]
+    },
+    {
+      "frame": 138,
+      "t_seconds": 7.611,
+      "swivel_degrees": -10.0,
+      "seat_anchor_px": [
+        285.9,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0005,
+      "jaw_px": [
+        276.2,
+        494.0
+      ],
+      "jaw_to_capsule_center_mm": 493.0,
+      "eye_l_px": [
+        314.8,
+        431.8
+      ],
+      "eye_r_px": [
+        240.5,
+        435.6
+      ]
+    },
+    {
+      "frame": 139,
+      "t_seconds": 7.667,
+      "swivel_degrees": -10.0,
+      "seat_anchor_px": [
+        285.9,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0005,
+      "jaw_px": [
+        276.2,
+        494.0
+      ],
+      "jaw_to_capsule_center_mm": 493.0,
+      "eye_l_px": [
+        314.8,
+        431.8
+      ],
+      "eye_r_px": [
+        240.5,
+        435.6
+      ]
+    },
+    {
+      "frame": 140,
+      "t_seconds": 7.722,
+      "swivel_degrees": -10.0,
+      "seat_anchor_px": [
+        285.9,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0005,
+      "jaw_px": [
+        276.2,
+        494.0
+      ],
+      "jaw_to_capsule_center_mm": 493.0,
+      "eye_l_px": [
+        314.8,
+        431.8
+      ],
+      "eye_r_px": [
+        240.5,
+        435.6
+      ]
+    },
+    {
+      "frame": 141,
+      "t_seconds": 7.778,
+      "swivel_degrees": -10.0,
+      "seat_anchor_px": [
+        285.9,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0005,
+      "jaw_px": [
+        276.2,
+        494.0
+      ],
+      "jaw_to_capsule_center_mm": 493.0,
+      "eye_l_px": [
+        314.8,
+        431.8
+      ],
+      "eye_r_px": [
+        240.5,
+        435.6
+      ]
+    },
+    {
+      "frame": 142,
+      "t_seconds": 7.833,
+      "swivel_degrees": -10.0,
+      "seat_anchor_px": [
+        285.9,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0005,
+      "jaw_px": [
+        276.2,
+        494.0
+      ],
+      "jaw_to_capsule_center_mm": 493.0,
+      "eye_l_px": [
+        314.8,
+        431.8
+      ],
+      "eye_r_px": [
+        240.5,
+        435.6
+      ]
+    },
+    {
+      "frame": 143,
+      "t_seconds": 7.889,
+      "swivel_degrees": -10.0,
+      "seat_anchor_px": [
+        285.9,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0005,
+      "jaw_px": [
+        276.2,
+        494.0
+      ],
+      "jaw_to_capsule_center_mm": 493.0,
+      "eye_l_px": [
+        314.8,
+        431.8
+      ],
+      "eye_r_px": [
+        240.5,
+        435.6
+      ]
+    },
+    {
+      "frame": 144,
+      "t_seconds": 7.944,
+      "swivel_degrees": -10.0,
+      "seat_anchor_px": [
+        285.9,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0005,
+      "jaw_px": [
+        276.2,
+        494.0
+      ],
+      "jaw_to_capsule_center_mm": 493.0,
+      "eye_l_px": [
+        314.8,
+        431.8
+      ],
+      "eye_r_px": [
+        240.5,
+        435.6
+      ]
+    },
+    {
+      "frame": 145,
+      "t_seconds": 8.0,
+      "swivel_degrees": -10.0,
+      "seat_anchor_px": [
+        285.9,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0005,
+      "jaw_px": [
+        276.2,
+        494.0
+      ],
+      "jaw_to_capsule_center_mm": 493.0,
+      "eye_l_px": [
+        314.8,
+        431.8
+      ],
+      "eye_r_px": [
+        240.5,
+        435.6
+      ]
+    },
+    {
+      "frame": 146,
+      "t_seconds": 8.056,
+      "swivel_degrees": -10.0,
+      "seat_anchor_px": [
+        285.9,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0005,
+      "jaw_px": [
+        276.2,
+        494.0
+      ],
+      "jaw_to_capsule_center_mm": 493.0,
+      "eye_l_px": [
+        314.8,
+        431.8
+      ],
+      "eye_r_px": [
+        240.5,
+        435.6
+      ]
+    },
+    {
+      "frame": 147,
+      "t_seconds": 8.111,
+      "swivel_degrees": -10.0,
+      "seat_anchor_px": [
+        285.9,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0005,
+      "jaw_px": [
+        276.2,
+        494.0
+      ],
+      "jaw_to_capsule_center_mm": 493.0,
+      "eye_l_px": [
+        314.8,
+        431.8
+      ],
+      "eye_r_px": [
+        240.5,
+        435.6
+      ]
+    },
+    {
+      "frame": 148,
+      "t_seconds": 8.167,
+      "swivel_degrees": -10.0,
+      "seat_anchor_px": [
+        285.9,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0005,
+      "jaw_px": [
+        276.2,
+        494.0
+      ],
+      "jaw_to_capsule_center_mm": 493.0,
+      "eye_l_px": [
+        314.8,
+        431.8
+      ],
+      "eye_r_px": [
+        240.5,
+        435.6
+      ]
+    },
+    {
+      "frame": 149,
+      "t_seconds": 8.222,
+      "swivel_degrees": -10.0,
+      "seat_anchor_px": [
+        285.9,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0005,
+      "jaw_px": [
+        276.2,
+        494.0
+      ],
+      "jaw_to_capsule_center_mm": 493.0,
+      "eye_l_px": [
+        314.8,
+        431.8
+      ],
+      "eye_r_px": [
+        240.5,
+        435.6
+      ]
+    },
+    {
+      "frame": 150,
+      "t_seconds": 8.278,
+      "swivel_degrees": -9.978,
+      "seat_anchor_px": [
+        285.9,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0001,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0002,
+      "jaw_px": [
+        276.3,
+        494.0
+      ],
+      "jaw_to_capsule_center_mm": 493.1,
+      "eye_l_px": [
+        314.9,
+        431.8
+      ],
+      "eye_r_px": [
+        240.6,
+        435.6
+      ]
+    },
+    {
+      "frame": 151,
+      "t_seconds": 8.333,
+      "swivel_degrees": -9.916,
+      "seat_anchor_px": [
+        285.8,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0003,
+      "jaw_px": [
+        276.5,
+        493.9
+      ],
+      "jaw_to_capsule_center_mm": 493.2,
+      "eye_l_px": [
+        315.1,
+        431.8
+      ],
+      "eye_r_px": [
+        240.9,
+        435.5
+      ]
+    },
+    {
+      "frame": 152,
+      "t_seconds": 8.389,
+      "swivel_degrees": -9.813,
+      "seat_anchor_px": [
+        285.7,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0002,
+      "jaw_px": [
+        276.8,
+        493.9
+      ],
+      "jaw_to_capsule_center_mm": 493.5,
+      "eye_l_px": [
+        315.5,
+        431.7
+      ],
+      "eye_r_px": [
+        241.3,
+        435.4
+      ]
+    },
+    {
+      "frame": 153,
+      "t_seconds": 8.444,
+      "swivel_degrees": -9.675,
+      "seat_anchor_px": [
+        285.7,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0001,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0003,
+      "jaw_px": [
+        277.2,
+        493.8
+      ],
+      "jaw_to_capsule_center_mm": 493.9,
+      "eye_l_px": [
+        316.0,
+        431.7
+      ],
+      "eye_r_px": [
+        241.9,
+        435.3
+      ]
+    },
+    {
+      "frame": 154,
+      "t_seconds": 8.5,
+      "swivel_degrees": -9.502,
+      "seat_anchor_px": [
+        285.6,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0001,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0003,
+      "jaw_px": [
+        277.6,
+        493.8
+      ],
+      "jaw_to_capsule_center_mm": 494.3,
+      "eye_l_px": [
+        316.7,
+        431.6
+      ],
+      "eye_r_px": [
+        242.6,
+        435.2
+      ]
+    },
+    {
+      "frame": 155,
+      "t_seconds": 8.556,
+      "swivel_degrees": -9.296,
+      "seat_anchor_px": [
+        285.4,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0001,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0002,
+      "jaw_px": [
+        278.2,
+        493.7
+      ],
+      "jaw_to_capsule_center_mm": 494.8,
+      "eye_l_px": [
+        317.4,
+        431.5
+      ],
+      "eye_r_px": [
+        243.5,
+        435.1
+      ]
+    },
+    {
+      "frame": 156,
+      "t_seconds": 8.611,
+      "swivel_degrees": -9.062,
+      "seat_anchor_px": [
+        285.3,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0003,
+      "jaw_px": [
+        278.9,
+        493.6
+      ],
+      "jaw_to_capsule_center_mm": 495.5,
+      "eye_l_px": [
+        318.3,
+        431.4
+      ],
+      "eye_r_px": [
+        244.4,
+        434.9
+      ]
+    },
+    {
+      "frame": 157,
+      "t_seconds": 8.667,
+      "swivel_degrees": -8.8,
+      "seat_anchor_px": [
+        285.1,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0002,
+      "jaw_px": [
+        279.6,
+        493.5
+      ],
+      "jaw_to_capsule_center_mm": 496.2,
+      "eye_l_px": [
+        319.3,
+        431.3
+      ],
+      "eye_r_px": [
+        245.5,
+        434.7
+      ]
+    },
+    {
+      "frame": 158,
+      "t_seconds": 8.722,
+      "swivel_degrees": -8.513,
+      "seat_anchor_px": [
+        284.9,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0002,
+      "jaw_px": [
+        280.4,
+        493.4
+      ],
+      "jaw_to_capsule_center_mm": 497.0,
+      "eye_l_px": [
+        320.3,
+        431.2
+      ],
+      "eye_r_px": [
+        246.7,
+        434.5
+      ]
+    },
+    {
+      "frame": 159,
+      "t_seconds": 8.778,
+      "swivel_degrees": -8.203,
+      "seat_anchor_px": [
+        284.7,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0002,
+      "jaw_px": [
+        281.3,
+        493.3
+      ],
+      "jaw_to_capsule_center_mm": 497.9,
+      "eye_l_px": [
+        321.5,
+        431.1
+      ],
+      "eye_r_px": [
+        248.0,
+        434.3
+      ]
+    },
+    {
+      "frame": 160,
+      "t_seconds": 8.833,
+      "swivel_degrees": -7.874,
+      "seat_anchor_px": [
+        284.5,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0001,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0001,
+      "jaw_px": [
+        282.2,
+        493.2
+      ],
+      "jaw_to_capsule_center_mm": 498.8,
+      "eye_l_px": [
+        322.6,
+        431.0
+      ],
+      "eye_r_px": [
+        249.4,
+        434.0
+      ]
+    },
+    {
+      "frame": 161,
+      "t_seconds": 8.889,
+      "swivel_degrees": -7.527,
+      "seat_anchor_px": [
+        284.3,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0002,
+      "jaw_px": [
+        283.2,
+        493.0
+      ],
+      "jaw_to_capsule_center_mm": 499.9,
+      "eye_l_px": [
+        323.9,
+        430.8
+      ],
+      "eye_r_px": [
+        250.8,
+        433.8
+      ]
+    },
+    {
+      "frame": 162,
+      "t_seconds": 8.944,
+      "swivel_degrees": -7.164,
+      "seat_anchor_px": [
+        284.1,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0001,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0002,
+      "jaw_px": [
+        284.2,
+        492.9
+      ],
+      "jaw_to_capsule_center_mm": 501.0,
+      "eye_l_px": [
+        325.2,
+        430.7
+      ],
+      "eye_r_px": [
+        252.3,
+        433.5
+      ]
+    },
+    {
+      "frame": 163,
+      "t_seconds": 9.0,
+      "swivel_degrees": -6.788,
+      "seat_anchor_px": [
+        283.9,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0002,
+      "jaw_px": [
+        285.2,
+        492.8
+      ],
+      "jaw_to_capsule_center_mm": 502.1,
+      "eye_l_px": [
+        326.5,
+        430.6
+      ],
+      "eye_r_px": [
+        253.9,
+        433.3
+      ]
+    },
+    {
+      "frame": 164,
+      "t_seconds": 9.056,
+      "swivel_degrees": -6.402,
+      "seat_anchor_px": [
+        283.6,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0001,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0003,
+      "jaw_px": [
+        286.2,
+        492.6
+      ],
+      "jaw_to_capsule_center_mm": 503.3,
+      "eye_l_px": [
+        327.8,
+        430.5
+      ],
+      "eye_r_px": [
+        255.4,
+        433.0
+      ]
+    },
+    {
+      "frame": 165,
+      "t_seconds": 9.111,
+      "swivel_degrees": -6.007,
+      "seat_anchor_px": [
+        283.4,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0003,
+      "jaw_px": [
+        287.3,
+        492.5
+      ],
+      "jaw_to_capsule_center_mm": 504.6,
+      "eye_l_px": [
+        329.1,
+        430.3
+      ],
+      "eye_r_px": [
+        257.0,
+        432.7
+      ]
+    },
+    {
+      "frame": 166,
+      "t_seconds": 9.167,
+      "swivel_degrees": -5.607,
+      "seat_anchor_px": [
+        283.1,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0001,
+      "jaw_px": [
+        288.4,
+        492.4
+      ],
+      "jaw_to_capsule_center_mm": 505.9,
+      "eye_l_px": [
+        330.5,
+        430.2
+      ],
+      "eye_r_px": [
+        258.7,
+        432.5
+      ]
+    },
+    {
+      "frame": 167,
+      "t_seconds": 9.222,
+      "swivel_degrees": -5.203,
+      "seat_anchor_px": [
+        282.9,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0001,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0002,
+      "jaw_px": [
+        289.4,
+        492.2
+      ],
+      "jaw_to_capsule_center_mm": 507.3,
+      "eye_l_px": [
+        331.8,
+        430.1
+      ],
+      "eye_r_px": [
+        260.3,
+        432.2
+      ]
+    },
+    {
+      "frame": 168,
+      "t_seconds": 9.278,
+      "swivel_degrees": -4.797,
+      "seat_anchor_px": [
+        282.6,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0001,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0002,
+      "jaw_px": [
+        290.5,
+        492.1
+      ],
+      "jaw_to_capsule_center_mm": 508.7,
+      "eye_l_px": [
+        333.1,
+        430.0
+      ],
+      "eye_r_px": [
+        262.0,
+        431.9
+      ]
+    },
+    {
+      "frame": 169,
+      "t_seconds": 9.333,
+      "swivel_degrees": -4.393,
+      "seat_anchor_px": [
+        282.4,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0001,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0002,
+      "jaw_px": [
+        291.6,
+        492.0
+      ],
+      "jaw_to_capsule_center_mm": 510.1,
+      "eye_l_px": [
+        334.4,
+        429.9
+      ],
+      "eye_r_px": [
+        263.6,
+        431.7
+      ]
+    },
+    {
+      "frame": 170,
+      "t_seconds": 9.389,
+      "swivel_degrees": -3.993,
+      "seat_anchor_px": [
+        282.1,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0001,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0002,
+      "jaw_px": [
+        292.6,
+        491.9
+      ],
+      "jaw_to_capsule_center_mm": 511.5,
+      "eye_l_px": [
+        335.7,
+        429.8
+      ],
+      "eye_r_px": [
+        265.2,
+        431.4
+      ]
+    },
+    {
+      "frame": 171,
+      "t_seconds": 9.444,
+      "swivel_degrees": -3.598,
+      "seat_anchor_px": [
+        281.9,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0002,
+      "jaw_px": [
+        293.6,
+        491.8
+      ],
+      "jaw_to_capsule_center_mm": 512.9,
+      "eye_l_px": [
+        336.9,
+        429.7
+      ],
+      "eye_r_px": [
+        266.8,
+        431.1
+      ]
+    },
+    {
+      "frame": 172,
+      "t_seconds": 9.5,
+      "swivel_degrees": -3.212,
+      "seat_anchor_px": [
+        281.6,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0004,
+      "jaw_px": [
+        294.6,
+        491.6
+      ],
+      "jaw_to_capsule_center_mm": 514.3,
+      "eye_l_px": [
+        338.1,
+        429.6
+      ],
+      "eye_r_px": [
+        268.3,
+        430.9
+      ]
+    },
+    {
+      "frame": 173,
+      "t_seconds": 9.556,
+      "swivel_degrees": -2.836,
+      "seat_anchor_px": [
+        281.4,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0001,
+      "jaw_px": [
+        295.5,
+        491.5
+      ],
+      "jaw_to_capsule_center_mm": 515.7,
+      "eye_l_px": [
+        339.3,
+        429.5
+      ],
+      "eye_r_px": [
+        269.8,
+        430.7
+      ]
+    },
+    {
+      "frame": 174,
+      "t_seconds": 9.611,
+      "swivel_degrees": -2.473,
+      "seat_anchor_px": [
+        281.2,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0001,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0003,
+      "jaw_px": [
+        296.4,
+        491.4
+      ],
+      "jaw_to_capsule_center_mm": 517.1,
+      "eye_l_px": [
+        340.3,
+        429.4
+      ],
+      "eye_r_px": [
+        271.2,
+        430.4
+      ]
+    },
+    {
+      "frame": 175,
+      "t_seconds": 9.667,
+      "swivel_degrees": -2.126,
+      "seat_anchor_px": [
+        280.9,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0002,
+      "jaw_px": [
+        297.3,
+        491.3
+      ],
+      "jaw_to_capsule_center_mm": 518.4,
+      "eye_l_px": [
+        341.4,
+        429.3
+      ],
+      "eye_r_px": [
+        272.6,
+        430.2
+      ]
+    },
+    {
+      "frame": 176,
+      "t_seconds": 9.722,
+      "swivel_degrees": -1.797,
+      "seat_anchor_px": [
+        280.7,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0001,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0002,
+      "jaw_px": [
+        298.1,
+        491.3
+      ],
+      "jaw_to_capsule_center_mm": 519.7,
+      "eye_l_px": [
+        342.3,
+        429.3
+      ],
+      "eye_r_px": [
+        273.9,
+        430.0
+      ]
+    },
+    {
+      "frame": 177,
+      "t_seconds": 9.778,
+      "swivel_degrees": -1.487,
+      "seat_anchor_px": [
+        280.5,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0001,
+      "jaw_px": [
+        298.8,
+        491.2
+      ],
+      "jaw_to_capsule_center_mm": 520.9,
+      "eye_l_px": [
+        343.2,
+        429.2
+      ],
+      "eye_r_px": [
+        275.1,
+        429.9
+      ]
+    },
+    {
+      "frame": 178,
+      "t_seconds": 9.833,
+      "swivel_degrees": -1.2,
+      "seat_anchor_px": [
+        280.4,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0001,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0002,
+      "jaw_px": [
+        299.5,
+        491.1
+      ],
+      "jaw_to_capsule_center_mm": 522.0,
+      "eye_l_px": [
+        344.0,
+        429.2
+      ],
+      "eye_r_px": [
+        276.2,
+        429.7
+      ]
+    },
+    {
+      "frame": 179,
+      "t_seconds": 9.889,
+      "swivel_degrees": -0.938,
+      "seat_anchor_px": [
+        280.2,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0001,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0002,
+      "jaw_px": [
+        300.1,
+        491.0
+      ],
+      "jaw_to_capsule_center_mm": 523.1,
+      "eye_l_px": [
+        344.7,
+        429.1
+      ],
+      "eye_r_px": [
+        277.2,
+        429.5
+      ]
+    },
+    {
+      "frame": 180,
+      "t_seconds": 9.944,
+      "swivel_degrees": -0.704,
+      "seat_anchor_px": [
+        280.1,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0002,
+      "jaw_px": [
+        300.7,
+        491.0
+      ],
+      "jaw_to_capsule_center_mm": 524.0,
+      "eye_l_px": [
+        345.3,
+        429.1
+      ],
+      "eye_r_px": [
+        278.1,
+        429.4
+      ]
+    },
+    {
+      "frame": 181,
+      "t_seconds": 10.0,
+      "swivel_degrees": -0.498,
+      "seat_anchor_px": [
+        279.9,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0001,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0003,
+      "jaw_px": [
+        301.2,
+        490.9
+      ],
+      "jaw_to_capsule_center_mm": 524.8,
+      "eye_l_px": [
+        345.9,
+        429.1
+      ],
+      "eye_r_px": [
+        278.9,
+        429.3
+      ]
+    },
+    {
+      "frame": 182,
+      "t_seconds": 10.056,
+      "swivel_degrees": -0.325,
+      "seat_anchor_px": [
+        279.8,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0001,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0001,
+      "jaw_px": [
+        301.6,
+        490.9
+      ],
+      "jaw_to_capsule_center_mm": 525.5,
+      "eye_l_px": [
+        346.4,
+        429.0
+      ],
+      "eye_r_px": [
+        279.5,
+        429.2
+      ]
+    },
+    {
+      "frame": 183,
+      "t_seconds": 10.111,
+      "swivel_degrees": -0.187,
+      "seat_anchor_px": [
+        279.7,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0002,
+      "jaw_px": [
+        301.9,
+        490.9
+      ],
+      "jaw_to_capsule_center_mm": 526.1,
+      "eye_l_px": [
+        346.7,
+        429.0
+      ],
+      "eye_r_px": [
+        280.1,
+        429.1
+      ]
+    },
+    {
+      "frame": 184,
+      "t_seconds": 10.167,
+      "swivel_degrees": -0.084,
+      "seat_anchor_px": [
+        279.7,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0001,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0002,
+      "jaw_px": [
+        302.1,
+        490.8
+      ],
+      "jaw_to_capsule_center_mm": 526.5,
+      "eye_l_px": [
+        347.0,
+        429.0
+      ],
+      "eye_r_px": [
+        280.5,
+        429.0
+      ]
+    },
+    {
+      "frame": 185,
+      "t_seconds": 10.222,
+      "swivel_degrees": -0.022,
+      "seat_anchor_px": [
+        279.6,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0002,
+      "jaw_px": [
+        302.3,
+        490.8
+      ],
+      "jaw_to_capsule_center_mm": 526.8,
+      "eye_l_px": [
+        347.2,
+        429.0
+      ],
+      "eye_r_px": [
+        280.7,
+        429.0
+      ]
+    },
+    {
+      "frame": 186,
+      "t_seconds": 10.278,
+      "swivel_degrees": 0.0,
+      "seat_anchor_px": [
+        279.6,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0001,
+      "jaw_px": [
+        302.3,
+        490.8
+      ],
+      "jaw_to_capsule_center_mm": 526.9,
+      "eye_l_px": [
+        347.2,
+        429.0
+      ],
+      "eye_r_px": [
+        280.8,
+        429.0
+      ]
+    },
+    {
+      "frame": 187,
+      "t_seconds": 10.333,
+      "swivel_degrees": 0.0,
+      "seat_anchor_px": [
+        279.6,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0001,
+      "jaw_px": [
+        302.3,
+        490.8
+      ],
+      "jaw_to_capsule_center_mm": 526.9,
+      "eye_l_px": [
+        347.2,
+        429.0
+      ],
+      "eye_r_px": [
+        280.8,
+        429.0
+      ]
+    },
+    {
+      "frame": 188,
+      "t_seconds": 10.389,
+      "swivel_degrees": 0.0,
+      "seat_anchor_px": [
+        279.6,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0001,
+      "jaw_px": [
+        302.3,
+        490.8
+      ],
+      "jaw_to_capsule_center_mm": 526.9,
+      "eye_l_px": [
+        347.2,
+        429.0
+      ],
+      "eye_r_px": [
+        280.8,
+        429.0
+      ]
+    },
+    {
+      "frame": 189,
+      "t_seconds": 10.444,
+      "swivel_degrees": 0.0,
+      "seat_anchor_px": [
+        279.6,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0001,
+      "jaw_px": [
+        302.3,
+        490.8
+      ],
+      "jaw_to_capsule_center_mm": 526.9,
+      "eye_l_px": [
+        347.2,
+        429.0
+      ],
+      "eye_r_px": [
+        280.8,
+        429.0
+      ]
+    },
+    {
+      "frame": 190,
+      "t_seconds": 10.5,
+      "swivel_degrees": 0.0,
+      "seat_anchor_px": [
+        279.6,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0001,
+      "jaw_px": [
+        302.3,
+        490.8
+      ],
+      "jaw_to_capsule_center_mm": 526.9,
+      "eye_l_px": [
+        347.2,
+        429.0
+      ],
+      "eye_r_px": [
+        280.8,
+        429.0
+      ]
+    },
+    {
+      "frame": 191,
+      "t_seconds": 10.556,
+      "swivel_degrees": 0.0,
+      "seat_anchor_px": [
+        279.6,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0001,
+      "jaw_px": [
+        302.3,
+        490.8
+      ],
+      "jaw_to_capsule_center_mm": 526.9,
+      "eye_l_px": [
+        347.2,
+        429.0
+      ],
+      "eye_r_px": [
+        280.8,
+        429.0
+      ]
+    },
+    {
+      "frame": 192,
+      "t_seconds": 10.611,
+      "swivel_degrees": 0.0,
+      "seat_anchor_px": [
+        279.6,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0001,
+      "jaw_px": [
+        302.3,
+        490.8
+      ],
+      "jaw_to_capsule_center_mm": 526.9,
+      "eye_l_px": [
+        347.2,
+        429.0
+      ],
+      "eye_r_px": [
+        280.8,
+        429.0
+      ]
+    },
+    {
+      "frame": 193,
+      "t_seconds": 10.667,
+      "swivel_degrees": 0.0,
+      "seat_anchor_px": [
+        279.6,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0001,
+      "jaw_px": [
+        302.3,
+        490.8
+      ],
+      "jaw_to_capsule_center_mm": 526.9,
+      "eye_l_px": [
+        347.2,
+        429.0
+      ],
+      "eye_r_px": [
+        280.8,
+        429.0
+      ]
+    },
+    {
+      "frame": 194,
+      "t_seconds": 10.722,
+      "swivel_degrees": 0.0,
+      "seat_anchor_px": [
+        279.6,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0001,
+      "jaw_px": [
+        302.3,
+        490.8
+      ],
+      "jaw_to_capsule_center_mm": 526.9,
+      "eye_l_px": [
+        347.2,
+        429.0
+      ],
+      "eye_r_px": [
+        280.8,
+        429.0
+      ]
+    },
+    {
+      "frame": 195,
+      "t_seconds": 10.778,
+      "swivel_degrees": 0.0,
+      "seat_anchor_px": [
+        279.6,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0001,
+      "jaw_px": [
+        302.3,
+        490.8
+      ],
+      "jaw_to_capsule_center_mm": 526.9,
+      "eye_l_px": [
+        347.2,
+        429.0
+      ],
+      "eye_r_px": [
+        280.8,
+        429.0
+      ]
+    },
+    {
+      "frame": 196,
+      "t_seconds": 10.833,
+      "swivel_degrees": 0.0,
+      "seat_anchor_px": [
+        279.6,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0001,
+      "jaw_px": [
+        302.3,
+        490.8
+      ],
+      "jaw_to_capsule_center_mm": 526.9,
+      "eye_l_px": [
+        347.2,
+        429.0
+      ],
+      "eye_r_px": [
+        280.8,
+        429.0
+      ]
+    },
+    {
+      "frame": 197,
+      "t_seconds": 10.889,
+      "swivel_degrees": 0.0,
+      "seat_anchor_px": [
+        279.6,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0001,
+      "jaw_px": [
+        302.3,
+        490.8
+      ],
+      "jaw_to_capsule_center_mm": 526.9,
+      "eye_l_px": [
+        347.2,
+        429.0
+      ],
+      "eye_r_px": [
+        280.8,
+        429.0
+      ]
+    },
+    {
+      "frame": 198,
+      "t_seconds": 10.944,
+      "swivel_degrees": 0.0,
+      "seat_anchor_px": [
+        279.6,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0001,
+      "jaw_px": [
+        302.3,
+        490.8
+      ],
+      "jaw_to_capsule_center_mm": 526.9,
+      "eye_l_px": [
+        347.2,
+        429.0
+      ],
+      "eye_r_px": [
+        280.8,
+        429.0
+      ]
+    },
+    {
+      "frame": 199,
+      "t_seconds": 11.0,
+      "swivel_degrees": 0.0,
+      "seat_anchor_px": [
+        279.6,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0001,
+      "jaw_px": [
+        302.3,
+        490.8
+      ],
+      "jaw_to_capsule_center_mm": 526.9,
+      "eye_l_px": [
+        347.2,
+        429.0
+      ],
+      "eye_r_px": [
+        280.8,
+        429.0
+      ]
+    },
+    {
+      "frame": 200,
+      "t_seconds": 11.056,
+      "swivel_degrees": 0.0,
+      "seat_anchor_px": [
+        279.6,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0001,
+      "jaw_px": [
+        302.3,
+        490.8
+      ],
+      "jaw_to_capsule_center_mm": 526.9,
+      "eye_l_px": [
+        347.2,
+        429.0
+      ],
+      "eye_r_px": [
+        280.8,
+        429.0
+      ]
+    },
+    {
+      "frame": 201,
+      "t_seconds": 11.111,
+      "swivel_degrees": 0.0,
+      "seat_anchor_px": [
+        279.6,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0001,
+      "jaw_px": [
+        302.3,
+        490.8
+      ],
+      "jaw_to_capsule_center_mm": 526.9,
+      "eye_l_px": [
+        347.2,
+        429.0
+      ],
+      "eye_r_px": [
+        280.8,
+        429.0
+      ]
+    },
+    {
+      "frame": 202,
+      "t_seconds": 11.167,
+      "swivel_degrees": 0.0,
+      "seat_anchor_px": [
+        279.6,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0001,
+      "jaw_px": [
+        302.3,
+        490.8
+      ],
+      "jaw_to_capsule_center_mm": 526.9,
+      "eye_l_px": [
+        347.2,
+        429.0
+      ],
+      "eye_r_px": [
+        280.8,
+        429.0
+      ]
+    },
+    {
+      "frame": 203,
+      "t_seconds": 11.222,
+      "swivel_degrees": 0.0,
+      "seat_anchor_px": [
+        279.6,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0001,
+      "jaw_px": [
+        302.3,
+        490.8
+      ],
+      "jaw_to_capsule_center_mm": 526.9,
+      "eye_l_px": [
+        347.2,
+        429.0
+      ],
+      "eye_r_px": [
+        280.8,
+        429.0
+      ]
+    },
+    {
+      "frame": 204,
+      "t_seconds": 11.278,
+      "swivel_degrees": 0.0,
+      "seat_anchor_px": [
+        279.6,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0001,
+      "jaw_px": [
+        302.3,
+        490.8
+      ],
+      "jaw_to_capsule_center_mm": 526.9,
+      "eye_l_px": [
+        347.2,
+        429.0
+      ],
+      "eye_r_px": [
+        280.8,
+        429.0
+      ]
+    },
+    {
+      "frame": 205,
+      "t_seconds": 11.333,
+      "swivel_degrees": 0.0,
+      "seat_anchor_px": [
+        279.6,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0001,
+      "jaw_px": [
+        302.3,
+        490.8
+      ],
+      "jaw_to_capsule_center_mm": 526.9,
+      "eye_l_px": [
+        347.2,
+        429.0
+      ],
+      "eye_r_px": [
+        280.8,
+        429.0
+      ]
+    },
+    {
+      "frame": 206,
+      "t_seconds": 11.389,
+      "swivel_degrees": 0.0,
+      "seat_anchor_px": [
+        279.6,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0001,
+      "jaw_px": [
+        302.3,
+        490.8
+      ],
+      "jaw_to_capsule_center_mm": 526.9,
+      "eye_l_px": [
+        347.2,
+        429.0
+      ],
+      "eye_r_px": [
+        280.8,
+        429.0
+      ]
+    },
+    {
+      "frame": 207,
+      "t_seconds": 11.444,
+      "swivel_degrees": 0.0,
+      "seat_anchor_px": [
+        279.6,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0001,
+      "jaw_px": [
+        302.3,
+        490.8
+      ],
+      "jaw_to_capsule_center_mm": 526.9,
+      "eye_l_px": [
+        347.2,
+        429.0
+      ],
+      "eye_r_px": [
+        280.8,
+        429.0
+      ]
+    },
+    {
+      "frame": 208,
+      "t_seconds": 11.5,
+      "swivel_degrees": 0.0,
+      "seat_anchor_px": [
+        279.6,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0001,
+      "jaw_px": [
+        302.3,
+        490.8
+      ],
+      "jaw_to_capsule_center_mm": 526.9,
+      "eye_l_px": [
+        347.2,
+        429.0
+      ],
+      "eye_r_px": [
+        280.8,
+        429.0
+      ]
+    },
+    {
+      "frame": 209,
+      "t_seconds": 11.556,
+      "swivel_degrees": 0.0,
+      "seat_anchor_px": [
+        279.6,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0001,
+      "jaw_px": [
+        302.3,
+        490.8
+      ],
+      "jaw_to_capsule_center_mm": 526.9,
+      "eye_l_px": [
+        347.2,
+        429.0
+      ],
+      "eye_r_px": [
+        280.8,
+        429.0
+      ]
+    },
+    {
+      "frame": 210,
+      "t_seconds": 11.611,
+      "swivel_degrees": 0.0,
+      "seat_anchor_px": [
+        279.6,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0001,
+      "jaw_px": [
+        302.3,
+        490.8
+      ],
+      "jaw_to_capsule_center_mm": 526.9,
+      "eye_l_px": [
+        347.2,
+        429.0
+      ],
+      "eye_r_px": [
+        280.8,
+        429.0
+      ]
+    },
+    {
+      "frame": 211,
+      "t_seconds": 11.667,
+      "swivel_degrees": 0.0,
+      "seat_anchor_px": [
+        279.6,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0001,
+      "jaw_px": [
+        302.3,
+        490.8
+      ],
+      "jaw_to_capsule_center_mm": 526.9,
+      "eye_l_px": [
+        347.2,
+        429.0
+      ],
+      "eye_r_px": [
+        280.8,
+        429.0
+      ]
+    },
+    {
+      "frame": 212,
+      "t_seconds": 11.722,
+      "swivel_degrees": 0.0,
+      "seat_anchor_px": [
+        279.6,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0001,
+      "jaw_px": [
+        302.3,
+        490.8
+      ],
+      "jaw_to_capsule_center_mm": 526.9,
+      "eye_l_px": [
+        347.2,
+        429.0
+      ],
+      "eye_r_px": [
+        280.8,
+        429.0
+      ]
+    },
+    {
+      "frame": 213,
+      "t_seconds": 11.778,
+      "swivel_degrees": 0.0,
+      "seat_anchor_px": [
+        279.6,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0001,
+      "jaw_px": [
+        302.3,
+        490.8
+      ],
+      "jaw_to_capsule_center_mm": 526.9,
+      "eye_l_px": [
+        347.2,
+        429.0
+      ],
+      "eye_r_px": [
+        280.8,
+        429.0
+      ]
+    },
+    {
+      "frame": 214,
+      "t_seconds": 11.833,
+      "swivel_degrees": 0.0,
+      "seat_anchor_px": [
+        279.6,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0001,
+      "jaw_px": [
+        302.3,
+        490.8
+      ],
+      "jaw_to_capsule_center_mm": 526.9,
+      "eye_l_px": [
+        347.2,
+        429.0
+      ],
+      "eye_r_px": [
+        280.8,
+        429.0
+      ]
+    },
+    {
+      "frame": 215,
+      "t_seconds": 11.889,
+      "swivel_degrees": 0.0,
+      "seat_anchor_px": [
+        279.6,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0001,
+      "jaw_px": [
+        302.3,
+        490.8
+      ],
+      "jaw_to_capsule_center_mm": 526.9,
+      "eye_l_px": [
+        347.2,
+        429.0
+      ],
+      "eye_r_px": [
+        280.8,
+        429.0
+      ]
+    },
+    {
+      "frame": 216,
+      "t_seconds": 11.944,
+      "swivel_degrees": 0.0,
+      "seat_anchor_px": [
+        279.6,
+        881.8
+      ],
+      "hips_px": [
+        279.6,
+        869.8
+      ],
+      "hip_seat_drift_mm": 0.0,
+      "wrist_px": [
+        260.0,
+        792.0
+      ],
+      "wrist_ik_error_mm": 0.0001,
+      "jaw_px": [
+        302.3,
+        490.8
+      ],
+      "jaw_to_capsule_center_mm": 526.9,
+      "eye_l_px": [
+        347.2,
+        429.0
+      ],
+      "eye_r_px": [
+        280.8,
+        429.0
+      ]
+    }
+  ]
+}

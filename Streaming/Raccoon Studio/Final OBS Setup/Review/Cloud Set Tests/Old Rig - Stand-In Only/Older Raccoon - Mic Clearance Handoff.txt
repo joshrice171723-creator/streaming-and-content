@@ -1,0 +1,32 @@
+OLDER RACCOON / MIC-ONLY CLEARANCE A/B
+
+Result
+- Lower the proxy mic by 67 px and shift it left by 1 px on the 1672×941 reference canvas.
+- The change is 0.11167 m downward and 0.00167 m left in this orthographic scene.
+  Move its parent in the camera plane only. Do not change camera-relative depth or boom angle.
+- The pop filter center moved from (260.33, 507.13) to (259.33, 574.13).
+  The capsule center moved from (241.12, 517.72) to (240.12, 584.72).
+- Neither rendered pose has the mic across the eyes or muzzle after adjustment.
+  At neutral, the mic now reads lower, at the upper chest. At peak lean, it is below the chin.
+
+What was checked
+- Matching Blender renders: 0.00 s / frame 1 and 4.72 s / frame 86.
+- Geometric projection at each of the archived replay's 216 poses. The protected area
+  includes the lower face, nose/lips, modeled whiskers and eyes. The corrected
+  mic kept at least 6 px projected clearance for this authored sweep.
+- This was the shortest whole-pixel adjustment to the left or down with that 6 px
+  clearance. A 62 px drop would only give a 1 px gap, too close to trust.
+- Camera, chair swivel, desk, wrist goal, hip, head and eye pose were identical
+  between each A/B pair. The proxy mic components kept their original depth.
+- No new live performance or audio was tested; the outcome is visual.
+
+How to use with the newer rig
+- Open 'Older Raccoon - Mic Clearance Replay.blend' as the working test copy.
+  Compare it to the earlier unmodified chair motion replay.
+- Repeat the same neutral pose and deepest lean using the finished rig's real
+  tracked mouth/whisker silhouette. Treat this offset as an initial placement.
+- Move the fixed mic independently until the snout remains visible, then recheck
+  neutral, both swivels and the extreme head turn. Use the wide reference camera.
+- Do not apply the proxy offset blindly to the final microphone, portrait crop or real hardware.
+
+Original replay, production foreground, Windows and OBS were not changed.

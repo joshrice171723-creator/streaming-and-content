@@ -1,0 +1,1107 @@
+{
+  "name": "Raccoon Studio - Vertical (Private)",
+  "version": 2,
+  "resolution": {
+    "x": 1080,
+    "y": 1920
+  },
+  "current_scene": "02 - Studio Desk",
+  "current_program_scene": "02 - Studio Desk",
+  "scene_order": [
+    {
+      "name": "01 - Starting Soon"
+    },
+    {
+      "name": "02 - Studio Desk"
+    },
+    {
+      "name": "03 - Gameplay Focus"
+    },
+    {
+      "name": "04 - Be Right Back"
+    },
+    {
+      "name": "05 - Stream Ended"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Stage - Teal Studio",
+      "uuid": "ad660403-689a-4ec0-85a3-a774a3a4db5d",
+      "id": "image_source",
+      "versioned_id": "image_source",
+      "settings": {
+        "file": "C:\\Users\\joshr\\Desktop\\Streaming & Content\\Studio Assets\\Stage\\Rooms and Backgrounds\\Teal Studio - Portrait.png",
+        "unload": true
+      },
+      "mixers": 0,
+      "sync": 0,
+      "flags": 0,
+      "volume": 1,
+      "balance": 0.5,
+      "enabled": true,
+      "muted": false,
+      "hotkeys": {},
+      "monitoring_type": 0,
+      "private_settings": {}
+    },
+    {
+      "name": "Game Capture",
+      "uuid": "d7b242aa-6b49-42e4-9719-3f0ff6fbe793",
+      "id": "game_capture",
+      "versioned_id": "game_capture",
+      "settings": {
+        "capture_mode": "window",
+        "capture_audio": true,
+        "capture_cursor": false,
+        "limit_framerate": true,
+        "priority": 2
+      },
+      "mixers": 3,
+      "sync": 0,
+      "flags": 0,
+      "volume": 0.45,
+      "balance": 0.5,
+      "enabled": true,
+      "muted": false,
+      "hotkeys": {},
+      "monitoring_type": 0,
+      "private_settings": {}
+    },
+    {
+      "name": "Host Mic",
+      "uuid": "93def5e9-8b3f-4018-8df2-21d18a10c9ae",
+      "id": "wasapi_input_capture",
+      "versioned_id": "wasapi_input_capture",
+      "settings": {
+        "device_id": "default"
+      },
+      "mixers": 5,
+      "sync": 0,
+      "flags": 0,
+      "volume": 1,
+      "balance": 0.5,
+      "enabled": true,
+      "muted": true,
+      "hotkeys": {},
+      "monitoring_type": 0,
+      "private_settings": {}
+    },
+    {
+      "name": "Robot Co-Host",
+      "uuid": "cadbfea8-1776-4d2d-a19b-b0339e130600",
+      "id": "browser_source",
+      "versioned_id": "browser_source",
+      "settings": {
+        "url": "http://127.0.0.1:4573/overlay",
+        "width": 640,
+        "height": 640,
+        "fps": 30,
+        "fps_custom": true,
+        "shutdown": true,
+        "restart_when_active": false,
+        "reroute_audio": true
+      },
+      "mixers": 9,
+      "sync": 0,
+      "flags": 0,
+      "volume": 0.65,
+      "balance": 0.5,
+      "enabled": true,
+      "muted": false,
+      "hotkeys": {},
+      "monitoring_type": 0,
+      "private_settings": {}
+    },
+    {
+      "name": "Host Avatar - replace with tracking feed",
+      "uuid": "51dbd914-8d96-4ad0-b154-24a2b697d1b6",
+      "id": "text_gdiplus",
+      "versioned_id": "text_gdiplus_v3",
+      "settings": {
+        "text": "HOST TRACKING SLOT",
+        "font": {
+          "face": "Segoe UI Semibold",
+          "size": 64,
+          "style": "Regular",
+          "flags": 0
+        },
+        "color": 16777215
+      },
+      "mixers": 0,
+      "sync": 0,
+      "flags": 0,
+      "volume": 1,
+      "balance": 0.5,
+      "enabled": true,
+      "muted": false,
+      "hotkeys": {},
+      "monitoring_type": 0,
+      "private_settings": {}
+    },
+    {
+      "name": "Card - STARTING SOON",
+      "uuid": "273dcad1-b089-4bb8-adb8-f6078856bad8",
+      "id": "text_gdiplus",
+      "versioned_id": "text_gdiplus_v3",
+      "settings": {
+        "text": "STARTING SOON",
+        "font": {
+          "face": "Segoe UI Semibold",
+          "size": 100,
+          "style": "Regular",
+          "flags": 0
+        },
+        "color": 16777215
+      },
+      "mixers": 0,
+      "sync": 0,
+      "flags": 0,
+      "volume": 1,
+      "balance": 0.5,
+      "enabled": true,
+      "muted": false,
+      "hotkeys": {},
+      "monitoring_type": 0,
+      "private_settings": {}
+    },
+    {
+      "name": "Card - BE RIGHT BACK",
+      "uuid": "8566af19-4a76-4906-a91a-59a26ecfb0df",
+      "id": "text_gdiplus",
+      "versioned_id": "text_gdiplus_v3",
+      "settings": {
+        "text": "BE RIGHT BACK",
+        "font": {
+          "face": "Segoe UI Semibold",
+          "size": 100,
+          "style": "Regular",
+          "flags": 0
+        },
+        "color": 16777215
+      },
+      "mixers": 0,
+      "sync": 0,
+      "flags": 0,
+      "volume": 1,
+      "balance": 0.5,
+      "enabled": true,
+      "muted": false,
+      "hotkeys": {},
+      "monitoring_type": 0,
+      "private_settings": {}
+    },
+    {
+      "name": "Card - STREAM ENDED",
+      "uuid": "29a5ff98-02b7-441b-b3ee-546dccdbfafc",
+      "id": "text_gdiplus",
+      "versioned_id": "text_gdiplus_v3",
+      "settings": {
+        "text": "STREAM ENDED",
+        "font": {
+          "face": "Segoe UI Semibold",
+          "size": 100,
+          "style": "Regular",
+          "flags": 0
+        },
+        "color": 16777215
+      },
+      "mixers": 0,
+      "sync": 0,
+      "flags": 0,
+      "volume": 1,
+      "balance": 0.5,
+      "enabled": true,
+      "muted": false,
+      "hotkeys": {},
+      "monitoring_type": 0,
+      "private_settings": {}
+    },
+    {
+      "name": "01 - Starting Soon",
+      "uuid": "47b6f4d8-90e4-477f-9c48-bfb1585285af",
+      "id": "scene",
+      "versioned_id": "scene",
+      "settings": {
+        "id_counter": 2,
+        "custom_size": false,
+        "items": [
+          {
+            "name": "Stage - Teal Studio",
+            "source_uuid": "ad660403-689a-4ec0-85a3-a774a3a4db5d",
+            "id": 1,
+            "visible": true,
+            "locked": true,
+            "rot": 0,
+            "scale_ref": {
+              "x": 1080,
+              "y": 1920
+            },
+            "align": 5,
+            "bounds_type": 2,
+            "bounds_align": 0,
+            "bounds_crop": false,
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 0,
+            "crop_bottom": 0,
+            "pos": {
+              "x": 0,
+              "y": 0
+            },
+            "pos_rel": {
+              "x": -0.5625,
+              "y": -1
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "scale_rel": {
+              "x": 1,
+              "y": 1
+            },
+            "bounds": {
+              "x": 1080,
+              "y": 1920
+            },
+            "bounds_rel": {
+              "x": 1.125,
+              "y": 2
+            },
+            "scale_filter": "bicubic",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "private_settings": {}
+          },
+          {
+            "name": "Card - STARTING SOON",
+            "source_uuid": "273dcad1-b089-4bb8-adb8-f6078856bad8",
+            "id": 2,
+            "visible": true,
+            "locked": true,
+            "rot": 0,
+            "scale_ref": {
+              "x": 1080,
+              "y": 1920
+            },
+            "align": 5,
+            "bounds_type": 2,
+            "bounds_align": 0,
+            "bounds_crop": false,
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 0,
+            "crop_bottom": 0,
+            "pos": {
+              "x": 108,
+              "y": 749
+            },
+            "pos_rel": {
+              "x": -0.45,
+              "y": -0.21979166666666672
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "scale_rel": {
+              "x": 1,
+              "y": 1
+            },
+            "bounds": {
+              "x": 864,
+              "y": 384
+            },
+            "bounds_rel": {
+              "x": 0.9,
+              "y": 0.4
+            },
+            "scale_filter": "bicubic",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "private_settings": {}
+          }
+        ]
+      },
+      "mixers": 0,
+      "sync": 0,
+      "flags": 0,
+      "volume": 1,
+      "balance": 0.5,
+      "enabled": true,
+      "muted": false,
+      "hotkeys": {},
+      "monitoring_type": 0,
+      "private_settings": {}
+    },
+    {
+      "name": "02 - Studio Desk",
+      "uuid": "e809da1b-c3b5-4885-a2e0-e97edcdb83b4",
+      "id": "scene",
+      "versioned_id": "scene",
+      "settings": {
+        "id_counter": 5,
+        "custom_size": false,
+        "items": [
+          {
+            "name": "Stage - Teal Studio",
+            "source_uuid": "ad660403-689a-4ec0-85a3-a774a3a4db5d",
+            "id": 1,
+            "visible": true,
+            "locked": true,
+            "rot": 0,
+            "scale_ref": {
+              "x": 1080,
+              "y": 1920
+            },
+            "align": 5,
+            "bounds_type": 2,
+            "bounds_align": 0,
+            "bounds_crop": false,
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 0,
+            "crop_bottom": 0,
+            "pos": {
+              "x": 0,
+              "y": 0
+            },
+            "pos_rel": {
+              "x": -0.5625,
+              "y": -1
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "scale_rel": {
+              "x": 1,
+              "y": 1
+            },
+            "bounds": {
+              "x": 1080,
+              "y": 1920
+            },
+            "bounds_rel": {
+              "x": 1.125,
+              "y": 2
+            },
+            "scale_filter": "bicubic",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "private_settings": {}
+          },
+          {
+            "name": "Game Capture",
+            "source_uuid": "d7b242aa-6b49-42e4-9719-3f0ff6fbe793",
+            "id": 2,
+            "visible": true,
+            "locked": true,
+            "rot": 0,
+            "scale_ref": {
+              "x": 1080,
+              "y": 1920
+            },
+            "align": 5,
+            "bounds_type": 2,
+            "bounds_align": 0,
+            "bounds_crop": false,
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 0,
+            "crop_bottom": 0,
+            "pos": {
+              "x": 28,
+              "y": 384
+            },
+            "pos_rel": {
+              "x": -0.5333333333333333,
+              "y": -0.6
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "scale_rel": {
+              "x": 1,
+              "y": 1
+            },
+            "bounds": {
+              "x": 1024,
+              "y": 576
+            },
+            "bounds_rel": {
+              "x": 1.0666666666666667,
+              "y": 0.6
+            },
+            "scale_filter": "bicubic",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "private_settings": {}
+          },
+          {
+            "name": "Host Avatar - replace with tracking feed",
+            "source_uuid": "51dbd914-8d96-4ad0-b154-24a2b697d1b6",
+            "id": 3,
+            "visible": false,
+            "locked": true,
+            "rot": 0,
+            "scale_ref": {
+              "x": 1080,
+              "y": 1920
+            },
+            "align": 5,
+            "bounds_type": 2,
+            "bounds_align": 0,
+            "bounds_crop": false,
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 0,
+            "crop_bottom": 0,
+            "pos": {
+              "x": 25,
+              "y": 1035
+            },
+            "pos_rel": {
+              "x": -0.5364583333333334,
+              "y": 0.078125
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "scale_rel": {
+              "x": 1,
+              "y": 1
+            },
+            "bounds": {
+              "x": 615,
+              "y": 885
+            },
+            "bounds_rel": {
+              "x": 0.640625,
+              "y": 0.921875
+            },
+            "scale_filter": "bicubic",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "private_settings": {}
+          },
+          {
+            "name": "Robot Co-Host",
+            "source_uuid": "cadbfea8-1776-4d2d-a19b-b0339e130600",
+            "id": 4,
+            "visible": true,
+            "locked": true,
+            "rot": 0,
+            "scale_ref": {
+              "x": 1080,
+              "y": 1920
+            },
+            "align": 5,
+            "bounds_type": 2,
+            "bounds_align": 0,
+            "bounds_crop": false,
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 0,
+            "crop_bottom": 0,
+            "pos": {
+              "x": 652,
+              "y": 1060
+            },
+            "pos_rel": {
+              "x": 0.11666666666666667,
+              "y": 0.10416666666666674
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "scale_rel": {
+              "x": 1,
+              "y": 1
+            },
+            "bounds": {
+              "x": 360,
+              "y": 360
+            },
+            "bounds_rel": {
+              "x": 0.375,
+              "y": 0.375
+            },
+            "scale_filter": "bicubic",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "private_settings": {}
+          },
+          {
+            "name": "Host Mic",
+            "source_uuid": "93def5e9-8b3f-4018-8df2-21d18a10c9ae",
+            "id": 5,
+            "visible": true,
+            "locked": true,
+            "rot": 0,
+            "scale_ref": {
+              "x": 1080,
+              "y": 1920
+            },
+            "align": 5,
+            "bounds_type": 2,
+            "bounds_align": 0,
+            "bounds_crop": false,
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 0,
+            "crop_bottom": 0,
+            "pos": {
+              "x": 0,
+              "y": 0
+            },
+            "pos_rel": {
+              "x": -0.5625,
+              "y": -1
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "scale_rel": {
+              "x": 1,
+              "y": 1
+            },
+            "bounds": {
+              "x": 0,
+              "y": 0
+            },
+            "bounds_rel": {
+              "x": 0,
+              "y": 0
+            },
+            "scale_filter": "bicubic",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "private_settings": {}
+          }
+        ]
+      },
+      "mixers": 0,
+      "sync": 0,
+      "flags": 0,
+      "volume": 1,
+      "balance": 0.5,
+      "enabled": true,
+      "muted": false,
+      "hotkeys": {},
+      "monitoring_type": 0,
+      "private_settings": {}
+    },
+    {
+      "name": "03 - Gameplay Focus",
+      "uuid": "853e4fbb-40b7-4252-b719-ec9fe2c3c117",
+      "id": "scene",
+      "versioned_id": "scene",
+      "settings": {
+        "id_counter": 5,
+        "custom_size": false,
+        "items": [
+          {
+            "name": "Stage - Teal Studio",
+            "source_uuid": "ad660403-689a-4ec0-85a3-a774a3a4db5d",
+            "id": 1,
+            "visible": true,
+            "locked": true,
+            "rot": 0,
+            "scale_ref": {
+              "x": 1080,
+              "y": 1920
+            },
+            "align": 5,
+            "bounds_type": 2,
+            "bounds_align": 0,
+            "bounds_crop": false,
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 0,
+            "crop_bottom": 0,
+            "pos": {
+              "x": 0,
+              "y": 0
+            },
+            "pos_rel": {
+              "x": -0.5625,
+              "y": -1
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "scale_rel": {
+              "x": 1,
+              "y": 1
+            },
+            "bounds": {
+              "x": 1080,
+              "y": 1920
+            },
+            "bounds_rel": {
+              "x": 1.125,
+              "y": 2
+            },
+            "scale_filter": "bicubic",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "private_settings": {}
+          },
+          {
+            "name": "Game Capture",
+            "source_uuid": "d7b242aa-6b49-42e4-9719-3f0ff6fbe793",
+            "id": 2,
+            "visible": true,
+            "locked": true,
+            "rot": 0,
+            "scale_ref": {
+              "x": 1080,
+              "y": 1920
+            },
+            "align": 5,
+            "bounds_type": 2,
+            "bounds_align": 0,
+            "bounds_crop": false,
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 0,
+            "crop_bottom": 0,
+            "pos": {
+              "x": 0,
+              "y": 425
+            },
+            "pos_rel": {
+              "x": -0.5625,
+              "y": -0.5572916666666667
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "scale_rel": {
+              "x": 1,
+              "y": 1
+            },
+            "bounds": {
+              "x": 1080,
+              "y": 607.5
+            },
+            "bounds_rel": {
+              "x": 1.125,
+              "y": 0.6328125
+            },
+            "scale_filter": "bicubic",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "private_settings": {}
+          },
+          {
+            "name": "Host Avatar - replace with tracking feed",
+            "source_uuid": "51dbd914-8d96-4ad0-b154-24a2b697d1b6",
+            "id": 3,
+            "visible": false,
+            "locked": true,
+            "rot": 0,
+            "scale_ref": {
+              "x": 1080,
+              "y": 1920
+            },
+            "align": 5,
+            "bounds_type": 2,
+            "bounds_align": 0,
+            "bounds_crop": false,
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 0,
+            "crop_bottom": 0,
+            "pos": {
+              "x": 25,
+              "y": 1035
+            },
+            "pos_rel": {
+              "x": -0.5364583333333334,
+              "y": 0.078125
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "scale_rel": {
+              "x": 1,
+              "y": 1
+            },
+            "bounds": {
+              "x": 615,
+              "y": 885
+            },
+            "bounds_rel": {
+              "x": 0.640625,
+              "y": 0.921875
+            },
+            "scale_filter": "bicubic",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "private_settings": {}
+          },
+          {
+            "name": "Robot Co-Host",
+            "source_uuid": "cadbfea8-1776-4d2d-a19b-b0339e130600",
+            "id": 4,
+            "visible": true,
+            "locked": true,
+            "rot": 0,
+            "scale_ref": {
+              "x": 1080,
+              "y": 1920
+            },
+            "align": 5,
+            "bounds_type": 2,
+            "bounds_align": 0,
+            "bounds_crop": false,
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 0,
+            "crop_bottom": 0,
+            "pos": {
+              "x": 717,
+              "y": 1400
+            },
+            "pos_rel": {
+              "x": 0.184375,
+              "y": 0.45833333333333326
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "scale_rel": {
+              "x": 1,
+              "y": 1
+            },
+            "bounds": {
+              "x": 300,
+              "y": 300
+            },
+            "bounds_rel": {
+              "x": 0.3125,
+              "y": 0.3125
+            },
+            "scale_filter": "bicubic",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "private_settings": {}
+          },
+          {
+            "name": "Host Mic",
+            "source_uuid": "93def5e9-8b3f-4018-8df2-21d18a10c9ae",
+            "id": 5,
+            "visible": true,
+            "locked": true,
+            "rot": 0,
+            "scale_ref": {
+              "x": 1080,
+              "y": 1920
+            },
+            "align": 5,
+            "bounds_type": 2,
+            "bounds_align": 0,
+            "bounds_crop": false,
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 0,
+            "crop_bottom": 0,
+            "pos": {
+              "x": 0,
+              "y": 0
+            },
+            "pos_rel": {
+              "x": -0.5625,
+              "y": -1
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "scale_rel": {
+              "x": 1,
+              "y": 1
+            },
+            "bounds": {
+              "x": 0,
+              "y": 0
+            },
+            "bounds_rel": {
+              "x": 0,
+              "y": 0
+            },
+            "scale_filter": "bicubic",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "private_settings": {}
+          }
+        ]
+      },
+      "mixers": 0,
+      "sync": 0,
+      "flags": 0,
+      "volume": 1,
+      "balance": 0.5,
+      "enabled": true,
+      "muted": false,
+      "hotkeys": {},
+      "monitoring_type": 0,
+      "private_settings": {}
+    },
+    {
+      "name": "04 - Be Right Back",
+      "uuid": "20cb0b4e-8de4-4263-85ca-5c4adf0af2de",
+      "id": "scene",
+      "versioned_id": "scene",
+      "settings": {
+        "id_counter": 2,
+        "custom_size": false,
+        "items": [
+          {
+            "name": "Stage - Teal Studio",
+            "source_uuid": "ad660403-689a-4ec0-85a3-a774a3a4db5d",
+            "id": 1,
+            "visible": true,
+            "locked": true,
+            "rot": 0,
+            "scale_ref": {
+              "x": 1080,
+              "y": 1920
+            },
+            "align": 5,
+            "bounds_type": 2,
+            "bounds_align": 0,
+            "bounds_crop": false,
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 0,
+            "crop_bottom": 0,
+            "pos": {
+              "x": 0,
+              "y": 0
+            },
+            "pos_rel": {
+              "x": -0.5625,
+              "y": -1
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "scale_rel": {
+              "x": 1,
+              "y": 1
+            },
+            "bounds": {
+              "x": 1080,
+              "y": 1920
+            },
+            "bounds_rel": {
+              "x": 1.125,
+              "y": 2
+            },
+            "scale_filter": "bicubic",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "private_settings": {}
+          },
+          {
+            "name": "Card - BE RIGHT BACK",
+            "source_uuid": "8566af19-4a76-4906-a91a-59a26ecfb0df",
+            "id": 2,
+            "visible": true,
+            "locked": true,
+            "rot": 0,
+            "scale_ref": {
+              "x": 1080,
+              "y": 1920
+            },
+            "align": 5,
+            "bounds_type": 2,
+            "bounds_align": 0,
+            "bounds_crop": false,
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 0,
+            "crop_bottom": 0,
+            "pos": {
+              "x": 108,
+              "y": 749
+            },
+            "pos_rel": {
+              "x": -0.45,
+              "y": -0.21979166666666672
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "scale_rel": {
+              "x": 1,
+              "y": 1
+            },
+            "bounds": {
+              "x": 864,
+              "y": 384
+            },
+            "bounds_rel": {
+              "x": 0.9,
+              "y": 0.4
+            },
+            "scale_filter": "bicubic",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "private_settings": {}
+          }
+        ]
+      },
+      "mixers": 0,
+      "sync": 0,
+      "flags": 0,
+      "volume": 1,
+      "balance": 0.5,
+      "enabled": true,
+      "muted": false,
+      "hotkeys": {},
+      "monitoring_type": 0,
+      "private_settings": {}
+    },
+    {
+      "name": "05 - Stream Ended",
+      "uuid": "b7e13238-374a-4036-817d-0aebd932aff2",
+      "id": "scene",
+      "versioned_id": "scene",
+      "settings": {
+        "id_counter": 2,
+        "custom_size": false,
+        "items": [
+          {
+            "name": "Stage - Teal Studio",
+            "source_uuid": "ad660403-689a-4ec0-85a3-a774a3a4db5d",
+            "id": 1,
+            "visible": true,
+            "locked": true,
+            "rot": 0,
+            "scale_ref": {
+              "x": 1080,
+              "y": 1920
+            },
+            "align": 5,
+            "bounds_type": 2,
+            "bounds_align": 0,
+            "bounds_crop": false,
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 0,
+            "crop_bottom": 0,
+            "pos": {
+              "x": 0,
+              "y": 0
+            },
+            "pos_rel": {
+              "x": -0.5625,
+              "y": -1
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "scale_rel": {
+              "x": 1,
+              "y": 1
+            },
+            "bounds": {
+              "x": 1080,
+              "y": 1920
+            },
+            "bounds_rel": {
+              "x": 1.125,
+              "y": 2
+            },
+            "scale_filter": "bicubic",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "private_settings": {}
+          },
+          {
+            "name": "Card - STREAM ENDED",
+            "source_uuid": "29a5ff98-02b7-441b-b3ee-546dccdbfafc",
+            "id": 2,
+            "visible": true,
+            "locked": true,
+            "rot": 0,
+            "scale_ref": {
+              "x": 1080,
+              "y": 1920
+            },
+            "align": 5,
+            "bounds_type": 2,
+            "bounds_align": 0,
+            "bounds_crop": false,
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 0,
+            "crop_bottom": 0,
+            "pos": {
+              "x": 108,
+              "y": 749
+            },
+            "pos_rel": {
+              "x": -0.45,
+              "y": -0.21979166666666672
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "scale_rel": {
+              "x": 1,
+              "y": 1
+            },
+            "bounds": {
+              "x": 864,
+              "y": 384
+            },
+            "bounds_rel": {
+              "x": 0.9,
+              "y": 0.4
+            },
+            "scale_filter": "bicubic",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "private_settings": {}
+          }
+        ]
+      },
+      "mixers": 0,
+      "sync": 0,
+      "flags": 0,
+      "volume": 1,
+      "balance": 0.5,
+      "enabled": true,
+      "muted": false,
+      "hotkeys": {},
+      "monitoring_type": 0,
+      "private_settings": {}
+    }
+  ],
+  "groups": [],
+  "canvases": [],
+  "current_transition": "Fade",
+  "transition_duration": 250,
+  "transitions": [],
+  "quick_transitions": [],
+  "modules": {},
+  "saved_projectors": []
+}

@@ -1,0 +1,30 @@
+{
+  "sourceSize": {
+    "width": 1672,
+    "height": 941
+  },
+  "sources": [
+    {
+      "file": "Boom and Cable.png",
+      "x": 0,
+      "y": 477,
+      "width": 197,
+      "height": 302
+    },
+    {
+      "file": "Figurine and Plinth.png",
+      "x": 124,
+      "y": 791,
+      "width": 149,
+      "height": 129
+    },
+    {
+      "file": "Plant and Pot.png",
+      "x": 0,
+      "y": 742,
+      "width": 169,
+      "height": 195
+    }
+  ],
+  "capture": "These sprites preserve the reference position and colors. A separate clean backing is required for moving any baked prop."
+}

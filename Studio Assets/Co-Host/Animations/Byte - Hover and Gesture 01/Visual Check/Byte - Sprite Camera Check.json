@@ -1,0 +1,23 @@
+[
+  {
+    "frame": 1,
+    "wrist_camera_px": [
+      221.65,
+      196.08
+    ]
+  },
+  {
+    "frame": 60,
+    "wrist_camera_px": [
+      211.35,
+      170.63
+    ]
+  },
+  {
+    "frame": 145,
+    "wrist_camera_px": [
+      221.65,
+      196.08
+    ]
+  }
+]

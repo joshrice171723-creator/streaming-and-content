@@ -1,0 +1,23 @@
+{
+  "streams": [
+    [
+      "video",
+      "h264"
+    ]
+  ],
+  "frames": 216,
+  "fps": 18,
+  "resolution": [
+    1280,
+    720
+  ],
+  "duration": 12.0,
+  "avatar_area_mean_value_change_vs_first_decoded_frame_by_snapshot": [
+    0.0,
+    21.283,
+    28.01,
+    22.854,
+    1.567,
+    1.553
+  ]
+}

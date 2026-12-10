@@ -1,0 +1,26 @@
+WIDE STUDIO / DESK MOUSE
+Verified cloud fit using the archived raccoon rig. This is not a live tracking test.
+
+ROOM REGISTRATION
+- Reference frame: 1672 x 941 pixels, with origin at the top left.
+- Place "Wide Studio - Local Mat Repair.png" at x=368, y=792. Do not resize it.
+- Place this repair over the exact "Raccoon Studio - Reference Match - Wide.png" plate before placing foreground props.
+- Source SHA-256: 67c2efc130e8c945d7bc473f17e0895d3770721e7e3717d9b00494647c9a73ba.
+- The clean fill changes 11,246 pixels on that plate and zero pixels outside its alpha footprint.
+- The patch removes the original mouse and shadow, but it does not replace the full desk matte.
+
+MOVABLE MOUSE
+- "Wide Studio - Movable Mouse.png" is a 1109 x 563 RGBA sprite.
+- The archived-rig trial uses x=226, y=808 at 112 px wide (57 px tall).
+- Align a subtle contact shadow beneath the foot of the sprite and make it travel with the mouse.
+- Tune the transform again for the new raccoon. These coordinates fit the old rig only.
+
+DEPTH AND TEST RESULTS
+- Preserve room/rig/desktop depth order. Keep the torso behind the desktop. Near plants and the desk boom need their own foreground depth.
+- Allow only the reaching forearm and paw to layer over the desktop and mouse at contact.
+- The archived right wrist reached x=260, y=792 in Blender with stretch disabled.
+- The visible old paw extents were x=250.5-305.5 and y=785.3-834.8.
+- The rendered still shows the paw over the mouse; the new rig's individual fingers, clicks, and live tracking were not tested.
+- "Raccoon Stand-In - Mouse Contact Proof.png" is the temporary composition, not final OBS artwork.
+
+Original art, archived rig, current rig build, and OBS were not modified.

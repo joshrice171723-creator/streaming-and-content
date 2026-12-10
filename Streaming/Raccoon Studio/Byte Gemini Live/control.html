@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Stream Controller</title>
+    <link rel="stylesheet" href="/controller.css">
+    <script type="module" src="/controller.js"></script>
+</head>
+<body>
+    <main class="layout">
+        <header class="header">
+            <h1>Stream Controller</h1>
+            <span class="badge" id="session-state" data-state="off" aria-label="Gemini session state">Off</span>
+        </header>
+
+        <section class="session panel" aria-labelledby="session-title">
+            <div class="portrait">
+                <img id="portrait" src="/face/Idle" alt="Byte, the CRT co-host">
+            </div>
+            <div class="session-body">
+                <h2 id="session-title">Gemini session</h2>
+                <p id="status" role="status">Connecting to the local controller.</p>
+                <p id="window-control" hidden></p>
+                <details id="mic-check" hidden>
+                    <summary>What Gemini heard</summary>
+                    <p id="mic-device"></p>
+                    <p id="last-heard"></p>
+                </details>
+                <div class="actions">
+                    <button type="button" class="primary" id="start" disabled>Start Byte</button>
+                    <button type="button" class="primary" id="reconnect" hidden>Reconnect in this window</button>
+                    <button type="button" class="stop" id="stop" disabled>Stop all sharing</button>
+                    <button type="button" id="comment" disabled>Chime in now</button>
+                    <button type="button" id="gesture">Preview movement and halo</button>
+                </div>
+            </div>
+            <dl class="stats" aria-label="Session details">
+                <div><dt>Microphone</dt><dd id="mic-state">Off</dd></div>
+                <div><dt>Capture</dt><dd id="video-state">Off</dd></div>
+                <div><dt>Frames sent</dt><dd id="frames">—</dd></div>
+                <div><dt>First audio</dt><dd id="latency">—</dd></div>
+                <div><dt>Elapsed</dt><dd id="time">—</dd></div>
+                <div><dt>Media estimate</dt><dd id="session-cost">$0.00</dd></div>
+            </dl>
+        </section>
+
+        <section class="panel research" id="research-results" aria-labelledby="research-title" hidden>
+            <h2 id="research-title">Last web lookup</h2>
+            <ul id="research-sources" aria-label="Sources"></ul>
+            <div id="research-suggestions" aria-label="Google Search suggestions"></div>
+        </section>
+
+        <section class="panel viewer-chat" aria-labelledby="chat-title">
+            <h2 id="chat-title">Viewer chat</h2>
+            <div class="actions">
+                <button type="button" id="chat-connect">Connect chat</button>
+                <button type="button" id="chat-disconnect" disabled>Disconnect chat</button>
+            </div>
+            <p id="chat-status" role="status">Connect Streamer.bot to read viewer chat.</p>
+            <div class="chat-automatic">
+                <label for="chat-rate">Automatic chat reactions
+                    <select id="chat-rate">
+                        <option value="0">Off</option>
+                        <option value="1" selected>Once a minute</option>
+                        <option value="2">Twice a minute</option>
+                    </select>
+                </label>
+                <label for="chat-thank-gifts"><input type="checkbox" id="chat-thank-gifts" checked> Thank gifts and tips</label>
+                <label for="chat-original"><input type="checkbox" id="chat-original" aria-describedby="chat-original-help"> Original comebacks</label>
+            </div>
+            <div class="actions">
+                <button type="button" id="chat-auto-start" disabled>Start automatic chat</button>
+                <button type="button" id="chat-auto-stop" class="stop" disabled>Stop automatic chat</button>
+                <button type="button" id="chat-auto-preview" disabled>Preview chat voice</button>
+            </div>
+            <p id="auto-chat-status" role="status">Automatic chat is off.</p>
+            <p class="chat-help" id="chat-original-help">Sends one sampled message to Gemini for a comeback and safety review. Uses your Gemini text quota.</p>
+            <p class="chat-help">Byte skips religious topics, racism, child sexual abuse, and violence. Viewers can type “roast me” to invite a personal roast.</p>
+            <details class="field-help">
+                <summary>Test an original comeback off-air</summary>
+                <label for="chat-sample">Test chat message</label>
+                <textarea id="chat-sample" maxlength="250" placeholder="That rotation needed a second loading screen."></textarea>
+                <p>Byte uses your Gemini text quota and plays the approved reply through OBS.</p>
+                <button type="button" id="chat-original-preview" disabled>Generate and play comeback</button>
+            </details>
+            <ul id="chat-messages" aria-label="Recent viewer messages"></ul>
+        </section>
+
+        <div class="settings-grid">
+            <section class="panel inputs" aria-labelledby="inputs-title">
+                <h2 id="inputs-title">Inputs and output</h2>
+                <fieldset id="input-settings" aria-label="Input settings">
+                    <label class="toggle">
+                        <span><strong>Microphone</strong><small>Send your mic to Gemini during a rehearsal.</small></span>
+                        <input type="checkbox" id="mic">
+                    </label>
+                    <label class="select-label" for="mic-device-choice">Microphone device</label>
+                    <select id="mic-device-choice">
+                        <option value="">Browser default</option>
+                    </select>
+                    <label class="toggle">
+                        <span><strong>Speaker mode</strong><small>Mute your OBS mic while Byte speaks. Use this with speakers.</small></span>
+                        <input type="checkbox" id="speakers">
+                    </label>
+                    <label class="select-label" for="capture">OBS capture</label>
+                    <select id="capture">
+                        <option value="off">Off</option>
+                        <option value="auto">Auto: follow visible OBS source</option>
+                        <option value="game">Game Capture</option>
+                        <option value="chrome">Chrome rehearsal source</option>
+                    </select>
+                    <label class="toggle">
+                        <span><strong>Voice commands</strong><small>Say “Bite, put on the headset” or “Bite, switch to Gameplay Focus.”</small></span>
+                        <input type="checkbox" id="obs-commands">
+                    </label>
+                </fieldset>
+                <div class="output">
+                    <span>Audio output</span>
+                    <strong id="output-state">Checking</strong>
+                    <small>Arm <b>Byte Gemini Voice</b> in OBS or use <a href="/playback" target="_blank" rel="noopener">browser playback</a>.</small>
+                </div>
+            </section>
+
+            <section class="panel personality" aria-labelledby="personality-title">
+                <div class="section-head">
+                    <h2 id="personality-title">Personality</h2>
+                <p>Apply live starts a new conversation after the current reply. Voice changes take effect at the next start.</p>
+                </div>
+                <fieldset id="personality-settings" aria-label="Personality settings">
+                    <div class="selectors">
+                        <label>Preset<select id="preset"><option value="">Custom</option></select></label>
+                        <label>Voice<select id="voice"><option>Fenrir</option><option>Kore</option><option>Zephyr</option></select></label>
+                        <label>Activity<select id="mode">
+                            <option value="auto">Auto: follow OBS capture</option>
+                            <option value="playing">Playing a game</option>
+                            <option value="watching">Watching a video</option>
+                        </select></label>
+                    </div>
+                    <details class="field-help activity-help">
+                        <summary>How activity detection works</summary>
+                        <p>Game Capture means playing. The approved Chrome source means watching. With Auto capture, Byte follows the visible source and gives Game Capture priority if both are ready. Choose an activity yourself for exceptions.</p>
+                        <p>Activity tells Byte whose actions he sees. He follows your topic when you talk.</p>
+                    </details>
+                    <p class="field-help">Each slider level keeps its own prompt. Use Apply live to send your changes to Byte.</p>
+                    <div class="sliders" id="tuning">
+                        <div id="ego-target-setting">
+                            <label class="select-label" for="ego-target">Ego target</label>
+                            <select id="ego-target">
+                                <option value="support">Back me up</option>
+                                <option value="host">Banter with me</option>
+                            </select>
+                        </div>
+                        <p id="ego-auto-target" class="field-help" hidden>Byte backs you up in confrontations. Roast me limits any teasing during downtime.</p>
+                        <div class="reply-limit">
+                            <label for="max-reply-sentences"><strong>Max sentences</strong></label>
+                            <input id="max-reply-sentences" type="number" min="0" step="1" inputmode="numeric" required aria-describedby="reply-limit-help">
+                            <p id="reply-limit-help" class="field-help">Byte can say less. Enter 0 to use Gemini’s full reply limit.</p>
+                        </div>
+                    </div>
+                    <label class="toggle">
+                        <input type="checkbox" id="game-reactions">
+                        <span><strong>Game reactions</strong><small>Let Byte call out major events from the game feed during breaks in conversation. This can use more Gemini tokens.</small></span>
+                    </label>
+                    <label class="toggle">
+                        <input type="checkbox" id="web-lookup">
+                        <span><strong>Web lookup</strong><small>Use Google Search when you ask Byte for current prices, patch notes, or research. Searches use your Google quota.</small></span>
+                    </label>
+                    <label class="notes-label" for="notes">Direction for Byte</label>
+                    <textarea id="notes" rows="2" placeholder="Example: Roast my aim and act offended if I ignore your advice."></textarea>
+                    <div class="apply-row">
+                        <button type="button" id="apply" disabled>Apply live</button>
+                        <span id="tuning-status" role="status"></span>
+                    </div>
+                </fieldset>
+            </section>
+        </div>
+
+        <section class="panel personality" aria-labelledby="appearance-title">
+            <div class="section-head">
+                <h2 id="appearance-title">Byte Appearance</h2>
+                <p>Use Auto for faces and hand gestures that react to what you say.</p>
+            </div>
+            <fieldset id="appearance-settings" aria-label="Byte appearance" disabled>
+                <div class="selectors">
+                    <label>Face<select id="appearance-face"></select></label>
+                    <label>Halo<select id="appearance-halo"></select></label>
+                    <label>Wearable<select id="appearance-wearable"></select></label>
+                    <label>Held prop<select id="appearance-prop"></select></label>
+                </div>
+                <p id="appearance-status" role="status"></p>
+            </fieldset>
+        </section>
+
+        <section class="panel personality" aria-labelledby="raccoon-look-title">
+            <div class="section-head">
+                <h2 id="raccoon-look-title">Raccoon Appearance</h2>
+                <p>Changes show on the seated raccoon in OBS.</p>
+            </div>
+            <fieldset id="raccoon-look" aria-label="Raccoon appearance" disabled>
+                <div class="selectors">
+                    <label>Headset<select id="raccoon-headset">
+                        <option value="Headset_Teal">Teal</option>
+                        <option value="Off">Off</option>
+                    </select></label>
+                    <label>Goggles<select id="raccoon-goggles">
+                        <option value="true">On</option>
+                        <option value="false">Off</option>
+                    </select></label>
+                    <label>Gloves<select id="raccoon-gloves">
+                        <option value="true">On</option>
+                        <option value="false">Off</option>
+                    </select></label>
+                </div>
+                <p id="raccoon-look-status" role="status"></p>
+            </fieldset>
+        </section>
+
+        <section class="panel history" aria-labelledby="history-title">
+            <h2 id="history-title">Recent sessions</h2>
+            <p>Saved on this PC. Estimates use Google’s paid media rates. Actual billing depends on your plan.</p>
+            <p id="history-message" role="status">Loading session history.</p>
+            <div class="table-scroll" id="history-table" hidden>
+                <table aria-label="Recent Byte sessions">
+                    <thead><tr><th scope="col">Started</th><th scope="col">Activity</th><th scope="col">Duration</th><th scope="col">Mic audio</th><th scope="col">Video frames</th><th scope="col">Byte audio</th><th scope="col">Paid estimate</th></tr></thead>
+                    <tbody id="history-rows"></tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+</body>
+</html>

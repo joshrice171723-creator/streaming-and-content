@@ -1,0 +1,983 @@
+{
+  "name": "Raccoon Studio - Integrated Wide (Private)",
+  "version": 2,
+  "resolution": {
+    "x": 1920,
+    "y": 1080
+  },
+  "current_scene": "02 - Studio Desk",
+  "current_program_scene": "02 - Studio Desk",
+  "scene_order": [
+    {
+      "name": "01 - Starting Soon"
+    },
+    {
+      "name": "02 - Studio Desk"
+    },
+    {
+      "name": "03 - Gameplay Focus"
+    },
+    {
+      "name": "04 - Be Right Back"
+    },
+    {
+      "name": "05 - Stream Ended"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Wide studio room",
+      "uuid": "a03e676f-fae7-41b9-8893-5a77b8af25fd",
+      "id": "image_source",
+      "versioned_id": "image_source",
+      "settings": {
+        "file": "C:\\Users\\joshr\\Desktop\\Streaming & Content\\Studio Assets\\Stage\\Rooms and Backgrounds\\Reference Match - Wide\\Raccoon Studio - Reference Match - Wide.png",
+        "unload": false
+      },
+      "mixers": 0,
+      "sync": 0,
+      "flags": 0,
+      "volume": 1,
+      "balance": 0.5,
+      "enabled": true,
+      "muted": false,
+      "hotkeys": {},
+      "monitoring_type": 0,
+      "private_settings": {}
+    },
+    {
+      "name": "Game Capture",
+      "uuid": "8c3fda62-2ab7-4c3d-8f4b-b067979799d9",
+      "id": "game_capture",
+      "versioned_id": "game_capture",
+      "settings": {
+        "capture_mode": "window",
+        "capture_audio": true,
+        "capture_cursor": false,
+        "limit_framerate": true,
+        "priority": 2
+      },
+      "mixers": 3,
+      "sync": 0,
+      "flags": 0,
+      "volume": 0.45,
+      "balance": 0.5,
+      "enabled": true,
+      "muted": false,
+      "hotkeys": {},
+      "monitoring_type": 0,
+      "private_settings": {}
+    },
+    {
+      "name": "Card - STARTING SOON",
+      "uuid": "f2c4cf45-fc09-484e-b122-1be2e9ca4e4e",
+      "id": "text_gdiplus",
+      "versioned_id": "text_gdiplus_v3",
+      "settings": {
+        "text": "STARTING SOON",
+        "font": {
+          "face": "Segoe UI Semibold",
+          "size": 100,
+          "style": "Regular",
+          "flags": 0
+        },
+        "color": 16777215
+      },
+      "mixers": 0,
+      "sync": 0,
+      "flags": 0,
+      "volume": 1,
+      "balance": 0.5,
+      "enabled": true,
+      "muted": false,
+      "hotkeys": {},
+      "monitoring_type": 0,
+      "private_settings": {}
+    },
+    {
+      "name": "Card - BE RIGHT BACK",
+      "uuid": "cda531ba-5c97-47f6-8aa5-2a59fe5fdb6c",
+      "id": "text_gdiplus",
+      "versioned_id": "text_gdiplus_v3",
+      "settings": {
+        "text": "BE RIGHT BACK",
+        "font": {
+          "face": "Segoe UI Semibold",
+          "size": 100,
+          "style": "Regular",
+          "flags": 0
+        },
+        "color": 16777215
+      },
+      "mixers": 0,
+      "sync": 0,
+      "flags": 0,
+      "volume": 1,
+      "balance": 0.5,
+      "enabled": true,
+      "muted": false,
+      "hotkeys": {},
+      "monitoring_type": 0,
+      "private_settings": {}
+    },
+    {
+      "name": "Card - STREAM ENDED",
+      "uuid": "2e58ab9c-42d6-465a-8c7e-088f2ea300c2",
+      "id": "text_gdiplus",
+      "versioned_id": "text_gdiplus_v3",
+      "settings": {
+        "text": "STREAM ENDED",
+        "font": {
+          "face": "Segoe UI Semibold",
+          "size": 100,
+          "style": "Regular",
+          "flags": 0
+        },
+        "color": 16777215
+      },
+      "mixers": 0,
+      "sync": 0,
+      "flags": 0,
+      "volume": 1,
+      "balance": 0.5,
+      "enabled": true,
+      "muted": false,
+      "hotkeys": {},
+      "monitoring_type": 0,
+      "private_settings": {}
+    },
+    {
+      "name": "01 - Starting Soon",
+      "uuid": "212dda59-f10b-493c-9972-194bd467b3ab",
+      "id": "scene",
+      "versioned_id": "scene",
+      "settings": {
+        "id_counter": 2,
+        "custom_size": false,
+        "items": [
+          {
+            "name": "Wide studio room",
+            "source_uuid": "a03e676f-fae7-41b9-8893-5a77b8af25fd",
+            "id": 1,
+            "visible": true,
+            "locked": true,
+            "rot": 0,
+            "scale_ref": {
+              "x": 1920,
+              "y": 1080
+            },
+            "align": 5,
+            "bounds_type": 2,
+            "bounds_align": 0,
+            "bounds_crop": false,
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 0,
+            "crop_bottom": 0,
+            "pos": {
+              "x": 0,
+              "y": 0
+            },
+            "pos_rel": {
+              "x": -1.7777777777777777,
+              "y": -1
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "scale_rel": {
+              "x": 1,
+              "y": 1
+            },
+            "bounds": {
+              "x": 1920,
+              "y": 1080
+            },
+            "bounds_rel": {
+              "x": 3.5555555555555554,
+              "y": 2
+            },
+            "scale_filter": "bicubic",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "private_settings": {}
+          },
+          {
+            "name": "Card - STARTING SOON",
+            "source_uuid": "f2c4cf45-fc09-484e-b122-1be2e9ca4e4e",
+            "id": 2,
+            "visible": true,
+            "locked": true,
+            "rot": 0,
+            "scale_ref": {
+              "x": 1920,
+              "y": 1080
+            },
+            "align": 5,
+            "bounds_type": 2,
+            "bounds_align": 0,
+            "bounds_crop": false,
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 0,
+            "crop_bottom": 0,
+            "pos": {
+              "x": 192,
+              "y": 421
+            },
+            "pos_rel": {
+              "x": -1.4222222222222223,
+              "y": -0.22037037037037033
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "scale_rel": {
+              "x": 1,
+              "y": 1
+            },
+            "bounds": {
+              "x": 1536,
+              "y": 216
+            },
+            "bounds_rel": {
+              "x": 2.8444444444444446,
+              "y": 0.4
+            },
+            "scale_filter": "bicubic",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "private_settings": {}
+          }
+        ]
+      },
+      "mixers": 0,
+      "sync": 0,
+      "flags": 0,
+      "volume": 1,
+      "balance": 0.5,
+      "enabled": true,
+      "muted": false,
+      "hotkeys": {},
+      "monitoring_type": 0,
+      "private_settings": {}
+    },
+    {
+      "name": "02 - Studio Desk",
+      "uuid": "05bcc8ee-3342-478f-a741-0eb506a4b66c",
+      "id": "scene",
+      "versioned_id": "scene",
+      "settings": {
+        "id_counter": 6,
+        "custom_size": false,
+        "items": [
+          {
+            "name": "Wide studio room",
+            "source_uuid": "a03e676f-fae7-41b9-8893-5a77b8af25fd",
+            "id": 1,
+            "visible": true,
+            "locked": true,
+            "rot": 0,
+            "scale_ref": {
+              "x": 1920,
+              "y": 1080
+            },
+            "align": 5,
+            "bounds_type": 2,
+            "bounds_align": 0,
+            "bounds_crop": false,
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 0,
+            "crop_bottom": 0,
+            "pos": {
+              "x": 0,
+              "y": 0
+            },
+            "pos_rel": {
+              "x": -1.7777777777777777,
+              "y": -1
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "scale_rel": {
+              "x": 1,
+              "y": 1
+            },
+            "bounds": {
+              "x": 1920,
+              "y": 1080
+            },
+            "bounds_rel": {
+              "x": 3.5555555555555554,
+              "y": 2
+            },
+            "scale_filter": "bicubic",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "private_settings": {}
+          },
+          {
+            "name": "Game Capture",
+            "source_uuid": "8c3fda62-2ab7-4c3d-8f4b-b067979799d9",
+            "id": 2,
+            "visible": false,
+            "locked": true,
+            "rot": 0,
+            "scale_ref": {
+              "x": 1920,
+              "y": 1080
+            },
+            "align": 5,
+            "bounds_type": 2,
+            "bounds_align": 0,
+            "bounds_crop": false,
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 0,
+            "crop_bottom": 0,
+            "pos": {
+              "x": 926.6985645933014,
+              "y": 152.6461211477152
+            },
+            "pos_rel": {
+              "x": -0.06166932482721963,
+              "y": -0.7173219978746014
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "scale_rel": {
+              "x": 1,
+              "y": 1
+            },
+            "bounds": {
+              "x": 865.8373205741627,
+              "y": 486.63124335812967
+            },
+            "bounds_rel": {
+              "x": 1.6034024455077087,
+              "y": 0.9011689691817216
+            },
+            "scale_filter": "bicubic",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "private_settings": {}
+          },
+          {
+            "name": "V06 Raccoon - local tracking viewer",
+            "source_uuid": "c93fee0e-9bd3-4873-80de-2a70054818da",
+            "id": 3,
+            "visible": true,
+            "locked": true,
+            "rot": 0,
+            "scale_ref": {
+              "x": 1920,
+              "y": 1080
+            },
+            "align": 5,
+            "bounds_type": 2,
+            "bounds_align": 0,
+            "bounds_crop": false,
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 0,
+            "crop_bottom": 0,
+            "pos": {
+              "x": "-274",
+              "y": 249
+            },
+            "pos_rel": {
+              "x": -2.285185185185185,
+              "y": -0.5388888888888889
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "scale_rel": {
+              "x": 1,
+              "y": 1
+            },
+            "bounds": {
+              "x": 1280,
+              "y": 720
+            },
+            "bounds_rel": {
+              "x": 2.3703703703703702,
+              "y": 1.3333333333333333
+            },
+            "scale_filter": "bicubic",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "private_settings": {}
+          },
+          {
+            "name": "Desk foreground",
+            "source_uuid": "e5824001-3405-4afc-afa0-9836e7055e45",
+            "id": 4,
+            "visible": true,
+            "locked": true,
+            "rot": 0,
+            "scale_ref": {
+              "x": 1920,
+              "y": 1080
+            },
+            "align": 5,
+            "bounds_type": 2,
+            "bounds_align": 0,
+            "bounds_crop": false,
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 0,
+            "crop_bottom": 0,
+            "pos": {
+              "x": 0,
+              "y": 0
+            },
+            "pos_rel": {
+              "x": -1.7777777777777777,
+              "y": -1
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "scale_rel": {
+              "x": 1,
+              "y": 1
+            },
+            "bounds": {
+              "x": 1920,
+              "y": 1080
+            },
+            "bounds_rel": {
+              "x": 3.5555555555555554,
+              "y": 2
+            },
+            "scale_filter": "bicubic",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "private_settings": {}
+          },
+          {
+            "name": "Microphone boom foreground",
+            "source_uuid": "c562c07d-edb3-46ea-a416-26a37ce0bc70",
+            "id": 5,
+            "visible": true,
+            "locked": true,
+            "rot": 0,
+            "scale_ref": {
+              "x": 1920,
+              "y": 1080
+            },
+            "align": 5,
+            "bounds_type": 2,
+            "bounds_align": 0,
+            "bounds_crop": false,
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 0,
+            "crop_bottom": 0,
+            "pos": {
+              "x": 0,
+              "y": 0
+            },
+            "pos_rel": {
+              "x": -1.7777777777777777,
+              "y": -1
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "scale_rel": {
+              "x": 1,
+              "y": 1
+            },
+            "bounds": {
+              "x": 1920,
+              "y": 1080
+            },
+            "bounds_rel": {
+              "x": 3.5555555555555554,
+              "y": 2
+            },
+            "scale_filter": "bicubic",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "private_settings": {}
+          },
+          {
+            "name": "Byte - local silent animation",
+            "source_uuid": "6b0a442c-afab-4d42-96e9-df581a1d86d8",
+            "id": 6,
+            "visible": true,
+            "locked": true,
+            "rot": 0,
+            "scale_ref": {
+              "x": 1920,
+              "y": 1080
+            },
+            "align": 5,
+            "bounds_type": 2,
+            "bounds_align": 0,
+            "bounds_crop": false,
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 0,
+            "crop_bottom": 0,
+            "pos": {
+              "x": 530.5263157894736,
+              "y": 312.17853347502654
+            },
+            "pos_rel": {
+              "x": -0.7953216374269007,
+              "y": -0.4218916046758768
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "scale_rel": {
+              "x": 1,
+              "y": 1
+            },
+            "bounds": {
+              "x": 282.488038277512,
+              "y": 291.51965993623804
+            },
+            "bounds_rel": {
+              "x": 0.5231259968102073,
+              "y": 0.5398512221041445
+            },
+            "scale_filter": "bicubic",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "private_settings": {}
+          }
+        ]
+      },
+      "mixers": 0,
+      "sync": 0,
+      "flags": 0,
+      "volume": 1,
+      "balance": 0.5,
+      "enabled": true,
+      "muted": false,
+      "hotkeys": {},
+      "monitoring_type": 0,
+      "private_settings": {}
+    },
+    {
+      "name": "03 - Gameplay Focus",
+      "uuid": "849b3560-bb81-4240-8cd7-6b8af5782d6f",
+      "id": "scene",
+      "versioned_id": "scene",
+      "settings": {
+        "id_counter": 4,
+        "custom_size": false,
+        "items": [
+          {
+            "name": "Game Capture",
+            "source_uuid": "8c3fda62-2ab7-4c3d-8f4b-b067979799d9",
+            "id": 1,
+            "visible": true,
+            "locked": true,
+            "rot": 0,
+            "scale_ref": {
+              "x": 1920,
+              "y": 1080
+            },
+            "align": 5,
+            "bounds_type": 2,
+            "bounds_align": 0,
+            "bounds_crop": false,
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 0,
+            "crop_bottom": 0,
+            "pos": {
+              "x": 0,
+              "y": 0
+            },
+            "pos_rel": {
+              "x": -1.7777777777777777,
+              "y": -1
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "scale_rel": {
+              "x": 1,
+              "y": 1
+            },
+            "bounds": {
+              "x": 1920,
+              "y": 1080
+            },
+            "bounds_rel": {
+              "x": 3.5555555555555554,
+              "y": 2
+            },
+            "scale_filter": "bicubic",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "private_settings": {}
+          }
+        ]
+      },
+      "mixers": 0,
+      "sync": 0,
+      "flags": 0,
+      "volume": 1,
+      "balance": 0.5,
+      "enabled": true,
+      "muted": false,
+      "hotkeys": {},
+      "monitoring_type": 0,
+      "private_settings": {}
+    },
+    {
+      "name": "04 - Be Right Back",
+      "uuid": "a3d0e7a4-b96b-4263-974e-8f4015104c5a",
+      "id": "scene",
+      "versioned_id": "scene",
+      "settings": {
+        "id_counter": 2,
+        "custom_size": false,
+        "items": [
+          {
+            "name": "Wide studio room",
+            "source_uuid": "a03e676f-fae7-41b9-8893-5a77b8af25fd",
+            "id": 1,
+            "visible": true,
+            "locked": true,
+            "rot": 0,
+            "scale_ref": {
+              "x": 1920,
+              "y": 1080
+            },
+            "align": 5,
+            "bounds_type": 2,
+            "bounds_align": 0,
+            "bounds_crop": false,
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 0,
+            "crop_bottom": 0,
+            "pos": {
+              "x": 0,
+              "y": 0
+            },
+            "pos_rel": {
+              "x": -1.7777777777777777,
+              "y": -1
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "scale_rel": {
+              "x": 1,
+              "y": 1
+            },
+            "bounds": {
+              "x": 1920,
+              "y": 1080
+            },
+            "bounds_rel": {
+              "x": 3.5555555555555554,
+              "y": 2
+            },
+            "scale_filter": "bicubic",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "private_settings": {}
+          },
+          {
+            "name": "Card - BE RIGHT BACK",
+            "source_uuid": "cda531ba-5c97-47f6-8aa5-2a59fe5fdb6c",
+            "id": 2,
+            "visible": true,
+            "locked": true,
+            "rot": 0,
+            "scale_ref": {
+              "x": 1920,
+              "y": 1080
+            },
+            "align": 5,
+            "bounds_type": 2,
+            "bounds_align": 0,
+            "bounds_crop": false,
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 0,
+            "crop_bottom": 0,
+            "pos": {
+              "x": 192,
+              "y": 421
+            },
+            "pos_rel": {
+              "x": -1.4222222222222223,
+              "y": -0.22037037037037033
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "scale_rel": {
+              "x": 1,
+              "y": 1
+            },
+            "bounds": {
+              "x": 1536,
+              "y": 216
+            },
+            "bounds_rel": {
+              "x": 2.8444444444444446,
+              "y": 0.4
+            },
+            "scale_filter": "bicubic",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "private_settings": {}
+          }
+        ]
+      },
+      "mixers": 0,
+      "sync": 0,
+      "flags": 0,
+      "volume": 1,
+      "balance": 0.5,
+      "enabled": true,
+      "muted": false,
+      "hotkeys": {},
+      "monitoring_type": 0,
+      "private_settings": {}
+    },
+    {
+      "name": "05 - Stream Ended",
+      "uuid": "caa91144-2346-4f1e-8e0a-979f03295fc2",
+      "id": "scene",
+      "versioned_id": "scene",
+      "settings": {
+        "id_counter": 2,
+        "custom_size": false,
+        "items": [
+          {
+            "name": "Wide studio room",
+            "source_uuid": "a03e676f-fae7-41b9-8893-5a77b8af25fd",
+            "id": 1,
+            "visible": true,
+            "locked": true,
+            "rot": 0,
+            "scale_ref": {
+              "x": 1920,
+              "y": 1080
+            },
+            "align": 5,
+            "bounds_type": 2,
+            "bounds_align": 0,
+            "bounds_crop": false,
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 0,
+            "crop_bottom": 0,
+            "pos": {
+              "x": 0,
+              "y": 0
+            },
+            "pos_rel": {
+              "x": -1.7777777777777777,
+              "y": -1
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "scale_rel": {
+              "x": 1,
+              "y": 1
+            },
+            "bounds": {
+              "x": 1920,
+              "y": 1080
+            },
+            "bounds_rel": {
+              "x": 3.5555555555555554,
+              "y": 2
+            },
+            "scale_filter": "bicubic",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "private_settings": {}
+          },
+          {
+            "name": "Card - STREAM ENDED",
+            "source_uuid": "2e58ab9c-42d6-465a-8c7e-088f2ea300c2",
+            "id": 2,
+            "visible": true,
+            "locked": true,
+            "rot": 0,
+            "scale_ref": {
+              "x": 1920,
+              "y": 1080
+            },
+            "align": 5,
+            "bounds_type": 2,
+            "bounds_align": 0,
+            "bounds_crop": false,
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 0,
+            "crop_bottom": 0,
+            "pos": {
+              "x": 192,
+              "y": 421
+            },
+            "pos_rel": {
+              "x": -1.4222222222222223,
+              "y": -0.22037037037037033
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "scale_rel": {
+              "x": 1,
+              "y": 1
+            },
+            "bounds": {
+              "x": 1536,
+              "y": 216
+            },
+            "bounds_rel": {
+              "x": 2.8444444444444446,
+              "y": 0.4
+            },
+            "scale_filter": "bicubic",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "private_settings": {}
+          }
+        ]
+      },
+      "mixers": 0,
+      "sync": 0,
+      "flags": 0,
+      "volume": 1,
+      "balance": 0.5,
+      "enabled": true,
+      "muted": false,
+      "hotkeys": {},
+      "monitoring_type": 0,
+      "private_settings": {}
+    },
+    {
+      "name": "V06 Raccoon - local tracking viewer",
+      "uuid": "c93fee0e-9bd3-4873-80de-2a70054818da",
+      "id": "browser_source",
+      "versioned_id": "browser_source",
+      "settings": {
+        "url": "http://127.0.0.1:17849/capture",
+        "width": 1280,
+        "height": 720,
+        "fps": 30,
+        "is_local_file": false,
+        "shutdown": true,
+        "restart_when_active": false,
+        "reroute_audio": false,
+        "webpage_control_level": 0
+      },
+      "mixers": 0,
+      "sync": 0,
+      "flags": 0,
+      "volume": 0.65,
+      "balance": 0.5,
+      "enabled": true,
+      "muted": true,
+      "hotkeys": {},
+      "monitoring_type": 0,
+      "private_settings": {}
+    },
+    {
+      "name": "Desk foreground",
+      "uuid": "e5824001-3405-4afc-afa0-9836e7055e45",
+      "id": "image_source",
+      "versioned_id": "image_source",
+      "settings": {
+        "file": "C:\\Users\\joshr\\Desktop\\Streaming & Content\\Studio Assets\\Stage\\Furniture\\Desk Foreground\\Desk Front - Exact Plate Holdout.png",
+        "unload": false
+      },
+      "mixers": 0,
+      "sync": 0,
+      "flags": 0,
+      "volume": 1,
+      "balance": 0.5,
+      "enabled": true,
+      "muted": false,
+      "hotkeys": {},
+      "monitoring_type": 0,
+      "private_settings": {}
+    },
+    {
+      "name": "Microphone boom foreground",
+      "uuid": "c562c07d-edb3-46ea-a416-26a37ce0bc70",
+      "id": "image_source",
+      "versioned_id": "image_source",
+      "settings": {
+        "file": "C:\\Users\\joshr\\Desktop\\Streaming & Content\\Studio Assets\\Stage\\Desk Props\\Boom and Cable\\Wide Studio - Movable Boom and Cable.png",
+        "unload": false
+      },
+      "mixers": 0,
+      "sync": 0,
+      "flags": 0,
+      "volume": 1,
+      "balance": 0.5,
+      "enabled": true,
+      "muted": false,
+      "hotkeys": {},
+      "monitoring_type": 0,
+      "private_settings": {}
+    },
+    {
+      "name": "Byte - local silent animation",
+      "uuid": "6b0a442c-afab-4d42-96e9-df581a1d86d8",
+      "id": "ffmpeg_source",
+      "versioned_id": "ffmpeg_source",
+      "settings": {
+        "is_local_file": true,
+        "local_file": "C:\\Users\\joshr\\Desktop\\Streaming & Content\\Streaming\\Raccoon Studio\\Final OBS Setup\\Review\\Byte - Wide Playback Test\\Byte - Hover and Gesture - Alpha.webm",
+        "looping": true,
+        "hw_decode": false,
+        "restart_on_activate": true,
+        "close_when_inactive": true
+      },
+      "mixers": 0,
+      "sync": 0,
+      "flags": 0,
+      "volume": 0.65,
+      "balance": 0.5,
+      "enabled": true,
+      "muted": true,
+      "hotkeys": {},
+      "monitoring_type": 0,
+      "private_settings": {}
+    }
+  ],
+  "groups": [],
+  "canvases": [],
+  "current_transition": "Fade",
+  "transition_duration": 250,
+  "transitions": [],
+  "quick_transitions": [],
+  "modules": {},
+  "saved_projectors": []
+}

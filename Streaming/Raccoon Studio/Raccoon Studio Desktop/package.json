@@ -1,0 +1,14 @@
+{
+  "name": "raccoon-studio-desktop",
+  "productName": "Raccoon Studio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "main": "main.mjs",
+  "scripts": {
+    "start": "electron ."
+  },
+  "devDependencies": {
+    "electron": "45.7.0"
+  }
+}

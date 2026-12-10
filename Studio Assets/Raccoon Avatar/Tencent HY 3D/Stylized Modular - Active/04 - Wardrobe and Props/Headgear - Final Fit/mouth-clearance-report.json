@@ -1,0 +1,36 @@
+{
+  "source": "Headgear - Paired Final Fit.blend",
+  "target": "Headgear - Paired Mouth Clearance.blend",
+  "central_lip_test": {
+    "abs_x_below_m": 0.06,
+    "y_below_m": -0.2,
+    "z_range_m": [
+      0.755,
+      0.84
+    ]
+  },
+  "headsets": {
+    "Headset_Teal": {
+      "central_lip_region_vertices_before": 660,
+      "central_lip_region_vertices_after": 0,
+      "boom_vertices_adjusted": 1029,
+      "body_intersections": 0,
+      "goggle_intersections": 0,
+      "forward_boom_x_bounds_m": [
+        -0.13762329518795013,
+        -0.09798923134803772
+      ]
+    },
+    "Headset_B": {
+      "central_lip_region_vertices_before": 814,
+      "central_lip_region_vertices_after": 0,
+      "boom_vertices_adjusted": 1381,
+      "body_intersections": 0,
+      "goggle_intersections": 0,
+      "forward_boom_x_bounds_m": [
+        0.08141763508319855,
+        0.12494300305843353
+      ]
+    }
+  }
+}

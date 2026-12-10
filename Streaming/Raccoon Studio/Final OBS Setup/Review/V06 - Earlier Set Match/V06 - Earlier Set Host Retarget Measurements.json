@@ -1,0 +1,293 @@
+{
+  "source": "Older Raccoon - Mic Clearance Replay.blend",
+  "source_sha256": "3f75df3ff8452f304a6ec8c45d5e797914c46839c52aa38d8e77182ad08ef0ce",
+  "V06_sha256": "cad60648e18563c4f3699840860a92ebbd6ad1546ef2ca5960441c01c8187279",
+  "same_fixed_camera": true,
+  "same_corrected_mic": true,
+  "corrected_mic_location": [
+    -0.9118438959121704,
+    -0.4712364375591278,
+    -0.6442289352416992
+  ],
+  "packed_stage_images": [
+    "Motion Stage - Independent Mouse Layer.png",
+    "Motion Stage - Near Plant and Figurine.png",
+    "Motion Stage - No Baked Chair.png"
+  ],
+  "byte_and_gameplay": "Baked into exact older still; no duplicate Byte",
+  "preserved_can_objects": [
+    "Rac_EnergyCan_PullTab",
+    "Rac_EnergyCan",
+    "Rac_EnergyCan_BotRim",
+    "Rac_EnergyCan_TopRim"
+  ],
+  "near_side": "R",
+  "scale": 1.30154210303941,
+  "anchors": [
+    {
+      "frame": 1,
+      "old_eye_px": [
+        314.0,
+        429.0
+      ],
+      "V06_eye_px": [
+        326.78,
+        412.2
+      ],
+      "hip_match_mm": 0.0,
+      "near": {
+        "held_wrist_goal_px": [
+          260.0,
+          792.0
+        ],
+        "wrist_px": [
+          258.17,
+          785.83
+        ],
+        "wrist_error_mm": 11.9,
+        "requested_m": 0.38629,
+        "limit_m": 0.37538,
+        "clamped": true
+      },
+      "far": {
+        "held_wrist_goal_px": [
+          487.63,
+          676.3
+        ],
+        "wrist_px": [
+          487.63,
+          676.3
+        ],
+        "wrist_error_mm": 0.0,
+        "requested_m": 0.32757,
+        "limit_m": 0.37538,
+        "clamped": false
+      },
+      "nose_px": [
+        343.48,
+        437.38,
+        382.23,
+        465.57
+      ],
+      "whiskers_px": [
+        208.55,
+        443.53,
+        447.84,
+        505.74
+      ]
+    },
+    {
+      "frame": 47,
+      "old_eye_px": [
+        331.89,
+        427.76
+      ],
+      "V06_eye_px": [
+        354.45,
+        413.89
+      ],
+      "hip_match_mm": 0.0,
+      "near": {
+        "held_wrist_goal_px": [
+          260.0,
+          792.0
+        ],
+        "wrist_px": [
+          260.0,
+          792.0
+        ],
+        "wrist_error_mm": 0.0,
+        "requested_m": 0.36448,
+        "limit_m": 0.37538,
+        "clamped": false
+      },
+      "far": {
+        "held_wrist_goal_px": [
+          498.89,
+          675.61
+        ],
+        "wrist_px": [
+          498.89,
+          675.61
+        ],
+        "wrist_error_mm": 0.0,
+        "requested_m": 0.32681,
+        "limit_m": 0.37538,
+        "clamped": false
+      }
+    },
+    {
+      "frame": 86,
+      "old_eye_px": [
+        243.92,
+        454.4
+      ],
+      "V06_eye_px": [
+        238.18,
+        457.01
+      ],
+      "hip_match_mm": 0.0,
+      "near": {
+        "held_wrist_goal_px": [
+          260.0,
+          792.0
+        ],
+        "wrist_px": [
+          260.0,
+          792.0
+        ],
+        "wrist_error_mm": 0.0,
+        "requested_m": 0.34381,
+        "limit_m": 0.37538,
+        "clamped": false
+      },
+      "far": {
+        "held_wrist_goal_px": [
+          478.82,
+          659.34
+        ],
+        "wrist_px": [
+          478.82,
+          659.34
+        ],
+        "wrist_error_mm": 0.0,
+        "requested_m": 0.32725,
+        "limit_m": 0.37538,
+        "clamped": false
+      },
+      "nose_px": [
+        234.58,
+        503.2,
+        274.67,
+        531.85
+      ],
+      "whiskers_px": [
+        114.04,
+        466.31,
+        379.21,
+        566.65
+      ]
+    },
+    {
+      "frame": 138,
+      "old_eye_px": [
+        277.65,
+        433.69
+      ],
+      "V06_eye_px": [
+        279.45,
+        424.38
+      ],
+      "hip_match_mm": 0.0,
+      "near": {
+        "held_wrist_goal_px": [
+          260.0,
+          792.0
+        ],
+        "wrist_px": [
+          256.97,
+          784.05
+        ],
+        "wrist_error_mm": 15.94,
+        "requested_m": 0.39032,
+        "limit_m": 0.37538,
+        "clamped": true
+      },
+      "far": {
+        "held_wrist_goal_px": [
+          466.95,
+          673.48
+        ],
+        "wrist_px": [
+          466.95,
+          673.48
+        ],
+        "wrist_error_mm": 0.0,
+        "requested_m": 0.32682,
+        "limit_m": 0.37538,
+        "clamped": false
+      }
+    },
+    {
+      "frame": 186,
+      "old_eye_px": [
+        314.0,
+        429.0
+      ],
+      "V06_eye_px": [
+        326.78,
+        412.2
+      ],
+      "hip_match_mm": 0.0,
+      "near": {
+        "held_wrist_goal_px": [
+          260.0,
+          792.0
+        ],
+        "wrist_px": [
+          258.17,
+          785.83
+        ],
+        "wrist_error_mm": 11.9,
+        "requested_m": 0.38629,
+        "limit_m": 0.37538,
+        "clamped": true
+      },
+      "far": {
+        "held_wrist_goal_px": [
+          487.63,
+          676.3
+        ],
+        "wrist_px": [
+          487.63,
+          676.3
+        ],
+        "wrist_error_mm": 0.0,
+        "requested_m": 0.32757,
+        "limit_m": 0.37538,
+        "clamped": false
+      }
+    },
+    {
+      "frame": 216,
+      "old_eye_px": [
+        314.0,
+        429.0
+      ],
+      "V06_eye_px": [
+        326.78,
+        412.2
+      ],
+      "hip_match_mm": 0.0,
+      "near": {
+        "held_wrist_goal_px": [
+          260.0,
+          792.0
+        ],
+        "wrist_px": [
+          258.17,
+          785.83
+        ],
+        "wrist_error_mm": 11.9,
+        "requested_m": 0.38629,
+        "limit_m": 0.37538,
+        "clamped": true
+      },
+      "far": {
+        "held_wrist_goal_px": [
+          487.63,
+          676.3
+        ],
+        "wrist_px": [
+          487.63,
+          676.3
+        ],
+        "wrist_error_mm": 0.0,
+        "requested_m": 0.32757,
+        "limit_m": 0.37538,
+        "clamped": false
+      }
+    }
+  ],
+  "limits": "Six retargeted anchors; interpolation, mouse grip, can contact and tracker not verified."
+}

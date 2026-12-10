@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' file: data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>Raccoon Studio</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="app-header">
+    <strong class="app-name">Raccoon Studio</strong>
+    <nav class="app-tabs" role="tablist" aria-label="Studio tools">
+      <button id="face-tab" role="tab" aria-controls="face-view" aria-selected="true">Raccoon Studio Face Tracking</button>
+      <button id="byte-tab" role="tab" aria-controls="byte-view" aria-selected="false">Byte</button>
+    </nav>
+  </header>
+
+  <main id="face-view" class="face-view" role="tabpanel" aria-labelledby="face-tab">
+    <div class="face-content">
+      <section class="card webcam-card" aria-labelledby="webcam-heading">
+        <div class="webcam-overview">
+          <h1 id="webcam-heading">Webcam</h1>
+          <span id="webcam-status" class="status-pill" role="status">Connecting</span>
+        </div>
+        <p id="webcam-guide" class="muted">Connecting to the private tracker.</p>
+        <div class="camera-controls">
+          <label class="camera-field"><span>Camera</span><select id="camera-device" disabled></select></label>
+          <button id="refresh-cameras" disabled>Refresh</button>
+          <button id="start-webcam" class="primary" disabled>Start webcam</button>
+          <button id="recenter" disabled>Recenter</button>
+          <button id="stop-webcam" disabled>Stop webcam</button>
+        </div>
+        <p id="webcam-motion" class="fine" hidden></p>
+        <p id="webcam-message" class="message" role="status" hidden></p>
+      </section>
+
+      <div class="workspace">
+        <section id="reference-card" class="card reference-card" aria-labelledby="reference-heading">
+          <div class="reference-header">
+            <h2 id="reference-heading">Pose reference</h2>
+            <label class="pose-field"><span>Pose</span>
+              <select id="pose-select">
+                <option value="Shock">Shock</option>
+                <option value="Glare">Angry Glare</option>
+                <option value="Smirk">Skeptical Smirk</option>
+                <option value="Tongue">Tongue Out</option>
+              </select>
+            </label>
+          </div>
+          <div id="comparison-panes" class="comparison-panes" hidden>
+            <figure>
+              <figcaption>Your webcam</figcaption>
+              <div class="comparison-image camera-frame">
+                <img id="webcam-frame" alt="Your webcam preview" hidden>
+                <span id="webcam-frame-placeholder">Waiting for a webcam frame</span>
+              </div>
+            </figure>
+            <figure>
+              <figcaption>Raccoon</figcaption>
+              <div class="comparison-image avatar-crop">
+                <img id="avatar-frame" alt="Raccoon preview" hidden>
+                <span id="avatar-frame-placeholder">Waiting for a raccoon frame</span>
+              </div>
+            </figure>
+          </div>
+          <figure id="pose-reference" class="pose-reference">
+            <div id="reference-media" class="reference-media">
+              <img id="reference-image" alt="Shock reference" hidden>
+              <span id="reference-placeholder">Loading the pose reference</span>
+            </div>
+            <figcaption>
+              <strong id="reference-name">Shock</strong>
+              <span id="pose-guide" class="muted">Raise your brows, open your eyes wide, and drop your jaw.</span>
+            </figcaption>
+          </figure>
+          <div class="preview-actions">
+            <button id="start-preview" class="primary" disabled>Start preview</button>
+            <button id="stop-preview" disabled>Stop preview</button>
+            <p id="comparison-status" class="fine" role="status">Show your webcam and raccoon side by side.</p>
+          </div>
+        </section>
+
+        <section class="card fit-card" aria-label="Pose controls">
+          <div class="pose-preview">
+            <div class="button-row">
+              <button id="preview-pose" disabled>Preview on raccoon</button>
+              <button id="follow-webcam" disabled>Follow webcam</button>
+            </div>
+            <label class="strength-field">
+              <span>Preview strength <output id="preview-strength-value" for="preview-strength">100%</output></span>
+              <input id="preview-strength" type="range" min="0" max="100" value="100" disabled>
+            </label>
+            <p id="pose-preview-status" class="fine" role="status"></p>
+          </div>
+          <div class="fit-tabs" role="tablist" aria-label="Face tracking controls">
+            <button id="take-tab" role="tab" aria-controls="take-view" aria-selected="true">Webcam take</button>
+            <button id="cues-tab" role="tab" aria-controls="cues-view" aria-selected="false">Cue fit</button>
+            <button id="motion-tab" role="tab" aria-controls="motion-view" aria-selected="false">Motion</button>
+          </div>
+
+          <section id="take-view" class="control-view take-view" role="tabpanel" aria-labelledby="take-tab">
+            <h2 id="take-heading" role="status">Connecting to pose service</h2>
+            <p id="take-guide" class="muted"></p>
+            <p id="take-progress" class="take-progress" hidden></p>
+            <div class="capture-buttons">
+              <button id="start-neutral" disabled>Start neutral</button>
+              <button id="stop-neutral" disabled>Stop neutral</button>
+              <button id="start-active" disabled>Start active pose</button>
+              <button id="stop-active" disabled>Stop active pose &amp; fit</button>
+            </div>
+            <div class="commit-buttons">
+              <button id="cancel-take" disabled>Cancel take</button>
+              <button id="save-fit" class="primary" disabled>Save fit</button>
+              <button id="discard-fit" disabled>Discard fit</button>
+            </div>
+            <p id="take-message" class="message" role="status" hidden></p>
+          </section>
+
+          <section id="cues-view" class="control-view" role="tabpanel" aria-labelledby="cues-tab" hidden>
+            <p id="cue-summary" class="muted">Complete a take to set cue thresholds.</p>
+            <div class="table-scroll">
+              <table aria-label="Live and fitted cue values in percent">
+                <thead><tr><th scope="col">Cue</th><th scope="col">Live %</th><th scope="col">Neutral %</th><th scope="col">Trigger %</th><th scope="col">Full %</th></tr></thead>
+                <tbody id="cue-rows"></tbody>
+              </table>
+            </div>
+            <div class="button-row">
+              <button id="apply-cues" class="primary" disabled>Save cue edits</button>
+              <button id="undo-fit" disabled>Undo last change</button>
+            </div>
+            <p id="cue-message" class="message" role="status" hidden></p>
+          </section>
+
+          <section id="motion-view" class="control-view" role="tabpanel" aria-labelledby="motion-tab" hidden>
+            <p class="muted">Live input is the camera reading. Start and full set where motion begins and reaches its limit.</p>
+            <div class="table-scroll">
+              <table aria-label="Live input and motion settings in percent">
+                <thead><tr><th scope="col">Movement</th><th scope="col">Live %</th><th scope="col">Start %</th><th scope="col">Full %</th><th scope="col">Strength %</th><th scope="col">Speed %</th></tr></thead>
+                <tbody id="motion-rows"></tbody>
+              </table>
+            </div>
+            <div class="button-row">
+              <button id="apply-motion" class="primary" disabled>Apply motion settings</button>
+              <button id="motion-defaults" disabled>Defaults</button>
+            </div>
+            <p id="motion-message" class="message" role="status" hidden></p>
+          </section>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <main id="byte-view" class="byte-view" role="tabpanel" aria-labelledby="byte-tab" hidden>
+    <div id="byte-surface">
+      <p id="byte-message" class="message" role="status" hidden></p>
+    </div>
+  </main>
+</body>
+</html>

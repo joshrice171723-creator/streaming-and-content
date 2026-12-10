@@ -1,0 +1,29 @@
+{
+  "sourceCanvas": [
+    1672,
+    941
+  ],
+  "draftOffsetSamplesFrom": [
+    0,
+    -1
+  ],
+  "meanRgbError": 3.203,
+  "changedPixels": 227259,
+  "patchPixels": 235890,
+  "chairOpaquePixels": 188342,
+  "heldOutUpholsteryPixels": 22791,
+  "proof": {
+    "left": [
+      0,
+      0
+    ],
+    "right": [
+      -32,
+      0
+    ]
+  },
+  "sourceHashes": [
+    "67c2efc130e8c945d7bc473f17e0895d3770721e7e3717d9b00494647c9a73ba",
+    "95555c13866457a3496350a339078c95cbf9a33ac34c60962675b90d63dad79c"
+  ]
+}

@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Raccoon Private Preview</title>
+  <link rel="stylesheet" href="/preview.css">
+  <script type="importmap">
+    { "imports": { "three": "/three/build/three.module.js" } }
+  </script>
+</head>
+<body>
+  <main id="stage" aria-label="Raccoon avatar">
+    <p id="load" role="status">Loading avatar</p>
+  </main>
+  <aside id="controls">
+    <h1>Raccoon Private Preview</h1>
+    <p id="tracking" role="status">Connecting to tracker</p>
+    <p id="frame-rate"></p>
+    <div class="toolbar" aria-label="Camera controls">
+      <button id="start" type="button">Start camera</button>
+      <button id="calibrate" type="button">Calibrate</button>
+      <button id="stop" type="button">Stop camera</button>
+    </div>
+    <p class="instruction">Face the camera with your shoulders visible. Hold still while calibration runs.</p>
+    <label><input id="demo" type="checkbox"> Test motion without camera</label>
+    <label>Top
+      <select id="top"><option>Hoodie</option><option>Crewneck</option><option>Off</option></select>
+    </label>
+    <label>Headset
+      <select id="headset">
+        <option value="Headset_Teal">Teal</option><option value="Headset_B">Burgundy</option><option>Off</option>
+      </select>
+    </label>
+    <div class="outfit">
+      <label><input id="vest" type="checkbox" checked> Vest</label>
+      <label><input id="goggles" type="checkbox" checked> Goggles</label>
+      <label><input id="pants" type="checkbox" checked> Cargo pants</label>
+      <label><input id="gloves" type="checkbox" checked> Gloves</label>
+    </div>
+    <p id="error" role="alert"></p>
+  </aside>
+  <script type="module" src="/viewer.mjs"></script>
+</body>
+</html>
+

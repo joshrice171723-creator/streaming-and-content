@@ -1,0 +1,83 @@
+{
+  "source": "raccoon-wardrobe-headset-multiview.fbx",
+  "meshes": [
+    {
+      "name": "Mesh_0",
+      "vertices": 25002,
+      "polygons": 50000,
+      "face_edges": {
+        "3": 50000
+      },
+      "bounds": [
+        [
+          -0.46726,
+          -0.42833,
+          -0.0
+        ],
+        [
+          0.49476,
+          0.18727,
+          0.84655
+        ]
+      ],
+      "transform": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          -1.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "uv": [],
+      "materials": [],
+      "components": 1,
+      "largest_components": [
+        {
+          "vertices": 25002,
+          "bounds": [
+            [
+              -0.46726,
+              -0.42833,
+              -0.0
+            ],
+            [
+              0.49476,
+              0.18727,
+              0.84655
+            ]
+          ]
+        }
+      ],
+      "armatures": [],
+      "groups": [],
+      "unweighted": 25002,
+      "shape_keys": []
+    }
+  ],
+  "materials": {},
+  "armatures": [],
+  "actions": [],
+  "reference_axis": [
+    0.0,
+    -1.0,
+    0.0
+  ]
+}

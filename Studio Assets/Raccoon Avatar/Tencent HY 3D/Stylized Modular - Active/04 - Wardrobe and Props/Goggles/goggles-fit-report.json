@@ -1,0 +1,50 @@
+{
+  "source": "raccoon-wardrobe-goggles-multiview.fbx",
+  "body_reference": "raccoon-slim-retopo-quads.fbx",
+  "uniform_scale": 0.32,
+  "translation": [
+    0.0,
+    -0.1120000034570694,
+    0.9430000185966492
+  ],
+  "anchor_position": [
+    0.0,
+    0.0,
+    0.9449999928474426
+  ],
+  "lens_face_counts": [
+    947,
+    909,
+    900,
+    936
+  ],
+  "rigid_turn_degrees": 40,
+  "maximum_distance_error": 5.9154125903182475e-09,
+  "lens_world_centers": [
+    [
+      -0.08831999450922012,
+      -0.17599999904632568,
+      0.9897199869155884
+    ],
+    [
+      -0.02911999821662903,
+      -0.17599999904632568,
+      0.9897199869155884
+    ],
+    [
+      0.029759999364614487,
+      -0.17599999904632568,
+      0.9897199869155884
+    ],
+    [
+      0.08895999938249588,
+      -0.17599999904632568,
+      0.9897199869155884
+    ]
+  ],
+  "notes": [
+    "Candidate uses flat procedural materials.",
+    "Actual body head bone must own GogglesAnchor during integration.",
+    "Fit preview includes clay body reference only."
+  ]
+}

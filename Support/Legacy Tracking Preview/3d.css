@@ -1,0 +1,23 @@
+* { box-sizing: border-box; }
+html, body {
+  margin: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: #141c24;
+}
+html[data-output], html[data-output] body { background: transparent; }
+html[data-output][data-chroma], html[data-output][data-chroma] body { background: #00ff00; }
+
+#stage {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
+#stage canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+}

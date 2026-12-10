@@ -1,0 +1,24 @@
+{
+  "source": "raccoon-wardrobe-headset-multiview.fbx",
+  "head_anchor": [
+    0,
+    0.01,
+    0.9
+  ],
+  "fit_transform": {
+    "scale": [
+      0.5,
+      0.48,
+      0.38
+    ],
+    "translation": [
+      -0.006875,
+      0.035,
+      0.79
+    ],
+    "microphone_forward": 0.13
+  },
+  "status": "candidate awaiting visual fit review",
+  "vertices": 25002,
+  "faces": 50000
+}

@@ -1,0 +1,82 @@
+{
+  "camera_canvas_px": [
+    1672,
+    941
+  ],
+  "pixels_per_meter": 600,
+  "sampled_frames": 216,
+  "mic_component_count": 24,
+  "tracked_lower_face_triangle_count": 294,
+  "criterion": "Minimize Euclidean pixel displacement to the left or down. Require 6 px clearance from projected lower jaw, nose/lip assets, whiskers and eyes throughout existing authored animation.",
+  "chosen": {
+    "left_px": 1,
+    "down_px": 67,
+    "min_clearance_px": 6.0
+  },
+  "core_only_without_whiskers": {
+    "left_px": 0,
+    "down_px": 67,
+    "min_clearance_px": 6.0
+  },
+  "smallest_collision_free_without_safety_margin": {
+    "left_px": 0,
+    "down_px": 62,
+    "min_clearance_px": 1.0
+  },
+  "per_frame_samples": [
+    {
+      "frame": 1,
+      "seconds": 0.0,
+      "muzzle_and_whisker_pixels_covered_before": 938,
+      "muzzle_and_whisker_pixels_covered_after": 0,
+      "eyes_covered_before": 0,
+      "eyes_covered_after": 0,
+      "after_gap_px": 34.0
+    },
+    {
+      "frame": 47,
+      "seconds": 2.556,
+      "muzzle_and_whisker_pixels_covered_before": 52,
+      "muzzle_and_whisker_pixels_covered_after": 0,
+      "eyes_covered_before": 0,
+      "eyes_covered_after": 0,
+      "after_gap_px": 32.76
+    },
+    {
+      "frame": 86,
+      "seconds": 4.722,
+      "muzzle_and_whisker_pixels_covered_before": 3200,
+      "muzzle_and_whisker_pixels_covered_after": 0,
+      "eyes_covered_before": 0,
+      "eyes_covered_after": 0,
+      "after_gap_px": 6.0
+    },
+    {
+      "frame": 138,
+      "seconds": 7.611,
+      "muzzle_and_whisker_pixels_covered_before": 1547,
+      "muzzle_and_whisker_pixels_covered_after": 0,
+      "eyes_covered_before": 0,
+      "eyes_covered_after": 0,
+      "after_gap_px": 29.43
+    },
+    {
+      "frame": 186,
+      "seconds": 10.278,
+      "muzzle_and_whisker_pixels_covered_before": 938,
+      "muzzle_and_whisker_pixels_covered_after": 0,
+      "eyes_covered_before": 0,
+      "eyes_covered_after": 0,
+      "after_gap_px": 34.0
+    },
+    {
+      "frame": 216,
+      "seconds": 11.944,
+      "muzzle_and_whisker_pixels_covered_before": 938,
+      "muzzle_and_whisker_pixels_covered_after": 0,
+      "eyes_covered_before": 0,
+      "eyes_covered_after": 0,
+      "after_gap_px": 34.0
+    }
+  ]
+}

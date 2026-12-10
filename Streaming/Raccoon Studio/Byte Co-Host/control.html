@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><title>Byte controls</title>
+<style>
+body{font:16px system-ui;max-width:46rem;margin:4rem auto;padding:0 1rem;background:#102326;color:#eafafa}
+h1{color:#ffbb78} button,input{font:inherit;margin:.25rem;padding:.6rem} input{width:75%}
+section{margin:1rem 0} #status{background:#18363b;padding:1rem;border-radius:.5rem}
+</style>
+<h1>Byte co-host</h1>
+<p>Private controls. Byte's voice plays only through the separate OBS browser source.</p>
+<section><button data-action="demo">Test voice (scripted)</button><button data-action="mute">Mute / stop</button><button data-action="unmute">Unmute</button></section>
+<section><input id="line" placeholder="Say something to Byte" maxlength="300"><button data-action="text">Send</button></section>
+<section><button data-action="mic">Listen once</button><button data-action="game-mic">Listen + look at game</button><button data-action="game">Comment on game once</button></section>
+<section><button data-action="watch">Start automatic comments</button><button data-action="stop-watch">Stop automatic comments</button></section>
+<p id="status" role="status">Connecting...</p><p id="error" role="alert"></p>
+<script>
+const token = '__TOKEN__';
+const statusField = document.querySelector('#status');
+const errorField = document.querySelector('#error');
+const line = document.querySelector('#line');
+const headers = {'Content-Type':'application/json','x-byte-token':token};
+async function command(action) {
+    try {
+        const response = await fetch('/command', {method:'POST',headers,body:JSON.stringify({action,text:line.value})});
+        errorField.textContent = response.ok ? '' : (await response.json()).error || 'Action not accepted.';
+        if (response.ok && action === 'text') line.value = '';
+    } catch { errorField.textContent = 'Byte is offline.'; }
+}
+for (const button of document.querySelectorAll('button')) button.addEventListener('click', () => command(button.dataset.action));
+line.addEventListener('keydown', event => { if(event.key === 'Enter') command('text'); });
+async function refresh() {
+    try {
+        const response = await fetch('/control-state', {headers});
+        if (!response.ok) throw Error();
+        const state = await response.json();
+        statusField.textContent = state.phase + ' · ' + (state.model ? state.backend + ' / ' + state.model : 'No local AI model configured') + ' · Auto ' + (state.watch ? 'ON' : 'OFF') + ' · ' + state.status;
+    } catch { statusField.textContent = 'Reload this page after restarting Byte.'; }
+    setTimeout(refresh,400);
+}
+refresh();
+</script></html>

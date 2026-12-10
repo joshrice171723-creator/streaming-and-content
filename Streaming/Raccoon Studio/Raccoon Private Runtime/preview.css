@@ -1,0 +1,30 @@
+:root {
+  color-scheme: dark;
+  font-family: "Segoe UI", sans-serif;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: #101517; color: #edf2ef; }
+#stage { position: fixed; inset: 0 325px 0 0; background: radial-gradient(#263735, #111819 76%); }
+#stage canvas { display: block; width: 100%; height: 100%; }
+#load { position: absolute; z-index: 1; left: 50%; top: 44%; transform: translateX(-50%); }
+#controls { position: fixed; top: 0; right: 0; bottom: 0; width: 325px; padding: 24px 20px; overflow: auto; }
+h1 { font-size: 19px; margin: 0 0 22px; }
+p { font-size: 13px; color: #c0cfca; line-height: 1.5; }
+.toolbar, .outfit { display: flex; flex-wrap: wrap; gap: 7px; }
+button, select { color: inherit; background: #23332f; border: 1px solid #50655e; padding: 7px; border-radius: 4px; }
+button { cursor: pointer; }
+button:disabled { opacity: .5; cursor: default; }
+label { display: block; margin: 12px 0; font-size: 14px; }
+label select { margin-left: 7px; }
+.outfit { gap: 0 12px; }
+.outfit label { margin: 5px 0; }
+#error { color: #ffb7a2; }
+.capture { background: transparent; }
+.capture #controls { display: none; }
+.capture #stage { inset: 0; background: transparent; }
+.capture #load { display: none; }
+@media (max-width: 720px) {
+  #stage { inset: 0 0 44% 0; }
+  #controls { top: 56%; width: 100%; padding: 12px; }
+}
+

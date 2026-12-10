@@ -1,0 +1,479 @@
+{
+  "name": "Raccoon Studio - V06 Earlier Set (Private)",
+  "version": 2,
+  "resolution": {
+    "x": 1920,
+    "y": 1080
+  },
+  "current_scene": "Studio Desk",
+  "current_program_scene": "Studio Desk",
+  "scene_order": [
+    {
+      "name": "Studio Desk"
+    },
+    {
+      "name": "Gameplay Focus"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Monitor standby",
+      "uuid": "a080e9cb-717b-4ff1-aee0-061867e8baca",
+      "id": "image_source",
+      "versioned_id": "image_source",
+      "settings": {
+        "file": "C:\\Users\\joshr\\Desktop\\Streaming & Content\\Streaming\\Raccoon Studio\\Final OBS Setup\\Review\\V06 - Private Studio\\Monitor Standby.png",
+        "unload": false
+      },
+      "mixers": 0,
+      "sync": 0,
+      "flags": 0,
+      "volume": 1,
+      "balance": 0.5,
+      "enabled": true,
+      "muted": true,
+      "hotkeys": {},
+      "monitoring_type": 0,
+      "private_settings": {}
+    },
+    {
+      "name": "Game Capture",
+      "uuid": "cd7d3428-6b41-4027-b896-1137e87b8c48",
+      "id": "game_capture",
+      "versioned_id": "game_capture",
+      "settings": {
+        "capture_mode": "window",
+        "capture_audio": false,
+        "capture_cursor": false,
+        "limit_framerate": true,
+        "priority": 0
+      },
+      "mixers": 0,
+      "sync": 0,
+      "flags": 0,
+      "volume": 1,
+      "balance": 0.5,
+      "enabled": true,
+      "muted": true,
+      "hotkeys": {},
+      "monitoring_type": 0,
+      "private_settings": {}
+    },
+    {
+      "name": "Restored set",
+      "uuid": "d8796c17-e9a7-42df-a234-f55ff3626fb6",
+      "id": "image_source",
+      "versioned_id": "image_source",
+      "settings": {
+        "file": "C:\\Users\\joshr\\Desktop\\Streaming & Content\\Streaming\\Raccoon Studio\\Final OBS Setup\\Review\\V06 - Private Studio\\Restored Set - Monitor Cutout.png",
+        "unload": false
+      },
+      "mixers": 0,
+      "sync": 0,
+      "flags": 0,
+      "volume": 1,
+      "balance": 0.5,
+      "enabled": true,
+      "muted": true,
+      "hotkeys": {},
+      "monitoring_type": 0,
+      "private_settings": {}
+    },
+    {
+      "name": "V06 seated viewer and microphone",
+      "uuid": "90b70a3d-524b-47c6-8abb-0f56f0b8eb7d",
+      "id": "browser_source",
+      "versioned_id": "browser_source",
+      "settings": {
+        "url": "http://127.0.0.1:17860/capture",
+        "width": 1280,
+        "height": 720,
+        "fps": 30,
+        "fps_custom": true,
+        "is_local_file": false,
+        "shutdown": true,
+        "restart_when_active": false,
+        "reroute_audio": false,
+        "webpage_control_level": 0
+      },
+      "mixers": 0,
+      "sync": 0,
+      "flags": 0,
+      "volume": 1,
+      "balance": 0.5,
+      "enabled": true,
+      "muted": true,
+      "hotkeys": {},
+      "monitoring_type": 0,
+      "private_settings": {}
+    },
+    {
+      "name": "Orange Byte",
+      "uuid": "2c7986d2-1a23-4d2a-be61-f868ac965ab0",
+      "id": "browser_source",
+      "versioned_id": "browser_source",
+      "settings": {
+        "url": "http://127.0.0.1:17860/byte",
+        "width": 1280,
+        "height": 720,
+        "fps": 30,
+        "fps_custom": true,
+        "is_local_file": false,
+        "shutdown": true,
+        "restart_when_active": false,
+        "reroute_audio": false,
+        "webpage_control_level": 0
+      },
+      "mixers": 0,
+      "sync": 0,
+      "flags": 0,
+      "volume": 1,
+      "balance": 0.5,
+      "enabled": true,
+      "muted": true,
+      "hotkeys": {},
+      "monitoring_type": 0,
+      "private_settings": {}
+    },
+    {
+      "name": "Studio Desk",
+      "uuid": "1c6908f5-4895-4881-83de-3c5aea57dc90",
+      "id": "scene",
+      "versioned_id": "scene",
+      "settings": {
+        "id_counter": 5,
+        "custom_size": false,
+        "items": [
+          {
+            "name": "Monitor standby",
+            "source_uuid": "a080e9cb-717b-4ff1-aee0-061867e8baca",
+            "id": 1,
+            "visible": true,
+            "locked": true,
+            "rot": 0,
+            "scale_ref": {
+              "x": 1920,
+              "y": 1080
+            },
+            "align": 5,
+            "bounds_type": 1,
+            "bounds_align": 0,
+            "bounds_crop": false,
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 0,
+            "crop_bottom": 0,
+            "pos": {
+              "x": 840.5741626794259,
+              "y": 40.17003188097768
+            },
+            "pos_rel": {
+              "x": -0.22115895800106322,
+              "y": -0.9256110520722636
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "scale_rel": {
+              "x": 1,
+              "y": 1
+            },
+            "bounds": {
+              "x": 1047.2727272727273,
+              "y": 641.5727948990435
+            },
+            "bounds_rel": {
+              "x": 1.9393939393939394,
+              "y": 1.188097768331562
+            },
+            "scale_filter": "bicubic",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "private_settings": {}
+          },
+          {
+            "name": "Game Capture",
+            "source_uuid": "cd7d3428-6b41-4027-b896-1137e87b8c48",
+            "id": 2,
+            "visible": true,
+            "locked": true,
+            "rot": 0,
+            "scale_ref": {
+              "x": 1920,
+              "y": 1080
+            },
+            "align": 5,
+            "bounds_type": 1,
+            "bounds_align": 0,
+            "bounds_crop": false,
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 0,
+            "crop_bottom": 0,
+            "pos": {
+              "x": 840.5741626794259,
+              "y": 40.17003188097768
+            },
+            "pos_rel": {
+              "x": -0.22115895800106322,
+              "y": -0.9256110520722636
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "scale_rel": {
+              "x": 1,
+              "y": 1
+            },
+            "bounds": {
+              "x": 1047.2727272727273,
+              "y": 641.5727948990435
+            },
+            "bounds_rel": {
+              "x": 1.9393939393939394,
+              "y": 1.188097768331562
+            },
+            "scale_filter": "bicubic",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "private_settings": {}
+          },
+          {
+            "name": "Restored set",
+            "source_uuid": "d8796c17-e9a7-42df-a234-f55ff3626fb6",
+            "id": 3,
+            "visible": true,
+            "locked": true,
+            "rot": 0,
+            "scale_ref": {
+              "x": 1920,
+              "y": 1080
+            },
+            "align": 5,
+            "bounds_type": 1,
+            "bounds_align": 0,
+            "bounds_crop": false,
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 0,
+            "crop_bottom": 0,
+            "pos": {
+              "x": 0,
+              "y": 0
+            },
+            "pos_rel": {
+              "x": -1.7777777777777777,
+              "y": -1
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "scale_rel": {
+              "x": 1,
+              "y": 1
+            },
+            "bounds": {
+              "x": 1920,
+              "y": 1080
+            },
+            "bounds_rel": {
+              "x": 3.5555555555555554,
+              "y": 2
+            },
+            "scale_filter": "bicubic",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "private_settings": {}
+          },
+          {
+            "name": "V06 seated viewer and microphone",
+            "source_uuid": "90b70a3d-524b-47c6-8abb-0f56f0b8eb7d",
+            "id": 4,
+            "visible": true,
+            "locked": true,
+            "rot": 0,
+            "scale_ref": {
+              "x": 1920,
+              "y": 1080
+            },
+            "align": 5,
+            "bounds_type": 1,
+            "bounds_align": 0,
+            "bounds_crop": false,
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 0,
+            "crop_bottom": 0,
+            "pos": {
+              "x": 0,
+              "y": 0
+            },
+            "pos_rel": {
+              "x": -1.7777777777777777,
+              "y": -1
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "scale_rel": {
+              "x": 1,
+              "y": 1
+            },
+            "bounds": {
+              "x": 1920,
+              "y": 1080
+            },
+            "bounds_rel": {
+              "x": 3.5555555555555554,
+              "y": 2
+            },
+            "scale_filter": "bicubic",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "private_settings": {}
+          },
+          {
+            "name": "Orange Byte",
+            "source_uuid": "2c7986d2-1a23-4d2a-be61-f868ac965ab0",
+            "id": 5,
+            "visible": true,
+            "locked": true,
+            "rot": 0,
+            "scale_ref": {
+              "x": 1920,
+              "y": 1080
+            },
+            "align": 5,
+            "bounds_type": 1,
+            "bounds_align": 0,
+            "bounds_crop": false,
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 0,
+            "crop_bottom": 0,
+            "pos": {
+              "x": 0,
+              "y": 0
+            },
+            "pos_rel": {
+              "x": -1.7777777777777777,
+              "y": -1
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "scale_rel": {
+              "x": 1,
+              "y": 1
+            },
+            "bounds": {
+              "x": 1920,
+              "y": 1080
+            },
+            "bounds_rel": {
+              "x": 3.5555555555555554,
+              "y": 2
+            },
+            "scale_filter": "bicubic",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "private_settings": {}
+          }
+        ]
+      },
+      "mixers": 0,
+      "sync": 0,
+      "flags": 0,
+      "volume": 1,
+      "balance": 0.5,
+      "enabled": true,
+      "muted": true,
+      "hotkeys": {},
+      "monitoring_type": 0,
+      "private_settings": {}
+    },
+    {
+      "name": "Gameplay Focus",
+      "uuid": "51e1784e-29a0-47e6-9b3c-92f2e3d2ad84",
+      "id": "scene",
+      "versioned_id": "scene",
+      "settings": {
+        "id_counter": 1,
+        "custom_size": false,
+        "items": [
+          {
+            "name": "Game Capture",
+            "source_uuid": "cd7d3428-6b41-4027-b896-1137e87b8c48",
+            "id": 1,
+            "visible": true,
+            "locked": true,
+            "rot": 0,
+            "scale_ref": {
+              "x": 1920,
+              "y": 1080
+            },
+            "align": 5,
+            "bounds_type": 2,
+            "bounds_align": 0,
+            "bounds_crop": false,
+            "crop_left": 0,
+            "crop_top": 0,
+            "crop_right": 0,
+            "crop_bottom": 0,
+            "pos": {
+              "x": 0,
+              "y": 0
+            },
+            "pos_rel": {
+              "x": -1.7777777777777777,
+              "y": -1
+            },
+            "scale": {
+              "x": 1,
+              "y": 1
+            },
+            "scale_rel": {
+              "x": 1,
+              "y": 1
+            },
+            "bounds": {
+              "x": 1920,
+              "y": 1080
+            },
+            "bounds_rel": {
+              "x": 3.5555555555555554,
+              "y": 2
+            },
+            "scale_filter": "bicubic",
+            "blend_method": "default",
+            "blend_type": "normal",
+            "private_settings": {}
+          }
+        ]
+      },
+      "mixers": 0,
+      "sync": 0,
+      "flags": 0,
+      "volume": 1,
+      "balance": 0.5,
+      "enabled": true,
+      "muted": true,
+      "hotkeys": {},
+      "monitoring_type": 0,
+      "private_settings": {}
+    }
+  ],
+  "groups": [],
+  "canvases": [],
+  "current_transition": "Fade",
+  "transition_duration": 250,
+  "transitions": [],
+  "quick_transitions": [],
+  "modules": {},
+  "saved_projectors": []
+}

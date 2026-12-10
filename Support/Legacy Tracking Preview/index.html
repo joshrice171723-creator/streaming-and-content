@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Boromar Live2D Studio</title>
+  <link rel="stylesheet" href="/preview.css">
+  <script defer src="/vendor/pixi.js"></script>
+  <script defer src="/vendor/cubism.js"></script>
+  <script defer src="/vendor/live2d.js"></script>
+  <script type="module" src="/preview.mjs"></script>
+</head>
+<body>
+  <main>
+    <section id="stage" aria-label="Avatar preview"></section>
+    <section class="controls" aria-labelledby="title">
+      <header>
+        <h1 id="title">Boromar</h1>
+        <p id="status" role="status">Loading model…</p>
+      </header>
+      <div class="buttons">
+        <button type="button" id="camera" disabled>Start camera</button>
+        <button type="button" id="calibrate" disabled>Calibrate neutral pose</button>
+      </div>
+      <label class="microphone"><input type="checkbox" id="microphone" checked disabled> Microphone assist</label>
+      <p id="motion-status" role="status"></p>
+      <meter id="voice-level" min="-70" max="0" low="-53" high="-8" optimum="-22" value="-70" aria-label="Microphone level"></meter>
+      <details open>
+        <summary>Tracking</summary>
+        <div class="settings-grid">
+          <label for="turnRange">Head turn to full profile</label><output for="turnRange"></output>
+          <input id="turnRange" type="range" min="30" max="65" value="45">
+          <label for="swivelRange">Chair turn to full profile</label><output for="swivelRange"></output>
+          <input id="swivelRange" type="range" min="30" max="65" value="45">
+          <label for="smoothing">Movement smoothing</label><output for="smoothing"></output>
+          <input id="smoothing" type="range" min="0" max="1" step=".05" value=".45">
+          <label for="headMovementScale">Head movement</label><output for="headMovementScale"></output>
+          <input id="headMovementScale" type="range" min="0" max="1" step=".05" value="1">
+          <label for="bodyMovementScale">Body movement</label><output for="bodyMovementScale"></output>
+          <input id="bodyMovementScale" type="range" min="0" max="1" step=".05" value="1">
+          <label for="lipGain">Lip sync gain</label><output for="lipGain"></output>
+          <input id="lipGain" type="range" min=".45" max="2" step=".05" value="1">
+          <label for="noiseGate">Microphone noise gate</label><output for="noiseGate"></output>
+          <input id="noiseGate" type="range" min="-65" max="-20" value="-48">
+        </div>
+        <div class="toggles">
+          <label><input id="mirror" type="checkbox" checked> Mirror motion</label>
+          <label><input id="linkBlinks" type="checkbox"> Link blinks</label>
+          <label><input id="cleanFrontMode" type="checkbox" checked> Smooth front 2.5D mode (no turn seams)</label>
+          <label><input id="trackShoulders" type="checkbox"> Track physical shoulders (extra CPU)</label>
+        </div>
+      </details>
+      <details>
+        <summary>Head &amp; Neck Anchoring</summary>
+        <div class="settings-grid">
+          <label for="bodyFollowRatioX">Shoulder follow · turn</label><output for="bodyFollowRatioX"></output>
+          <input id="bodyFollowRatioX" type="range" min="0" max=".60" step=".01" value=".30">
+          <label for="bodyFollowRatioY">Shoulder follow · tilt up and down</label><output for="bodyFollowRatioY"></output>
+          <input id="bodyFollowRatioY" type="range" min="0" max=".60" step=".01" value=".30">
+          <label for="bodyFollowRatioZ">Shoulder follow · side tilt</label><output for="bodyFollowRatioZ"></output>
+          <input id="bodyFollowRatioZ" type="range" min="0" max=".60" step=".01" value=".30">
+          <label for="headTurnMaxX">Front rig turn limit</label><output for="headTurnMaxX"></output>
+          <input id="headTurnMaxX" type="range" min="15" max="30" value="24">
+          <label for="headTurnMaxY">Look up and down limit</label><output for="headTurnMaxY"></output>
+          <input id="headTurnMaxY" type="range" min="15" max="30" value="24">
+          <label for="headCenterCompensationX">Turn center compensation</label><output for="headCenterCompensationX"></output>
+          <input id="headCenterCompensationX" type="range" min="-20" max="20" value="0">
+        </div>
+      </details>
+      <details>
+        <summary>Expressions</summary>
+        <label class="inline"><input id="globalHotkeys" type="checkbox" checked> Enable hotkeys while gaming</label>
+        <p id="hotkey-status"></p>
+        <div id="expressions" class="bindings"></div>
+      </details>
+      <details>
+        <summary>Framing and OBS output</summary>
+        <div id="presets" class="buttons"></div>
+        <p>Scroll to zoom. Drag to reposition.</p>
+        <div class="buttons">
+          <a class="output" href="/?stream=1" target="_blank" rel="noopener">Transparent</a>
+          <a class="output" href="/?stream=1&amp;chroma" target="_blank" rel="noopener">Green screen</a>
+          <a class="output" href="/chibi?output" target="_blank" rel="noopener">Boromar Chibi</a>
+        </div>
+      </details>
+      <details>
+        <summary>Model and settings</summary>
+        <p id="studio-result" role="status"></p>
+        <div class="buttons">
+          <button id="choose-model" type="button">Import model folder</button>
+          <input id="model-folder" type="file" webkitdirectory multiple hidden>
+          <button id="reload-model" type="button">Reload model</button>
+          <button id="restore-model" type="button">Use Ember rig</button>
+          <button id="export-settings" type="button">Export settings</button>
+          <button id="choose-settings" type="button">Import settings</button>
+          <input id="import-settings" type="file" accept=".json,application/json" hidden>
+        </div>
+        <p>Drop a Cubism export folder on the preview to load it.</p>
+      </details>
+      <details>
+        <summary>Pose and model parameters</summary>
+        <p>Stop the camera to pose Ember manually.</p>
+        <fieldset id="pose" disabled>
+          <legend>Pose controls</legend>
+          <div id="sliders"></div>
+          <button type="button" id="reset" disabled>Reset pose</button>
+        </fieldset>
+        <details id="inspector">
+          <summary>Model parameters</summary>
+          <div id="model-parameters"></div>
+        </details>
+      </details>
+    </section>
+  </main>
+</body>
+</html>

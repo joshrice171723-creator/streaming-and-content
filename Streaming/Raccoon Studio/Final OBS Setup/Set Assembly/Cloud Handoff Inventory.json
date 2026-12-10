@@ -1,0 +1,342 @@
+[
+  {
+    "relativePath": "Streaming/Raccoon Studio/Final OBS Setup/Review/Cloud Set Tests/Byte/Byte - Silent 3D Motion Check.mp4",
+    "bytes": 337256,
+    "sha256": "2d723a7e464d125ad95747c91ee4d9829be79934b30bf1b33a6012545d8d55ac"
+  },
+  {
+    "relativePath": "Streaming/Raccoon Studio/Final OBS Setup/Review/Cloud Set Tests/Byte/Wide Byte 3D - Gesture.png",
+    "bytes": 2068770,
+    "sha256": "d7c08293b6d5cd1e3dc0ec60f804346975aa4e9895ef447f93abe66e87f33666"
+  },
+  {
+    "relativePath": "Streaming/Raccoon Studio/Final OBS Setup/Review/Cloud Set Tests/Byte/Wide Byte 3D - Idle.png",
+    "bytes": 2075497,
+    "sha256": "dcadf48df877de88daf8c876a6db41342407c73728a7434bd1e1556783b84590"
+  },
+  {
+    "relativePath": "Streaming/Raccoon Studio/Final OBS Setup/Review/Cloud Set Tests/Byte/Wide Byte Test - Idle.png",
+    "bytes": 2080195,
+    "sha256": "30ed736b55ff893ed622f54901a189ea042356d02e7b4bc50b68e6aa0954460b"
+  },
+  {
+    "relativePath": "Streaming/Raccoon Studio/Final OBS Setup/Review/Cloud Set Tests/Byte/Wide Byte Test - Reactive Sample.png",
+    "bytes": 2078129,
+    "sha256": "5d4834825fa4ed348a260e60a878fd6a71e0487dfd339feda23b4ba23d54d612"
+  },
+  {
+    "relativePath": "Streaming/Raccoon Studio/Final OBS Setup/Review/Cloud Set Tests/Old Rig - Stand-In Only/Decoded Motion Checks.json",
+    "bytes": 296,
+    "sha256": "578bee08ff46471bf8c62f01adc9014890c31384e98bbd06df7f56d11d3d3393"
+  },
+  {
+    "relativePath": "Streaming/Raccoon Studio/Final OBS Setup/Review/Cloud Set Tests/Old Rig - Stand-In Only/Mic Clearance Measurements.json",
+    "bytes": 2238,
+    "sha256": "0f1d1f9d01ff3fb1dd1aeab98548cd68bc1cf54549f278461c44e4113a2657c5"
+  },
+  {
+    "relativePath": "Streaming/Raccoon Studio/Final OBS Setup/Review/Cloud Set Tests/Old Rig - Stand-In Only/Older Raccoon - Chair Motion Handoff.txt",
+    "bytes": 2532,
+    "sha256": "5a0888084df6b6c1aa78d9bceff7f262e7ae2e0460ba10edb9034fe8eed93425"
+  },
+  {
+    "relativePath": "Streaming/Raccoon Studio/Final OBS Setup/Review/Cloud Set Tests/Old Rig - Stand-In Only/Older Raccoon - Chair Motion Measures.json",
+    "bytes": 121080,
+    "sha256": "91de88e065f5b136e8f8d094d93bb98c6312677c39ec90ca8c5f45e5fa219aaa"
+  },
+  {
+    "relativePath": "Streaming/Raccoon Studio/Final OBS Setup/Review/Cloud Set Tests/Old Rig - Stand-In Only/Older Raccoon - Chair Motion Replay.blend",
+    "bytes": 16022720,
+    "sha256": "d39e7ed1a69fb811ce335a4b00b7d6540d49a0186c276bfc907ebef36d440134"
+  },
+  {
+    "relativePath": "Streaming/Raccoon Studio/Final OBS Setup/Review/Cloud Set Tests/Old Rig - Stand-In Only/Older Raccoon - Mic Clearance Handoff.txt",
+    "bytes": 1999,
+    "sha256": "ee1ea79ae7a6a97f111a01f0ace17de76d8103c077d735df2a5f523b2cc815a8"
+  },
+  {
+    "relativePath": "Streaming/Raccoon Studio/Final OBS Setup/Review/Cloud Set Tests/Old Rig - Stand-In Only/Older Raccoon - Mic Clearance Replay.blend",
+    "bytes": 16026084,
+    "sha256": "3f75df3ff8452f304a6ec8c45d5e797914c46839c52aa38d8e77182ad08ef0ce"
+  },
+  {
+    "relativePath": "Streaming/Raccoon Studio/Final OBS Setup/Review/Cloud Set Tests/Old Rig - Stand-In Only/QA Older Rig - Desk and Paw Contact.png",
+    "bytes": 2173434,
+    "sha256": "d06409bd5f0e2f6c2a356fca9970bd779826a016843e44bb90fc5ac12c99440f"
+  },
+  {
+    "relativePath": "Streaming/Raccoon Studio/Final OBS Setup/Review/Cloud Set Tests/Old Rig - Stand-In Only/Raccoon Stand-In - 12s Muted Chair Motion.mp4",
+    "bytes": 1353768,
+    "sha256": "214e186c14c2299a3d656f0e8e3e87762e4cc32f1d26f6e0a333867998692809"
+  },
+  {
+    "relativePath": "Streaming/Raccoon Studio/Final OBS Setup/Review/Cloud Set Tests/Old Rig - Stand-In Only/Raccoon Stand-In - Chair Movement Proof.png",
+    "bytes": 147318,
+    "sha256": "66f91290443149da765e7174256f7f0ee204d14e1a840cc2e39c1cbafe700870"
+  },
+  {
+    "relativePath": "Streaming/Raccoon Studio/Final OBS Setup/Review/Cloud Set Tests/Old Rig - Stand-In Only/Raccoon Stand-In - Decoded Motion Review.png",
+    "bytes": 3567530,
+    "sha256": "11f3ec25088f837b7279e146548cd7b525eadc0f2a7433719da3376b34ec2310"
+  },
+  {
+    "relativePath": "Streaming/Raccoon Studio/Final OBS Setup/Review/Cloud Set Tests/Old Rig - Stand-In Only/Raccoon Stand-In - Mic Clearance A-B.png",
+    "bytes": 1505322,
+    "sha256": "cac44e478fafe81dddc306b95871f4d824ce43234bd24b6d5577d631fe2ec15e"
+  },
+  {
+    "relativePath": "Streaming/Raccoon Studio/Final OBS Setup/Review/Cloud Set Tests/Old Rig - Stand-In Only/Raccoon Stand-In - Mouse Contact Proof.png",
+    "bytes": 2173645,
+    "sha256": "3540b67188a0a6cc7816f0c09228cc7b625226a3c12895f54650e11c38a5f04c"
+  },
+  {
+    "relativePath": "Streaming/Raccoon Studio/Final OBS Setup/Review/Cloud Set Tests/Old Rig - Stand-In Only/Raccoon Stand-In - Seat Fit Lab.blend",
+    "bytes": 15782380,
+    "sha256": "73ea60025a8f003d5a07c9b7067107432c3e182fbfd6d552d551b8d0134c62e8"
+  },
+  {
+    "relativePath": "Streaming/Raccoon Studio/Final OBS Setup/Review/Cloud Set Tests/Preview - Detached Boom on Neutral.png",
+    "bytes": 64781,
+    "sha256": "5eb26eeab2539fe3a9fd93eafe03a3c03713791e06df8edfff993e51090779be"
+  },
+  {
+    "relativePath": "Streaming/Raccoon Studio/Final OBS Setup/Review/Cloud Set Tests/Preview - Left Decor on Neutral.png",
+    "bytes": 1399873,
+    "sha256": "b1a004a9a8a82cc61633da90aa89e42d52aef13efc3a47018d9d7df24a1bca2c"
+  },
+  {
+    "relativePath": "Streaming/Raccoon Studio/Final OBS Setup/Review/Cloud Set Tests/Wide Set - Modular Assembly Preview.png",
+    "bytes": 2908661,
+    "sha256": "4f508b7bc3dffcc15e075c99627830a72d7033df49750ae7b80ec5b318e89672"
+  },
+  {
+    "relativePath": "Streaming/Raccoon Studio/Final OBS Setup/Review/Cloud Set Tests/Wide Studio - Cloud Design Preview.png",
+    "bytes": 2080421,
+    "sha256": "9a208885d8f75ec6c62053174fe3f8e42fa5039b2ed7785c1cca20162e7a3c8d"
+  },
+  {
+    "relativePath": "Streaming/Raccoon Studio/Final OBS Setup/Review/Cloud Set Tests/Wide Studio - Monitor Alignment QC.png",
+    "bytes": 1320387,
+    "sha256": "81279e2fea1e92400845c244be8dda1413c14ad0014f22331511a2313cb2e0f8"
+  },
+  {
+    "relativePath": "Streaming/Raccoon Studio/Final OBS Setup/Review/Cloud Set Tests/Wide Studio - Production Quality Gates.md",
+    "bytes": 4953,
+    "sha256": "21b81788612a81ece71fa11c2c2ba705f476341122d81bc68537eb66977c4102"
+  },
+  {
+    "relativePath": "Streaming/Raccoon Studio/Final OBS Setup/Set Assembly/Wide Layer Order - Fit QA.md",
+    "bytes": 1115,
+    "sha256": "505de77998f70818d54aac8cac8d75b9f57692bc66eccc7e8c3fd5fb8b1812c7"
+  },
+  {
+    "relativePath": "Streaming/Raccoon Studio/Final OBS Setup/Set Assembly/Wide Set - Modular Assembly Review.blend",
+    "bytes": 5223008,
+    "sha256": "bb82e7768c85c8293f18c10a5ff0160f7734dc0877db2c019033412c308a7093"
+  },
+  {
+    "relativePath": "Streaming/Raccoon Studio/Final OBS Setup/Set Assembly/Wide Studio - Layered Fit Review.blend",
+    "bytes": 3339104,
+    "sha256": "b756bf7cf73dc5b117a8a15c5be307aca5d5cdf3306df66b7c7104b967bb2965"
+  },
+  {
+    "relativePath": "Streaming/Raccoon Studio/Final OBS Setup/Set Assembly/build_review.py",
+    "bytes": 4730,
+    "sha256": "442eb92152ee105c273143b090e8fd9d268d7dc7f1e7db7fde1bd4b1dda578a2"
+  },
+  {
+    "relativePath": "Studio Assets/Co-Host/Animations/Halo/Byte - Halo - Idle.png",
+    "bytes": 493671,
+    "sha256": "ea90b8969327b209d8eade4dd556e788bf7489c497c3dd4a7280797dfd1a9ee4"
+  },
+  {
+    "relativePath": "Studio Assets/Co-Host/Animations/Halo/Byte - Halo - Idle.svg",
+    "bytes": 27262,
+    "sha256": "3c2285c687578b38517ffcc1742d39c5b0a23f068b462bddeb764e2c5e65bacc"
+  },
+  {
+    "relativePath": "Studio Assets/Co-Host/Animations/Halo/Byte - Halo - Reactive Sample.png",
+    "bytes": 456880,
+    "sha256": "1cfd0c7dda6ffeea81add8ea68ba24677cbe77094f49ea62dc2155fbf9c0d69c"
+  },
+  {
+    "relativePath": "Studio Assets/Co-Host/Animations/Halo/Byte - Halo - Reactive Sample.svg",
+    "bytes": 27266,
+    "sha256": "59ffa8159de73e03a98c2900348239aabb90c9416119009afa79b0ed67f6510c"
+  },
+  {
+    "relativePath": "Studio Assets/Co-Host/Screen Faces/Reference Match - Wide/Byte - Face - Blink.png",
+    "bytes": 46541,
+    "sha256": "048141dbf387700d080c1ec51641e998e025d78a94f154b644004126903e0367"
+  },
+  {
+    "relativePath": "Studio Assets/Co-Host/Screen Faces/Reference Match - Wide/Byte - Face - Blink.svg",
+    "bytes": 22263,
+    "sha256": "06ca82da9b7829220afbd9b484299dbedd08d720bd0e23018ef552bdaefdbcea"
+  },
+  {
+    "relativePath": "Studio Assets/Co-Host/Screen Faces/Reference Match - Wide/Byte - Face - Idle.png",
+    "bytes": 58242,
+    "sha256": "2c83ba77e6b8c219c67a0c205821fe67bcedc0ad4c625e6edcc224d794da583a"
+  },
+  {
+    "relativePath": "Studio Assets/Co-Host/Screen Faces/Reference Match - Wide/Byte - Face - Idle.svg",
+    "bytes": 43932,
+    "sha256": "2281d148e4f30c4219075d654a97e50a6e547c771660d7f5ae05ffe373aea8b3"
+  },
+  {
+    "relativePath": "Studio Assets/Co-Host/Screen Faces/Reference Match - Wide/Byte - Face - Listening.png",
+    "bytes": 64328,
+    "sha256": "48d3a161745f0bf45bf29b9f816dbe8e727a71100bcb1f11ea553274a394aeb4"
+  },
+  {
+    "relativePath": "Studio Assets/Co-Host/Screen Faces/Reference Match - Wide/Byte - Face - Listening.svg",
+    "bytes": 63375,
+    "sha256": "69a76e09026350cdc70ef4f88bd08a001a7a0778fb6051fc9fe9806a6fc513a2"
+  },
+  {
+    "relativePath": "Studio Assets/Co-Host/Screen Faces/Reference Match - Wide/Byte - Face - Speaking.png",
+    "bytes": 64772,
+    "sha256": "369167414579c193134f5f002696a70b1b86c42dda2cc4de48b030ce620bca91"
+  },
+  {
+    "relativePath": "Studio Assets/Co-Host/Screen Faces/Reference Match - Wide/Byte - Face - Speaking.svg",
+    "bytes": 53307,
+    "sha256": "d9e65949bfc541ab68b1d2e81d3ee6eac053f9253e90ae60826399eeba0702a1"
+  },
+  {
+    "relativePath": "Studio Assets/Co-Host/Shells/Reference Match - Wide/Byte - Articulated 3D V2.blend",
+    "bytes": 2939073,
+    "sha256": "7c588b8eab50cb4ddfada1844171a570873168e6f0f06e27a7656493f3adefe2"
+  },
+  {
+    "relativePath": "Studio Assets/Co-Host/Shells/Reference Match - Wide/Byte - Articulated 3D.blend",
+    "bytes": 2939073,
+    "sha256": "9c878f79a146b4b2c64412b388635ee78ba0f9752553e1115ad57629b08065f8"
+  },
+  {
+    "relativePath": "Studio Assets/Co-Host/Shells/Reference Match - Wide/Byte - CRT and Arms - Clean Glass.png",
+    "bytes": 675574,
+    "sha256": "37fa0c1a93009c4367df12dfbb284b8a0e9fb62abc599e9cbc82fd8118951f93"
+  },
+  {
+    "relativePath": "Studio Assets/Co-Host/Shells/Reference Match - Wide/Byte - Ringless CRT and Arms.png",
+    "bytes": 702278,
+    "sha256": "633eebe5e1ca844a3c9b194ca6f90095cabe0f12ec7e47557536df18066687ad"
+  },
+  {
+    "relativePath": "Studio Assets/Co-Host/Shells/Reference Match - Wide/Byte Layer Placement.json",
+    "bytes": 394,
+    "sha256": "5892ea5ad5bfaaadef888796524ec146e47248888b53041ad434a4bb0c10ff53"
+  },
+  {
+    "relativePath": "Studio Assets/Co-Host/Shells/Reference Match - Wide/START HERE - Byte.md",
+    "bytes": 1457,
+    "sha256": "de5791671c040f8512d29644ad0eab5e5ffad4f8c16b33388235fccf8461badf"
+  },
+  {
+    "relativePath": "Studio Assets/Stage/Desk Props/Boom and Cable/Wide Studio - Boom Source Matte.svg",
+    "bytes": 1872,
+    "sha256": "ccbe2dabeece9740651848d42253e95d9eaeb0dfd40a1e7533ac172241e0bb96"
+  },
+  {
+    "relativePath": "Studio Assets/Stage/Desk Props/Boom and Cable/Wide Studio - Movable Boom and Cable.png",
+    "bytes": 1721438,
+    "sha256": "078964d06be90d9d502a0deb6b38d2aa469f51ab23066ab74206a6f106a445db"
+  },
+  {
+    "relativePath": "Studio Assets/Stage/Desk Props/Foreground/Wide Studio - Figurine Source Matte.svg",
+    "bytes": 1207,
+    "sha256": "ab150fdd2576d8b47f3757bbd79752c9fe0e14fc71170cd234549f1304087ded"
+  },
+  {
+    "relativePath": "Studio Assets/Stage/Desk Props/Foreground/Wide Studio - Foreground Figurine.png",
+    "bytes": 1719060,
+    "sha256": "1e10e722673d44abc3571108a2fe2c2ddacb11d9eabda6716842d0fe63717d1a"
+  },
+  {
+    "relativePath": "Studio Assets/Stage/Desk Props/Foreground/Wide Studio - Foreground Layers.md",
+    "bytes": 1514,
+    "sha256": "0cc2e18589214a9f44760f95f2f7ffc74b7af0d721203c0a7aaf7ff7e4cf9cf8"
+  },
+  {
+    "relativePath": "Studio Assets/Stage/Desk Props/Foreground/Wide Studio - Foreground Placement.json",
+    "bytes": 583,
+    "sha256": "b87582bdf20e18c367c331b79d7410692d289748cb0765678f5259419cda7aeb"
+  },
+  {
+    "relativePath": "Studio Assets/Stage/Desk Props/Foreground/Wide Studio - Foreground Plant.png",
+    "bytes": 1719646,
+    "sha256": "5d01b7d28d30d63f9020680a5cac66a7051bc4bf8835ba88ced7d28354555e6d"
+  },
+  {
+    "relativePath": "Studio Assets/Stage/Desk Props/Foreground/Wide Studio - Plant Source Matte.svg",
+    "bytes": 2917,
+    "sha256": "eb3555ad5a3121e00851748910a0a4966867cdf8c2eb25f9dc4c1a92ccd6b34d"
+  },
+  {
+    "relativePath": "Studio Assets/Stage/Desk Props/Monitor Alignment/Monitor Alignment Grid.png",
+    "bytes": 21212,
+    "sha256": "497c66ae23371c44c577c9a673dec74d8cb7b5644b31b0fbf2cd04377439d03f"
+  },
+  {
+    "relativePath": "Studio Assets/Stage/Desk Props/Monitor Alignment/Wide Monitor Placement.json",
+    "bytes": 632,
+    "sha256": "c722f3cf9938a3e11d17e0d2175ac72536089ace214b50e63e5ca518e77b17de"
+  },
+  {
+    "relativePath": "Studio Assets/Stage/Desk Props/Movable Mouse/Old Wrist Projection.json",
+    "bytes": 1088,
+    "sha256": "5b2c187046dea619fc33b7956ecf5116a444fc326580a83a0421978248eb14d7"
+  },
+  {
+    "relativePath": "Studio Assets/Stage/Desk Props/Movable Mouse/Wide Studio - Desk Mouse Handoff.txt",
+    "bytes": 1718,
+    "sha256": "e9e3ed2f54e1ddd966f986b08582548ba34a7680069d675b105f84b5a3f3a589"
+  },
+  {
+    "relativePath": "Studio Assets/Stage/Desk Props/Movable Mouse/Wide Studio - Local Mat Repair.png",
+    "bytes": 23712,
+    "sha256": "51d05e91732be331242712a1783268ba2161e1cc6810687d56e7efeb8069665a"
+  },
+  {
+    "relativePath": "Studio Assets/Stage/Desk Props/Movable Mouse/Wide Studio - Movable Mouse.png",
+    "bytes": 586746,
+    "sha256": "d86e4a5e65c2f5e81f924c7815aa76591e7e35814499787ab26e1aa4f0e011f8"
+  },
+  {
+    "relativePath": "Studio Assets/Stage/Furniture/Chair Work in Progress/Chair-Free Backing - Unregistered Draft.png",
+    "bytes": 1580782,
+    "sha256": "95555c13866457a3496350a339078c95cbf9a33ac34c60962675b90d63dad79c"
+  },
+  {
+    "relativePath": "Studio Assets/Stage/Furniture/Desk Foreground/Desk Front - Exact Plate Holdout.png",
+    "bytes": 78792,
+    "sha256": "b9460c69267ac4ab3826e0a1eca2e4f72827cca17ad1df795631b10ebb1ab3cd"
+  },
+  {
+    "relativePath": "Studio Assets/Stage/Furniture/Desk Foreground/Desk Front - Torso Gate Alpha.png",
+    "bytes": 13012,
+    "sha256": "f5ca49a195a4d1f0f3099422ca058355e82c1307030f1da5cc09c501f53b9d68"
+  },
+  {
+    "relativePath": "Studio Assets/Stage/Furniture/Desk Foreground/Desk Seam - Editable.svg",
+    "bytes": 1062,
+    "sha256": "a0845b712d3e380ff6cb858fc42a12ea86d487ab9fc122128d4443c69572b470"
+  },
+  {
+    "relativePath": "Studio Assets/Stage/Furniture/Desk Foreground/START HERE - Desk Foreground.md",
+    "bytes": 2198,
+    "sha256": "f292ef03193ef0e0f223576f4e2ff7f27e6a19c9627b823e26fdff0b5f16677d"
+  },
+  {
+    "relativePath": "Studio Assets/Stage/Rooms and Backgrounds/Reference Match - Wide/Raccoon Studio - Reference Match - Wide.png",
+    "bytes": 1675250,
+    "sha256": "67c2efc130e8c945d7bc473f17e0895d3770721e7e3717d9b00494647c9a73ba"
+  },
+  {
+    "relativePath": "Studio Assets/Stage/Rooms and Backgrounds/Reference Match - Wide/Room Plate - Old Mouse Removed.png",
+    "bytes": 1511480,
+    "sha256": "7d66fd2d4cf3af3aba5c940821abda57f35ae137aa2f67b1264fd83c1644009f"
+  }
+]

@@ -1,0 +1,41 @@
+OLDER RACCOON / PRIVATE CHAIR MOTION LAB
+
+Open the MP4 first. It is a 12-second, 1280×720, 18 fps reference-wide clip.
+All 216 frames decoded. The file has one video track and no audio track.
+
+WHAT MOVES
+- The archived raccoon model is the real older rig, not a generated substitute.
+- The 3D chair proxy rotates +11°, then -10°, and returns.
+- The hip follows the seat. An articulated spine and chest lean toward the fixed
+  mic; the head turns independently. The camera, desk, mouse and boom stay fixed.
+- The no-stretch IK wrist stays on the near mouse. The old hand is a mitten
+  mesh; this does not demonstrate fingers, grip articulation or clicks.
+
+WHAT THE RENDER SHOWS
+- The wrist stays at x260, y792 on the 1672×941 reference canvas.
+- The moved mouse starts at x226, y808, drawn 112 pixels wide on the same canvas.
+- The forearm and paw appear over the desk; the torso stays behind the desk.
+  The near plant and figurine layer in front. The cleaned proxy area shows no
+  second baked chair or visible hole in the six decoded review frames.
+- At 4.72 seconds the fixed microphone pop filter overlaps the muzzle on camera.
+  Put that mic farther left or lower and repeat this same lean with the new rig.
+  This overlap is a sightline issue, not proof of a physical mesh collision.
+- The maximum measured hip-to-seat relative drift and wrist-to-target error were
+  below 0.001 mm on the hand-authored controls. That verifies the control setup,
+  not a physical chair clearance, real-world tracking, or streaming performance.
+
+REPLAY IN BLENDER
+- Open 'Older Raccoon - Chair Motion Replay.blend' and use frames 1–216.
+- The file packs the private test-only room, static gameplay/Byte sample,
+  adjustable mouse layer and decor matte. The camera and rig keyframes are saved.
+- The '01 Seat Swivel' empty links the chair and raccoon. Its origin is the hip.
+  The contact marker is 20 mm below and 60 mm behind the neutral hip.
+- Duplicate the file. Replace the old avatar in the 'Raccoon - Replaceable Rig'
+  collection and parent its root under the seat swivel. Retarget the three torso
+  and head channels and place the wrist IK again. Keep the desk and microphone
+  independent. Repeat extremes at 2.56 s, 4.72 s and 7.61 s before approving.
+- The older chair and mic are 3D placement proxies. The room uses the exact wide
+  layout outside a temporary chair/boom replacement area. It is not the final
+  stage, final tracking or a live OBS recording.
+
+Original archive, new rig build, Windows and OBS were not changed.

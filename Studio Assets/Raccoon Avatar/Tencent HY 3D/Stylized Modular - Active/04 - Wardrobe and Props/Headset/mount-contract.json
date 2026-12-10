@@ -1,0 +1,33 @@
+{
+  "status": "Fitted geometry candidates",
+  "body_reference": "raccoon-slim-retopo-quads.fbx",
+  "asset_root": "HeadGearAnchor",
+  "blender_world_anchor_m": [0.0, 0.01, 0.9],
+  "gltf_world_anchor_m": [0.0, 0.9, -0.01],
+  "variants": [
+    {"name": "teal", "file": "headset-teal-rigid.glb", "editable": "headset-teal-fit-candidate.blend"},
+    {"name": "burgundy-open-back", "file": "headset-b-rigid.glb", "editable": "headset-b-fit-candidate.blend"}
+  ],
+  "integration": [
+    "Load each GLB in the body's existing coordinate system.",
+    "Attach HeadGearAnchor to the head bone and preserve its world transform at rest.",
+    "Store the resulting rest offset and apply the same offset to both variants.",
+    "Show one headset variant at a time."
+  ],
+  "verified": [
+    "Each standalone GLB reimports with one mesh and HeadGearAnchor.",
+    "The GLBs exclude the body fit reference.",
+    "A 35 degree yaw, 12 degree pitch, and minus 8 degree roll preserve rigid vertex positions exactly."
+  ],
+  "remaining": [
+    "Current materials approximate the reference colors. The source has no UVs or texture maps.",
+    "Review small cheek tuft contact at the inner cushions after the body rig is integrated.",
+    "Verify clearance against the goggles, hoodie, and moving jaw in the assembled avatar."
+  ],
+  "current_review_images": [
+    "headset-teal-fit-front.png",
+    "headset-teal-fit-three-quarter.png",
+    "headset-b-fit-front.png",
+    "headset-b-fit-three-quarter.png"
+  ]
+}

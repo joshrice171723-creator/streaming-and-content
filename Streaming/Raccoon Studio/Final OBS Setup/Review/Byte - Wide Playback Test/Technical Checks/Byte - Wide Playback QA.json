@@ -1,0 +1,46 @@
+{
+  "camera": "Sprite Camera",
+  "source_file": "Byte - Hover and Gesture 01.blend",
+  "source_sha256_unchanged": "1c30c26de47a1f2f1182fbfe79a9565d8e6a95dbd8eb78c2a9240de0a6bb1146",
+  "reference_plate": "Raccoon Studio - Reference Match - Wide.png",
+  "layer_crop_px_left_top_width_height": [
+    30,
+    16,
+    268,
+    276
+  ],
+  "wide_reference_canvas": [
+    1672,
+    941
+  ],
+  "wide_placement_px_left_top_width_height": [
+    462,
+    272,
+    246,
+    254
+  ],
+  "conservative_left_bezel_limit_px": 715,
+  "layer_rect_clearance_to_limit_px": 7,
+  "rightmost_decoded_visible_robot_px_before_wide_scale": 707.08,
+  "decoded_frames_per_export": 97,
+  "audio_streams": 0,
+  "duration_seconds": 6.0625,
+  "fps": 16,
+  "no_clipping_in_sprite_camera": true,
+  "vp9_alpha_decoded_each_frame": true,
+  "raw_alpha_endpoints_byte_identical": true,
+  "decoded_webm_alpha_endpoints_byte_identical": false,
+  "wrist_endpoint_delta_px": 0.0,
+  "max_wrist_step_px": 2.843,
+  "wrist_peak_travel_px": 27.49,
+  "decoded_alpha_endpoints_quantization": {
+    "mean_absolute_delta_out_of_255": 0.3191,
+    "max_pixel_delta_out_of_255": 18,
+    "percent_values_differing_more_than_8": 0.265
+  },
+  "decoded_wide_byte_area_endpoints_quantization": {
+    "mean_absolute_delta_out_of_255": 1.6263,
+    "max_pixel_delta_out_of_255": 42,
+    "percent_values_differing_more_than_8": 4.0058
+  }
+}

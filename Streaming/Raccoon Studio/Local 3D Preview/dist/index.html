@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Raccoon VTube Studio — Option A (Stylized 3D)</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Oxanium:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script type="module" crossorigin src="/assets/index-DGtbA07p.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-BWBRmPpc.css">
+  <style>#cam-preview-wrap { position: fixed !important; left: -10000px !important; pointer-events: none; }</style></head>
+  <body>
+    <div id="app">
+      <canvas id="studio-canvas"></canvas>
+
+      <!-- Subtle live subtitle overlay for CRT Co-Host (visible in OBS mode if enabled) -->
+      <div id="cohost-caption" class="cohost-caption hidden">
+        <span class="caption-tag">BYTE</span>
+        <span id="cohost-caption-text"></span>
+      </div>
+
+      <!-- Non-intrusive translucent corner HUD (hidden cleanly in ?obs=1 or via [H]) -->
+      <div id="studio-hud">
+        <!-- Top-Right: Compact Byte Chat + Mic/Cam Bar -->
+        <aside class="hud-topright">
+          <div class="glass-bar topright-bar">
+            <div class="bar-row">
+              <button id="btn-toggle-cam" class="btn btn-primary btn-xs">Enable Cam</button>
+              <button id="btn-toggle-mic" class="btn btn-xs">Link Mic</button>
+              <button id="btn-mute-mic" class="btn btn-danger-outline btn-xs">Mute Mic [M]</button>
+
+              <div class="vu-compact" title="Live Mic Envelope">
+                <div class="vu-track">
+                  <div id="mic-vu-fill" class="vu-fill"></div>
+                </div>
+                <span id="mic-db" class="mono vu-db">-inf dB</span>
+              </div>
+
+              <details class="rig-drawer">
+                <summary class="btn btn-xs btn-ghost" title="Devices, Poses, Byte Moods &amp; Log">Rig ▾</summary>
+                <div class="rig-drawer-panel">
+                  <div class="drawer-section">
+                    <div class="drawer-label">Camera &amp; Head Gain</div>
+                    <select id="cam-select" class="input-select" aria-label="Webcam"></select>
+                    <div class="slider-row">
+                      <label for="head-sens">Gain</label>
+                      <input id="head-sens" type="range" min="0.4" max="2.0" step="0.05" value="1.15" />
+                    </div>
+                    <div class="pill-grid">
+                      <button class="pill-btn active" data-pose="chill">Can Grip</button>
+                      <button class="pill-btn" data-pose="sip">Take Sip</button>
+                      <button class="pill-btn" data-pose="hyped">Hype Nod</button>
+                      <button class="pill-btn" data-pose="nvg">NVG Glow</button>
+                    </div>
+                  </div>
+
+                  <div class="drawer-section">
+                    <div class="drawer-label">Mic &amp; Boom Arm</div>
+                    <div class="row-gap">
+                      <select id="mic-select" class="input-select" aria-label="Microphone"></select>
+                      <button id="btn-swing-boom" class="btn btn-xs">Swing Boom [B]</button>
+                    </div>
+                  </div>
+
+                  <div class="drawer-section">
+                    <div class="drawer-head">
+                      <span class="drawer-label">BYTE Mood &amp; Captions</span>
+                      <button id="btn-toggle-captions" class="btn btn-xs btn-ghost">Captions: ON</button>
+                    </div>
+                    <div class="pill-grid">
+                      <button class="mood-btn active" data-mood="smug">Smug</button>
+                      <button class="mood-btn" data-mood="skeptical">Skeptical</button>
+                      <button class="mood-btn" data-mood="hyped">Hyped</button>
+                      <button class="mood-btn" data-mood="shocked">Shocked</button>
+                    </div>
+                    <div id="cohost-log" class="cohost-log">
+                      <div class="log-entry"><b>BYTE:</b> Ready in Option A studio. Enable cam &amp; mic to go live.</div>
+                    </div>
+                  </div>
+                </div>
+              </details>
+
+              <button id="btn-obs-mode" class="btn btn-xs btn-accent" title="Hide Studio HUD for OBS [H]">
+                OBS [H]
+              </button>
+            </div>
+
+            <form id="cohost-form" class="bar-row chat-row">
+              <span id="cohost-status" class="status-chip status-amber">IDLE</span>
+              <input
+                id="cohost-input"
+                type="text"
+                placeholder="Ask Byte..."
+                autocomplete="off"
+              />
+              <button type="submit" class="btn btn-xs btn-amber">Send</button>
+              <button id="btn-voice-ask" type="button" class="btn btn-xs" title="Voice Prompt [V]">Voice [V]</button>
+            </form>
+          </div>
+        </aside>
+
+        <!-- Bottom Row: Bottom-Left Status Pill + Bottom-Center Hotkey Chip Bar -->
+        <footer class="hud-bottom">
+          <div class="hud-bottom-left">
+            <div class="cam-preview-wrap hidden" id="cam-preview-wrap">
+              <video id="webcam-video" autoplay playsinline muted></video>
+              <div class="cam-badge">TRACK</div>
+            </div>
+
+            <div class="glass-bar status-pill">
+              <span class="live-dot" id="live-indicator"></span>
+              <span class="brand-title">RACCOON</span>
+              <span class="sep">·</span>
+              <span class="meta-label">CAM</span>
+              <span id="cam-status" class="status-chip status-idle">DEMO IDLE</span>
+              <span class="meta-label">MIC</span>
+              <span id="mic-status" class="status-chip status-idle">OFFLINE</span>
+              <span id="os-mic-sync" class="os-sync mono">OS Mic: ...</span>
+              <span id="fps-counter" class="mono fps-chip">60 FPS</span>
+            </div>
+          </div>
+
+          <div class="glass-bar hotkey-bar" aria-label="Expression and Studio Hotkeys">
+            <button type="button" class="hotkey-chip active" data-expr="1" title="Alert / Host pose [1]">
+              <kbd>1</kbd><span>Host</span>
+            </button>
+            <button type="button" class="hotkey-chip" data-expr="2" title="Hype / Smile [2]">
+              <kbd>2</kbd><span>Hype</span>
+            </button>
+            <button type="button" class="hotkey-chip" data-expr="3" title="Look at Byte / Skeptical [3]">
+              <kbd>3</kbd><span>Byte</span>
+            </button>
+            <button type="button" class="hotkey-chip" data-expr="4" title="Laugh / Wide Jaw [4]">
+              <kbd>4</kbd><span>Laugh</span>
+            </button>
+            <button type="button" class="hotkey-chip" data-expr="5" title="Blink / Wink [5]">
+              <kbd>5</kbd><span>Wink</span>
+            </button>
+            <span class="chip-divider"></span>
+            <span class="hotkey-hint"><kbd>M</kbd> Mute</span>
+            <span class="hotkey-hint"><kbd>B</kbd> Boom</span>
+            <span class="hotkey-hint"><kbd>V</kbd> Voice</span>
+            <span class="hotkey-hint"><kbd>H</kbd> Clean</span>
+          </div>
+
+          <div class="hud-bottom-spacer" aria-hidden="true"></div>
+        </footer>
+      </div>
+
+      <!-- Tiny restore chip shown only when HUD is hidden manually (hidden in ?obs=1) -->
+      <button id="btn-show-hud" class="show-hud-pill hidden">Show HUD [H]</button>
+    </div>
+
+  </body>
+</html>
+

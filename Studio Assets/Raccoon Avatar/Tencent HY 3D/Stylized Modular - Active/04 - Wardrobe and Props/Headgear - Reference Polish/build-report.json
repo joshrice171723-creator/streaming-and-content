@@ -1,0 +1,17 @@
+{
+  "Goggles": {
+    "vertices": 20713,
+    "faces": 21086,
+    "identity_transform": true
+  },
+  "Headset_Teal": {
+    "vertices": 12900,
+    "faces": 12390,
+    "identity_transform": true
+  },
+  "Headset_B": {
+    "vertices": 13572,
+    "faces": 12934,
+    "identity_transform": true
+  }
+}

@@ -1,0 +1,30 @@
+# Machine-specific settings, captures and dependencies
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.log
+*.db
+*.db-*
+*.sqlite*
+*.gguf
+*.blend[0-9]*
+*.zip
+*.mkv
+*.url
+*.lnk
+node_modules/
+.venv/
+venv/
+__pycache__/
+Private OBS/
+Private Recordings/
+Raw Gameplay/
+OBS Backups/
+Local Inference/
+Camera choice.json
+Active camera.json
+service.json
+basic.ini
+global.ini

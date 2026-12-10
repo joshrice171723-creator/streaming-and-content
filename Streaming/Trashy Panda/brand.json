@@ -1,0 +1,35 @@
+{
+  "brand": "Trashy Panda",
+  "channels": {
+    "Twitch": "https://www.twitch.tv/joshriceplays171723",
+    "YouTube": "https://www.youtube.com/@trashypandaofficial",
+    "Kick": "https://kick.com/trashypandaofficial",
+    "TikTok": "https://www.tiktok.com/@trashypandaofficial"
+  },
+  "tips": {
+    "Stripe": "https://buy.stripe.com/6oU6oA1FRgWB66tbWmbsc00",
+    "Streamlabs": "https://streamlabs.com/itsboromar/tip"
+  },
+  "robot": {
+    "name": "Toaster",
+    "cooldownSeconds": 20,
+    "voice": "Default",
+    "rate": 1,
+    "ai": {
+      "provider": "local-rules",
+      "model": ""
+    }
+  },
+  "ports": {
+    "stage": 17877,
+    "streamerBot": 8080
+  },
+  "obs": {
+    "microphone": "Trashy Panda | Mic",
+    "main": "Trashy Panda - Main"
+  },
+  "publicChat": {
+    "landscape": "Twitch",
+    "vertical": "YouTube"
+  }
+}

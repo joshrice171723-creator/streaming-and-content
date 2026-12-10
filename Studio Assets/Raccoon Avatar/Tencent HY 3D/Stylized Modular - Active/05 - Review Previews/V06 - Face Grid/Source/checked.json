@@ -1,0 +1,135 @@
+{
+  "digest": "471556e925be6c66cbec81c043ead5dcc6b99cc795f0d4aaa39f1e5d465bb44b",
+  "views": [
+    [
+      "mask",
+      3
+    ],
+    [
+      "cheek",
+      4
+    ],
+    [
+      "jaw",
+      3
+    ],
+    [
+      "brow",
+      2
+    ],
+    [
+      "center",
+      3
+    ],
+    [
+      "ear",
+      2
+    ],
+    [
+      "rim",
+      2
+    ],
+    [
+      "inner",
+      2
+    ],
+    [
+      "farEar",
+      2
+    ],
+    [
+      "insideFar",
+      2
+    ],
+    [
+      "farMask",
+      3
+    ],
+    [
+      "farPale",
+      3
+    ],
+    [
+      "farJaw",
+      3
+    ],
+    [
+      "muzzle",
+      5
+    ],
+    [
+      "whole",
+      0
+    ],
+    [
+      "front",
+      5
+    ],
+    [
+      "left",
+      3
+    ],
+    [
+      "right",
+      3
+    ],
+    [
+      "turn",
+      0
+    ]
+  ],
+  "summary": {
+    "checkpoint": "7b3fedc52116c25d04d8b025edebb2a3b570b3b455bb084e63e6c9f114b8a9cf",
+    "bare": "675b072fcb8b3b21c52f36566644b972019f8a5c9ade9bb867551a46b8bd444a",
+    "rows": 232,
+    "addedRows": 133,
+    "sets": 50,
+    "counts": [
+      213,
+      189,
+      226
+    ],
+    "lines": 628,
+    "csv": "b1af91321e8d6d3010e36f2a68cd4dcb44ab7bee9c25e6cb60bba99d40576ef9"
+  },
+  "checks": [
+    {
+      "width": 1450,
+      "count": 156,
+      "lines": 628,
+      "issues": []
+    },
+    {
+      "width": 1040,
+      "count": 156,
+      "lines": 628,
+      "issues": []
+    },
+    {
+      "width": 850,
+      "count": 156,
+      "lines": 628,
+      "issues": []
+    },
+    {
+      "width": 726,
+      "count": 156,
+      "lines": 628,
+      "issues": []
+    },
+    {
+      "width": 390,
+      "count": 156,
+      "lines": 628,
+      "issues": []
+    },
+    {
+      "width": 320,
+      "count": 156,
+      "lines": 628,
+      "issues": []
+    }
+  ],
+  "downloadsVerified": 4,
+  "errors": []
+}

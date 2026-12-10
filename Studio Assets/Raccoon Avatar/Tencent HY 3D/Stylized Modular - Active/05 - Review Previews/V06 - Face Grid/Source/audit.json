@@ -1,0 +1,132 @@
+{
+  "checkpoint": "582853f19636f7e7d0f4533865c8257e1312956cb0f2e6bda21700630b59ff19",
+  "frame": 153,
+  "roll": "aligned on the centers of the two eye openings",
+  "reviewPositions": 10000,
+  "coverage": {
+    "outside": 5076,
+    "boundary": 839,
+    "model only": 1032,
+    "paired": 2628,
+    "portrait only": 23,
+    "protected": 212,
+    "occluded": 190
+  },
+  "areas": [
+    "Eye mask",
+    "Near cheek",
+    "Near jaw",
+    "Near brow",
+    "Bridge & far brow",
+    "Near ear",
+    "Near rim",
+    "Inner rim",
+    "Far ear & crown",
+    "Far rim",
+    "Far mask",
+    "Far cheek",
+    "Far jaw",
+    "Muzzle & mouth",
+    "100 × 100 grid",
+    "Front",
+    "Left-facing profile",
+    "Right-facing profile",
+    "Head turn"
+  ],
+  "features": 71,
+  "projectedGuides": 28,
+  "files": {
+    "r": {
+      "file": "C:\\Users\\joshr\\Desktop\\Streaming & Content\\Content\\Avatar\\Tencent HY 3D\\Stylized Modular - Active\\01 - References\\01_raccoon_crop.png",
+      "sha256": "43eee279dde8fa268bf6b578f76acc0a7615efc5773c6eeccf7117bf4171d398"
+    },
+    "v": {
+      "file": "C:\\Users\\joshr\\Desktop\\Streaming & Content\\Content\\Avatar\\Tencent HY 3D\\Stylized Modular - Active\\05 - Review Previews\\V06 - Face Grid\\Source\\V06 27.png",
+      "sha256": "fd1c267f2ac93702f296084e108b3200e869c7afaa2266ff5258cdf876227dd8"
+    },
+    "f": {
+      "file": "C:\\Users\\joshr\\Desktop\\Streaming & Content\\Content\\Avatar\\Tencent HY 3D\\Stylized Modular - Active\\05 - Review Previews\\V06 - Face Grid\\Source\\V06 0.png",
+      "sha256": "0b7df9f7e4c1e30c27b0b0d5c98412da9d9614cb0fff2b087eda6f74cb22f136"
+    },
+    "l": {
+      "file": "C:\\Users\\joshr\\Desktop\\Streaming & Content\\Content\\Avatar\\Tencent HY 3D\\Stylized Modular - Active\\05 - Review Previews\\V06 - Face Grid\\Source\\Profile -90.png",
+      "sha256": "a39047a8ab4d508a75aae04f03846c0c8564ef24ab097a89148f0c50b159a7e6"
+    },
+    "rt": {
+      "file": "C:\\Users\\joshr\\Desktop\\Streaming & Content\\Content\\Avatar\\Tencent HY 3D\\Stylized Modular - Active\\05 - Review Previews\\V06 - Face Grid\\Source\\Profile 90.png",
+      "sha256": "17c9a4b67fee90fb142733f8ccbc3e6583c210e4c2d3ed377b7575fe75231b7b"
+    },
+    "turn": {
+      "file": "C:\\Users\\joshr\\Desktop\\Streaming & Content\\Content\\Avatar\\Tencent HY 3D\\Stylized Modular - Active\\05 - Review Previews\\V06 - Face Grid\\Source\\V06 33.png",
+      "sha256": "d9b756013fc9e12501a8af9cbc4b88b4fb7baa1c6cf392245cd72eeb6c30e217"
+    },
+    "mouth": {
+      "file": "C:\\Users\\joshr\\Desktop\\Streaming & Content\\Content\\Avatar\\Tencent HY 3D\\Stylized Modular - Active\\05 - Review Previews\\V06 - Mouth and Teeth\\Fixed - Parted.png",
+      "sha256": "325b532d31a7853f86e6bd268241c6c3663713cda5132133aff4543de031167b"
+    },
+    "rf": {
+      "file": "C:\\Users\\joshr\\Desktop\\Streaming & Content\\Content\\Avatar\\Tencent HY 3D\\Stylized Modular - Active\\01 - References\\Raccoon_Multi_View\\01_front.png",
+      "sha256": "a59e4bd2f1f9676e941a08f9a39e8bbf10865d97717a6c06e92a2d44771cfbc7"
+    },
+    "rl": {
+      "file": "C:\\Users\\joshr\\Desktop\\Streaming & Content\\Content\\Avatar\\Tencent HY 3D\\Stylized Modular - Active\\01 - References\\Raccoon_Multi_View\\04_left_profile.png",
+      "sha256": "5f9bad87fc79673d19fb59426dc20406faae5e0217b6800d6fcbf6a0304399ea"
+    },
+    "rr": {
+      "file": "C:\\Users\\joshr\\Desktop\\Streaming & Content\\Content\\Avatar\\Tencent HY 3D\\Stylized Modular - Active\\01 - References\\Raccoon_Multi_View\\02_right_profile.png",
+      "sha256": "895a0d815d792d5c91491087790691082d6cf3ccd777bea7220c1748ee9bc8ad"
+    },
+    "rest": {
+      "file": "C:\\Users\\joshr\\Desktop\\Streaming & Content\\Content\\Avatar\\Tencent HY 3D\\Stylized Modular - Active\\05 - Review Previews\\V06.1 - Face Study\\Review\\Mouth Rest.png",
+      "sha256": "385ad2a397f33ece982c10e6f20e5300b22b815246a627f64f6e10cc20dd9742"
+    },
+    "slight": {
+      "file": "C:\\Users\\joshr\\Desktop\\Streaming & Content\\Content\\Avatar\\Tencent HY 3D\\Stylized Modular - Active\\05 - Review Previews\\V06.1 - Face Study\\Review\\Mouth Slight.png",
+      "sha256": "c79acd150848e9dd02adffbcdddd63bd14939e02581154893427d49f70b76a40"
+    },
+    "open": {
+      "file": "C:\\Users\\joshr\\Desktop\\Streaming & Content\\Content\\Avatar\\Tencent HY 3D\\Stylized Modular - Active\\05 - Review Previews\\V06.1 - Face Study\\Review\\Mouth Open.png",
+      "sha256": "20dd5fdd77e8686a31e10a0e0e600b5079dc2246d910acb93d86501c6ed679b4"
+    },
+    "straight": {
+      "file": "C:\\Users\\joshr\\Desktop\\Streaming & Content\\Content\\Avatar\\Tencent HY 3D\\Stylized Modular - Active\\05 - Review Previews\\V06.1 - Face Study\\Review\\Mouth Front.png",
+      "sha256": "cc3f1a91aa1c524974c8f6837d955ccb455b5d1a3b8402a6ee35166e0e12ccab"
+    },
+    "wide": {
+      "file": "C:\\Users\\joshr\\Desktop\\Streaming & Content\\Content\\Avatar\\Tencent HY 3D\\Stylized Modular - Active\\05 - Review Previews\\V06.1 - Face Study\\Review\\Mouth Wide.png",
+      "sha256": "5a974f23cb494c0be86a97f976c3a5fcf1645459ecfa47e5e84b216fc594fd39"
+    },
+    "c": {
+      "file": "C:\\Users\\joshr\\Desktop\\Streaming & Content\\Content\\Avatar\\Tencent HY 3D\\Stylized Modular - Active\\05 - Review Previews\\V06.1 - Face Study\\Review\\Bare.png",
+      "sha256": "675b072fcb8b3b21c52f36566644b972019f8a5c9ade9bb867551a46b8bd444a"
+    },
+    "cf": {
+      "file": "C:\\Users\\joshr\\Desktop\\Streaming & Content\\Content\\Avatar\\Tencent HY 3D\\Stylized Modular - Active\\05 - Review Previews\\V06.1 - Face Study\\Review\\Front.png",
+      "sha256": "fa7862f5c692f28dcd60bda71b056377d8be95d372a182ab15a3c6d43334f758"
+    },
+    "cl": {
+      "file": "C:\\Users\\joshr\\Desktop\\Streaming & Content\\Content\\Avatar\\Tencent HY 3D\\Stylized Modular - Active\\05 - Review Previews\\V06.1 - Face Study\\Review\\Left.png",
+      "sha256": "d35c4d96cb89a7408c0836e9801e652c3b071dcec550676105b84ea861752a36"
+    },
+    "crt": {
+      "file": "C:\\Users\\joshr\\Desktop\\Streaming & Content\\Content\\Avatar\\Tencent HY 3D\\Stylized Modular - Active\\05 - Review Previews\\V06.1 - Face Study\\Review\\Right.png",
+      "sha256": "5ec9aae4bb1df58723c1c2d9892f592fc938cf20a6d407632845ae7a59793d0a"
+    },
+    "cturn": {
+      "file": "C:\\Users\\joshr\\Desktop\\Streaming & Content\\Content\\Avatar\\Tencent HY 3D\\Stylized Modular - Active\\05 - Review Previews\\V06.1 - Face Study\\Review\\Turn.png",
+      "sha256": "f7c13abd99fea24950dde0f8178191a7391db2d33a47fb832ed20287ac5d8dce"
+    },
+    "speech": {
+      "file": "C:\\Users\\joshr\\Desktop\\Streaming & Content\\Content\\Avatar\\Tencent HY 3D\\Stylized Modular - Active\\05 - Review Previews\\V06.1 - Face Study\\Review\\Speech study.png",
+      "sha256": "bf1d8d6d4ed1a62ac3969df934f6c6b72c04689f11b17cd68b1d2be785a24c1a"
+    },
+    "gear": {
+      "file": "C:\\Users\\joshr\\Desktop\\Streaming & Content\\Content\\Avatar\\Tencent HY 3D\\Stylized Modular - Active\\05 - Review Previews\\V06.1 - Face Study\\Review\\Face.png",
+      "sha256": "4a7b9f10d9c1776fa3389501c8871df7a22a784eb90fed407240b230a1a5e94a"
+    },
+    "oldgear": {
+      "file": "C:\\Users\\joshr\\Desktop\\Streaming & Content\\Content\\Avatar\\Tencent HY 3D\\Stylized Modular - Active\\05 - Review Previews\\V06 - Cheek Tips T01\\Review\\Face.png",
+      "sha256": "c37b9645ea3008ff5e10e8cf00e97f481786bd29f9d27b3ceea1940e3a2962ad"
+    }
+  }
+}

@@ -1,0 +1,190 @@
+{
+  "body_reference": "raccoon-slim-uv.fbx",
+  "identity_transforms": [
+    "Goggles",
+    "Headset_Teal",
+    "Headset_B"
+  ],
+  "initial_pair_collisions": {
+    "teal": {
+      "triangle_pairs": 0,
+      "intersecting_faces_by_material": {},
+      "bounds": null
+    },
+    "alternate": {
+      "triangle_pairs": 0,
+      "intersecting_faces_by_material": {},
+      "bounds": null
+    }
+  },
+  "initial_body_collisions": {
+    "Goggles": {
+      "triangle_pairs": 1506,
+      "intersecting_faces_by_material": {
+        "Graphite polymer": 1252
+      },
+      "bounds": [
+        [
+          -0.16389137506484985,
+          -0.1701756715774536,
+          0.9431226849555969
+        ],
+        [
+          0.16454392671585083,
+          0.12329264730215073,
+          1.0520825386047363
+        ]
+      ]
+    },
+    "Headset_Teal": {
+      "triangle_pairs": 1913,
+      "intersecting_faces_by_material": {
+        "Soft dark cushion": 536,
+        "Graphite polymer": 1122
+      },
+      "bounds": [
+        [
+          -0.1841493397951126,
+          -0.24846650660037994,
+          0.7979781031608582
+        ],
+        [
+          0.1855829805135727,
+          0.12336185574531555,
+          0.9368768334388733
+        ]
+      ]
+    },
+    "Headset_B": {
+      "triangle_pairs": 2616,
+      "intersecting_faces_by_material": {
+        "Graphite polymer": 1308,
+        "Soft dark cushion": 829
+      },
+      "bounds": [
+        [
+          -0.18875239789485931,
+          -0.2194414883852005,
+          0.7697774767875671
+        ],
+        [
+          0.19148796796798706,
+          0.152512788772583,
+          0.9463679790496826
+        ]
+      ]
+    }
+  },
+  "contact_cleanup": {
+    "Goggles": {
+      "max_displacement_m": 0.010898270884383414
+    },
+    "Headset_Teal": {
+      "max_displacement_m": 0.04031128410351109
+    },
+    "Headset_B": {
+      "max_displacement_m": 0.12065730604948713
+    }
+  },
+  "final_body_collisions": {
+    "Goggles": {
+      "triangle_pairs": 0,
+      "intersecting_faces_by_material": {},
+      "bounds": null
+    },
+    "Headset_Teal": {
+      "triangle_pairs": 0,
+      "intersecting_faces_by_material": {},
+      "bounds": null
+    },
+    "Headset_B": {
+      "triangle_pairs": 0,
+      "intersecting_faces_by_material": {},
+      "bounds": null
+    }
+  },
+  "hidden_contact_face_trim": {
+    "Goggles": 919,
+    "Headset_Teal": 23,
+    "Headset_B": 48
+  },
+  "final_pair_collisions": {
+    "teal": {
+      "triangle_pairs": 0,
+      "intersecting_faces_by_material": {},
+      "bounds": null
+    },
+    "alternate": {
+      "triangle_pairs": 0,
+      "intersecting_faces_by_material": {},
+      "bounds": null
+    }
+  },
+  "contact_materials": {
+    "Goggles": {},
+    "Headset_Teal": {},
+    "Headset_B": {}
+  },
+  "four_lens_face_counts": [
+    947,
+    909,
+    900,
+    936
+  ],
+  "jaw_clearance": {
+    "Headset_Teal": {
+      "jaw_sample_vertices": 503,
+      "sweeps": [
+        {
+          "jaw_open_degrees": 0,
+          "sampled_surface_clearance_m": 0.023689599707722664
+        },
+        {
+          "jaw_open_degrees": 10,
+          "sampled_surface_clearance_m": 0.012712853029370308
+        },
+        {
+          "jaw_open_degrees": 20,
+          "sampled_surface_clearance_m": 0.021783795207738876
+        }
+      ],
+      "scope": "Sampled lower muzzle vertices, not a finished jaw rig."
+    },
+    "Headset_B": {
+      "jaw_sample_vertices": 503,
+      "sweeps": [
+        {
+          "jaw_open_degrees": 0,
+          "sampled_surface_clearance_m": 0.02087717317044735
+        },
+        {
+          "jaw_open_degrees": 10,
+          "sampled_surface_clearance_m": 0.010175135917961597
+        },
+        {
+          "jaw_open_degrees": 20,
+          "sampled_surface_clearance_m": 0.01976582035422325
+        }
+      ],
+      "scope": "Sampled lower muzzle vertices, not a finished jaw rig."
+    }
+  },
+  "rigid_pose_tests": [
+    {
+      "pitch_roll_yaw_degrees": [
+        0,
+        0,
+        35
+      ],
+      "head_relative_distance_error_m": 5.6358774980225235e-08
+    },
+    {
+      "pitch_roll_yaw_degrees": [
+        12,
+        -8,
+        -35
+      ],
+      "head_relative_distance_error_m": 9.491016422780163e-08
+    }
+  ]
+}

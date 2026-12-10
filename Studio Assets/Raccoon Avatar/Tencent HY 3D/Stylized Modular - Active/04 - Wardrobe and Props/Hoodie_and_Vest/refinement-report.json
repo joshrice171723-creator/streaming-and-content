@@ -1,0 +1,118 @@
+{
+  "adjustments": [
+    {
+      "hoodie": {
+        "moved_vertices": 10153,
+        "maximum_displacement": 0.058063987812492994
+      }
+    },
+    {
+      "hoodie": {
+        "moved_vertices": 9159,
+        "maximum_displacement": 0.05329114838503301
+      }
+    },
+    {
+      "hoodie": {
+        "moved_vertices": 7413,
+        "maximum_displacement": 0.020999079652829097
+      }
+    },
+    {
+      "vest": {
+        "moved_vertices": 8219,
+        "maximum_displacement": 0.06874127992987633
+      }
+    },
+    {
+      "vest": {
+        "moved_vertices": 5750,
+        "maximum_displacement": 0.04820410376042128
+      }
+    },
+    {
+      "vest": {
+        "moved_vertices": 4474,
+        "maximum_displacement": 0.036346366751880854
+      }
+    }
+  ],
+  "opening_checks": [
+    {
+      "name": "hoodie_neck",
+      "ray_start": [
+        0,
+        -0.035,
+        0.855
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "maximum_distance": 0.08,
+      "hit_distance": null,
+      "hit_position": null,
+      "status": "Check visually. Probe alignment is estimated."
+    },
+    {
+      "name": "hoodie_hem",
+      "ray_start": [
+        0,
+        -0.025,
+        0.3
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "maximum_distance": 0.1,
+      "hit_distance": null,
+      "hit_position": null,
+      "status": "Check visually. Probe alignment is estimated."
+    },
+    {
+      "name": "right_cuff",
+      "ray_start": [
+        0.335,
+        -0.015,
+        0.33
+      ],
+      "direction": [
+        -0.5,
+        0,
+        0.866
+      ],
+      "maximum_distance": 0.09,
+      "hit_distance": 0.07023072242736816,
+      "hit_position": [
+        0.2998838722705841,
+        -0.014999999664723873,
+        0.3908211588859558
+      ],
+      "status": "Check visually. Probe alignment is estimated."
+    },
+    {
+      "name": "left_cuff",
+      "ray_start": [
+        -0.335,
+        -0.015,
+        0.33
+      ],
+      "direction": [
+        0.5,
+        0,
+        0.866
+      ],
+      "maximum_distance": 0.09,
+      "hit_distance": 0.06622416526079178,
+      "hit_position": [
+        -0.301887184381485,
+        -0.014999999664723873,
+        0.387351393699646
+      ],
+      "status": "Check visually. Probe alignment is estimated."
+    }
+  ]
+}

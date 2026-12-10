@@ -1,0 +1,6 @@
+SET HANDOFF
+Assets are organized by role. Preserve the existing project and new raccoon rig.
+Wide Set - Modular Assembly Review.blend contains packed layers already tested in a cloud still, using the old stand-in. The chair and boom in its original backing are not erased yet. Foreground parts are separate assets for the next assembly. To move an isolated asset, first retouch the baked original; otherwise both copies show.
+Byte art and authored motion evidence are not a verified live co-host. No OBS profile or collection was switched.
+Old rigs and replay proofs are under Review. Do not treat them as the new active raccoon.
+The raw chair-free draft is included as Work in Progress; the registered patch and separate chair are unfinished. Temporary shards and raw intermediate render frames are not included.

@@ -1,0 +1,14 @@
+{
+  "checkpoint": "7b3fedc52116c25d04d8b025edebb2a3b570b3b455bb084e63e6c9f114b8a9cf",
+  "bare": "675b072fcb8b3b21c52f36566644b972019f8a5c9ade9bb867551a46b8bd444a",
+  "rows": 232,
+  "addedRows": 133,
+  "sets": 50,
+  "counts": [
+    213,
+    189,
+    226
+  ],
+  "lines": 628,
+  "csv": "b1af91321e8d6d3010e36f2a68cd4dcb44ab7bee9c25e6cb60bba99d40576ef9"
+}

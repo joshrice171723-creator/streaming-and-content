@@ -1,0 +1,9 @@
+[
+  {
+    "object": "REFERENCE_BODY_01",
+    "covered_vertices": 2502,
+    "visible_vertices": 6079,
+    "modifier": "Hide covered body while hoodie is visible",
+    "usage": "Disable this mask when the hoodie is removed."
+  }
+]

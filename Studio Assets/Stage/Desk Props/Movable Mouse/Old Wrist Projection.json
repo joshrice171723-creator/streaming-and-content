@@ -1,0 +1,88 @@
+{
+  "UpperArm_R_head_px_depth": [
+    175.8,
+    597.7,
+    -0.192
+  ],
+  "UpperArm_R_tail_px_depth": [
+    180.1,
+    725.6,
+    -0.2471
+  ],
+  "Forearm_R_head_px_depth": [
+    180.1,
+    725.6,
+    -0.2471
+  ],
+  "Forearm_R_tail_px_depth": [
+    260.0,
+    792.0,
+    -0.342
+  ],
+  "Hand_R_head_px_depth": [
+    260.0,
+    792.0,
+    -0.342
+  ],
+  "Hand_R_tail_px_depth": [
+    332.2,
+    856.7,
+    -0.4557
+  ],
+  "Rac_ArmPatch_R_deformed_px_depth_bounds": [
+    [
+      153.0,
+      180.5
+    ],
+    [
+      629.5,
+      674.3
+    ],
+    [
+      -0.2503,
+      -0.2035
+    ]
+  ],
+  "Rac_Hand_R_deformed_px_depth_bounds": [
+    [
+      250.5,
+      305.5
+    ],
+    [
+      785.3,
+      834.8
+    ],
+    [
+      -0.4166,
+      -0.3242
+    ]
+  ],
+  "Rac_Sleeve_R_deformed_px_depth_bounds": [
+    [
+      137.1,
+      272.3
+    ],
+    [
+      588.3,
+      806.7
+    ],
+    [
+      -0.3698,
+      -0.1302
+    ]
+  ],
+  "Rac_Sleeve_R_Cuff_deformed_px_depth_bounds": [
+    [
+      228.1,
+      276.0
+    ],
+    [
+      760.2,
+      809.9
+    ],
+    [
+      -0.3725,
+      -0.291
+    ]
+  ]
+}
